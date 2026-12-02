@@ -52,6 +52,7 @@ test('All relative CSS and JS links in HTML files exist on disk', () => {
       if (
         ref.startsWith('http://') ||
         ref.startsWith('https://') ||
+        ref.startsWith('/') ||
         ref.startsWith('#') ||
         ref.startsWith('data:') ||
         ref.startsWith('javascript:') ||
