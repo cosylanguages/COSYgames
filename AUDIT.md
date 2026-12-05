@@ -168,7 +168,7 @@ Below is the directory tree to depth 3 with direct file counts, total nested fil
   - `translations/`: (3 direct files, 3 total nested files) — Localized translation files for 100 Questions.
   - `vocabulary/`: (0 direct files, 2 total nested files) — Read-only mirror of canonical vocabulary dataset.
     - `_canonical/`: (0 direct files, 2 total nested files) — Ecosystem canonical vocabulary folder.
-      - `en/`: (2 direct files, 2 total nested files) — English A0-A1 master vocabulary JSON list and metadata mirror.
+      - `en/`: (2 direct files, 2 total nested files) — English A1 master vocabulary JSON list and metadata mirror.
   - `what-gender-is-it/`: (2 direct files, 2 total nested files) — Grammatical gender training game ("What Gender Is It?").
   - `word-linker/`: (3 direct files, 3 total nested files) — Word grouping and semantic association game ("Word Linker").
 
@@ -180,11 +180,11 @@ Below is the directory tree to depth 3 with direct file counts, total nested fil
 
 | Content Type | Languages Covered (ISO 639-1) | CEFR Levels Covered | Exact Locations / Files |
 | :--- | :--- | :--- | :--- |
-| **Core Game Datasets** (`data/<lang>/*.js`) | `en`, `es`, `de`, `fr`, `it`, `ru`, `el`, `hy`, `ka`, `ba`, `br`, `pt`, `tt` | A0, A1, A2, B1, B2, C1, C2 | `data/<lang>/` (`action.js`, `battle.js`, `critic.js`, `etymology.js`, `fluency.js`, `identity.js`, `opinions.js`, `storychain.js`, `wordlinker.js`) |
+| **Core Game Datasets** (`data/<lang>/*.js`) | `en`, `es`, `de`, `fr`, `it`, `ru`, `el`, `hy`, `ka`, `ba`, `br`, `pt`, `tt` | A1, A1, A2, B1, B2, C1, C2 | `data/<lang>/` (`action.js`, `battle.js`, `critic.js`, `etymology.js`, `fluency.js`, `identity.js`, `opinions.js`, `storychain.js`, `wordlinker.js`) |
 | **Grammatical Gender Datasets** | `fr`, `de`, `es`, `it`, `ru` | A1, A2, B1, B2, C1, C2 | `data/gender/a1.js` through `c2.js`, `what-gender-is-it/` |
-| **This or That Decks** | `en`, `fr`, `it`, `ru`, `el` | A0_A1, A2, B1, B2 | `this-or-that/decks/cefr_all_decks.json`, `french.json`, `italian.json`, `russian.json`, `greek.json`, `this-or-that/decks/en/*.json` |
+| **This or That Decks** | `en`, `fr`, `it`, `ru`, `el` | A1, A2, B1, B2 | `this-or-that/decks/cefr_all_decks.json`, `french.json`, `italian.json`, `russian.json`, `greek.json`, `this-or-that/decks/en/*.json` |
 | **100 Questions Decks** | `en`, `es`, `de`, `fr`, `it`, `ru` | A1, A2, B1, B2 | `100-questions/decks/` (`civic.js`, `family.js`, `friends.js`, `interview.js`, `myself.js`, `netflix.js`, `student.js`, `teacher.js`) |
-| **Canonical Vocabulary Mirror** | `en` | A0, A1 | `vocabulary/_canonical/en/A0-A1_master.json` |
+| **Canonical Vocabulary Mirror** | `en` | A1, A1 | `vocabulary/_canonical/en/A1_master.json` |
 | **Unsorted Staging Data** | `fr`, `it`, `ru`, `el`, `es`, `de`, `hy`, `ka`, `ba`, `br`, `cv`, `pt`, `tt` | A2 | `data/<lang>/unsorted/` |
 | **UI Translations (i18n)** | `en`, `es`, `de`, `fr`, `it`, `ru`, `el`, `hy`, `ka`, `ba`, `br`, `cv`, `pt`, `tt` | N/A (UI text) | `shared/js/i18n.js`, `i18n/games/*.js` |
 
@@ -213,11 +213,11 @@ The following datasets in `COSYgames` overlap with or mirror canonical content h
 
 ### Exact Overlaps and Fingerprints
 
-1. **Canonical A0-A1 English Master Vocabulary List**
-   - **Path in COSYgames:** `vocabulary/_canonical/en/A0-A1_master.json`
-   - **Source Repo:** `COSYlanguages` / `COSYdata` (`COSYlanguages/vocabulary/_canonical/en/A0-A1_master.json`)
+1. **Canonical A1 English Master Vocabulary List**
+   - **Path in COSYgames:** `vocabulary/_canonical/en/A1_master.json`
+   - **Source Repo:** `COSYlanguages` / `COSYdata` (`COSYlanguages/vocabulary/_canonical/en/A1_master.json`)
    - **Fingerprint:**
-     - File Count: 2 files (`A0-A1_master.json`, `README.md`)
+     - File Count: 2 files (`A1_master.json`, `README.md`)
      - File Size: ~118 KB
      - Newest Commit Date on Main: 2026-09-12
      - Role: Read-only mirror marked with explicit header notice pointing to COSYlanguages as the single writable source of truth.
@@ -269,7 +269,7 @@ For full transparency, legacy references to `COSYworld` exist strictly on histor
 - **`shared/js/vocab-loader.js`**: Lines 14–28
   - Runtime fetcher that dynamically retrieves JSON vocabulary dictionaries from `COSYdata` via GitHub Pages URL (`https://cosylanguages.github.io/COSYdata/vocabulary/`) or local relative paths.
 - **`lucky-numbers/game.js`**: Lines 12–15
-  - Fetches ordinal & cardinal number sequences from `https://cosylanguages.github.io/COSYdata/vocabulary/a0_a1/numbers.json`.
+  - Fetches ordinal & cardinal number sequences from `https://cosylanguages.github.io/COSYdata/vocabulary/a1/numbers.json`.
 - **`object-quest/game.js`**: Line 24
   - Uses `window.COSYVocab.ensureFull(...)` to load concrete noun datasets from `COSYdata`.
 - **`hot-seat/game.js`**: Line 18

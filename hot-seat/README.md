@@ -9,7 +9,7 @@ One player faces away from the board while team members explain target words wit
 | --- | --- |
 | Category | Speaking & Fluency |
 | Skill focus | vocabulary |
-| CEFR levels | A1–C2 |
+| CEFR levels | A1, A2, B1, B2, C1, C2 |
 | Learning languages | English 🇬🇧, Français 🇫🇷, Español 🇪🇸, Deutsch 🇩🇪, Italiano 🇮🇹, Русский 🇷🇺, Ελληνικά 🇬🇷 |
 | Modes | Solo or Group |
 | Duration | Varies by round settings; the setup screen shows the available modes. |

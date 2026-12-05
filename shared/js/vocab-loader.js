@@ -115,11 +115,10 @@
         var forms = Array.isArray(opts.forms) ? opts.forms : null;
 
         var reqLevel = levelCode(level);
-        if (reqLevel === 'A0') reqLevel = 'A1';
 
-        var levelsOrder = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+        var levelsOrder = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
         var startIndex = levelsOrder.indexOf(reqLevel);
-        if (startIndex === -1) startIndex = 1; // Default to A1
+        if (startIndex === -1) startIndex = 0; // Default to A1
 
         return fetchIndex(lang).then(function(result) {
             if (!result.ok) {
@@ -131,7 +130,7 @@
             var usedLevels = [];
             var widened = false;
 
-            for (var i = startIndex; i >= 1; i--) {
+            for (var i = startIndex; i >= 0; i--) {
                 var currentLvl = levelsOrder[i];
                 var addedFromThisLevel = 0;
 
@@ -139,7 +138,6 @@
                     var item = rawEntries[j];
                     if (hasMarkupChars(item)) continue;
                     var itemLvl = item.level ? item.level.toUpperCase() : 'A1';
-                    if (itemLvl === 'A0') itemLvl = 'A1';
 
                     if (itemLvl === currentLvl) {
                         var passesEmoji = !needEmoji || (item.emoji && item.emoji !== '❓');
@@ -295,7 +293,7 @@
         return copy;
     }
 
-    var levelOrderMap = { 'A0': 1, 'A1': 1, 'A2': 2, 'B1': 3, 'B2': 4, 'C1': 5, 'C2': 6 };
+    var levelOrderMap = { 'A1': 1, 'A1': 1, 'A2': 2, 'B1': 3, 'B2': 4, 'C1': 5, 'C2': 6 };
 
     function isLevelQualifying(entryLevel, reqLevelCode) {
         var eLvl = levelCode(entryLevel);
@@ -358,7 +356,6 @@
         var fileMatch = Array.isArray(opts.fileMatch) ? opts.fileMatch.map(function(s) { return String(s).toLowerCase(); }) : null;
 
         var reqLevel = levelCode(level);
-        if (reqLevel === 'A0') reqLevel = 'A1';
 
         var folderLevels = [
             { folder: 'c2', cefr: 'C2' },
@@ -366,7 +363,7 @@
             { folder: 'b2', cefr: 'B2' },
             { folder: 'b1', cefr: 'B1' },
             { folder: 'a2', cefr: 'A2' },
-            { folder: 'a0_a1', cefr: 'A1' }
+            { folder: 'a1', cefr: 'A1' }
         ];
 
         var reqIdx = -1;
@@ -377,7 +374,7 @@
             }
         }
         if (reqIdx === -1) {
-            reqIdx = folderLevels.length - 1; // Default to a0_a1
+            reqIdx = folderLevels.length - 1; // Default to a1
         }
 
         var foldersToTry = folderLevels.slice(reqIdx);

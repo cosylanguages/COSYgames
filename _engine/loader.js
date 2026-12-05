@@ -15,7 +15,7 @@
             if (topic) topic = topic.trim().toLowerCase();
 
             const levelMap = {
-                'starter': 'A1', 'a1': 'A1', 'a0': 'A0', 'a0_a1': 'A1',
+                'starter': 'A1', 'a1': 'A1', 'a1': 'A1', 'a1': 'A1',
                 'elementary': 'A2', 'a2': 'A2',
                 'intermediate': 'B1', 'b1': 'B1',
                 'upper_intermediate': 'B2', 'upper': 'B2', 'b2': 'B2',
@@ -203,7 +203,7 @@
             if (str.includes('b2') || str.includes('upper')) return 'upper_intermediate';
             if (str.includes('b1') || str.includes('intermediate')) return 'intermediate';
             if (str.includes('a2') || str.includes('primary') || str.includes('elementary')) return 'elementary';
-            if (str.includes('a0') || str.includes('a1') || str.includes('starter')) return 'starter';
+            if (str.includes('a1') || str.includes('a1') || str.includes('starter')) return 'starter';
             return 'starter';
         },
         pickByLevel: function(items, level, opts) {

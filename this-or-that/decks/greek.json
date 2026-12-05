@@ -1,9 +1,9 @@
 {
-  "A0_A1": {
+  "A1": {
     "appearance": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Εμφάνιση 👁️",
         "title": "Άννα",
         "age": "22 ετών",
@@ -59,7 +59,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Εμφάνιση 👁️",
         "title": "Μάρκος",
         "age": "25 ετών",
@@ -117,7 +117,7 @@
     "professions": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Επαγγέλματα 💼",
         "title": "Σεφ Γιάννης",
         "age": "30 ετών",
@@ -173,7 +173,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Επαγγέλματα 💼",
         "title": "Δρ. Σοφία",
         "age": "29 ετών",
@@ -231,7 +231,7 @@
     "properties": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Σπίτια & Ακίνητα 🏠",
         "title": "Λέανδρος",
         "age": "24 ετών",
@@ -287,7 +287,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Σπίτια & Ακίνητα 🏠",
         "title": "Ελένη",
         "age": "25 ετών",
@@ -345,7 +345,7 @@
     "character": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Χαρακτήρας & Προσωπικότητα 🧠",
         "title": "Mia",
         "age": "20",
@@ -401,7 +401,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Χαρακτήρας & Προσωπικότητα 🧠",
         "title": "David",
         "age": "25",
@@ -459,7 +459,7 @@
     "hobbies": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Χόμπι & Τρόπος Ζωής 🎨",
         "title": "Oliver",
         "age": "23",
@@ -529,7 +529,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Χόμπι & Τρόπος Ζωής 🎨",
         "title": "Emma",
         "age": "21",
@@ -587,7 +587,7 @@
     "nationalities": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Εθνικότητες & Πολιτισμός 🌍",
         "title": "Kenji",
         "age": "24",
@@ -643,7 +643,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Εθνικότητες & Πολιτισμός 🌍",
         "title": "Sofia",
         "age": "23",
@@ -715,7 +715,7 @@
     "food": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Φαγητό & Κουζίνα 🍜",
         "title": "Marco",
         "age": "23",
@@ -785,7 +785,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Φαγητό & Κουζίνα 🍜",
         "title": "Kenji",
         "age": "25",
@@ -857,7 +857,7 @@
     "travel": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Ταξίδια & Προορισμοί ✈️",
         "title": "Lucas",
         "age": "24",
@@ -923,11 +923,11 @@
           "Cold mountain trips!",
           "Swimming in the sea!"
         ],
-        "prompt": "Describe Lucas's beach vacation habits using simple A0-A1 vocabulary."
+        "prompt": "Describe Lucas's beach vacation habits using simple A1 vocabulary."
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Ταξίδια & Προορισμοί ✈️",
         "title": "Sophia",
         "age": "22",
@@ -999,7 +999,7 @@
     "entertainment": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Βιβλία, Ταινίες & Μουσική 🎬",
         "title": "Maya",
         "age": "21",
@@ -1069,7 +1069,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Βιβλία, Ταινίες & Μουσική 🎬",
         "title": "Leo",
         "age": "23",
@@ -1141,7 +1141,7 @@
     "daily_habits": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Καθημερινές Συνήθειες 🌅",
         "title": "Emma",
         "age": "22",
@@ -1211,7 +1211,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Καθημερινές Συνήθειες 🌅",
         "title": "Noah",
         "age": "24",
@@ -1283,7 +1283,7 @@
     "grammar_present": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Grammar: Present Simple 🎯",
         "grammarTarget": "Present Simple",
         "title": "Emma (Daily Routine)",
@@ -1307,7 +1307,7 @@
             "greenFlags": [
               "✓ Clear daily habit model",
               "✓ Uses 'I wake up / I live'",
-              "✓ Easy A0-A1 vocabulary"
+              "✓ Easy A1 vocabulary"
             ],
             "redFlags": [
               "✗ Wakes up very early",
@@ -1326,7 +1326,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Grammar: Present Continuous 🎯",
         "grammarTarget": "Present Continuous",
         "title": "Liam (Right Now)",

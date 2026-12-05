@@ -206,7 +206,7 @@
     ],
     "dataFiles": [],
     "externalDeps": [
-      "COSYdata (a0_a1/numbers.json)",
+      "COSYdata (a1/numbers.json)",
       "i18n/games/lucky-numbers.js"
     ]
   },

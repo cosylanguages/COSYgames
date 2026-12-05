@@ -1,9 +1,9 @@
 {
-  "A0_A1": {
+  "A1": {
     "appearance": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Apparence physique 👁️",
         "title": "Chloé",
         "age": "21 ans",
@@ -59,7 +59,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Apparence physique 👁️",
         "title": "Lucas",
         "age": "24 ans",
@@ -117,7 +117,7 @@
     "professions": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Professions & Carrières 💼",
         "title": "Chef Luc",
         "age": "32 ans",
@@ -173,7 +173,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Professions & Carrières 💼",
         "title": "Dr. Sarah",
         "age": "29 ans",
@@ -231,7 +231,7 @@
     "properties": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Logement & Immobilier 🏠",
         "title": "Léo",
         "age": "24 ans",
@@ -287,7 +287,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Logement & Immobilier 🏠",
         "title": "Lily",
         "age": "26 ans",
@@ -345,7 +345,7 @@
     "character": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Caractère & Personnalité 🧠",
         "title": "Mia",
         "age": "20",
@@ -401,7 +401,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Caractère & Personnalité 🧠",
         "title": "David",
         "age": "25",
@@ -459,7 +459,7 @@
     "hobbies": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Loisirs & Passions 🎨",
         "title": "Oliver",
         "age": "23",
@@ -529,7 +529,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Loisirs & Passions 🎨",
         "title": "Emma",
         "age": "21",
@@ -587,7 +587,7 @@
     "nationalities": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Nationalités & Cultures 🌍",
         "title": "Kenji",
         "age": "24",
@@ -643,7 +643,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Nationalités & Cultures 🌍",
         "title": "Sofia",
         "age": "23",
@@ -715,7 +715,7 @@
     "food": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Gastronomie & Cuisine 🍜",
         "title": "Marco",
         "age": "23",
@@ -785,7 +785,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Gastronomie & Cuisine 🍜",
         "title": "Kenji",
         "age": "25",
@@ -857,7 +857,7 @@
     "travel": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Voyages & Destinations ✈️",
         "title": "Lucas",
         "age": "24",
@@ -923,11 +923,11 @@
           "Cold mountain trips!",
           "Swimming in the sea!"
         ],
-        "prompt": "Describe Lucas's beach vacation habits using simple A0-A1 vocabulary."
+        "prompt": "Describe Lucas's beach vacation habits using simple A1 vocabulary."
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Voyages & Destinations ✈️",
         "title": "Sophia",
         "age": "22",
@@ -999,7 +999,7 @@
     "entertainment": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Livres, Films & Musique 🎬",
         "title": "Maya",
         "age": "21",
@@ -1069,7 +1069,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Livres, Films & Musique 🎬",
         "title": "Leo",
         "age": "23",
@@ -1141,7 +1141,7 @@
     "daily_habits": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Habitudes au quotidien 🌅",
         "title": "Emma",
         "age": "22",
@@ -1211,7 +1211,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Habitudes au quotidien 🌅",
         "title": "Noah",
         "age": "24",
@@ -1283,7 +1283,7 @@
     "grammar_present": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Grammar: Present Simple 🎯",
         "grammarTarget": "Present Simple",
         "title": "Emma (Daily Routine)",
@@ -1307,7 +1307,7 @@
             "greenFlags": [
               "✓ Clear daily habit model",
               "✓ Uses 'I wake up / I live'",
-              "✓ Easy A0-A1 vocabulary"
+              "✓ Easy A1 vocabulary"
             ],
             "redFlags": [
               "✗ Wakes up very early",
@@ -1326,7 +1326,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Grammar: Present Continuous 🎯",
         "grammarTarget": "Present Continuous",
         "title": "Liam (Right Now)",

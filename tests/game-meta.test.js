@@ -20,10 +20,11 @@ function computeTargetMeta(entry) {
   const firstLvl = levels[0];
   const lastLvl = levels[levels.length - 1];
 
-  return `${cat} · ${players} · CEFR ${firstLvl}–${lastLvl}`;
+  const range = firstLvl === lastLvl ? firstLvl : `${firstLvl}–${lastLvl}`;
+  return `${cat} · ${players} · CEFR ${range}`;
 }
 
-const ALL_CEFR = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const ALL_CEFR = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 test('game-meta.test.js - verify #go-meta formatting, game.js cleanup, and CEFR level integrity', () => {
   const rootDir = path.resolve(__dirname, '..');
@@ -66,7 +67,7 @@ test('game-meta.test.js - verify #go-meta formatting, game.js cleanup, and CEFR 
       `${entry.folder_path}game.js must not contain GAME_META constant`
     );
 
-    // 3. Assert cefr_levels is an ordered, gap-free subsequence of A0,A1,A2,B1,B2,C1,C2
+    // 3. Assert cefr_levels is an ordered, gap-free subsequence of A1,A1,A2,B1,B2,C1,C2
     const levels = entry.cefr_levels;
     assert.ok(Array.isArray(levels) && levels.length > 0, `cefr_levels for ${entry.id} must be a non-empty array`);
 

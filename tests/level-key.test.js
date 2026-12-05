@@ -36,9 +36,9 @@ test('PART C a: COSYLoader.getLevelKey vm sandbox unit test', (t) => {
     assert.strictEqual(getLevelKey('Advanced (C1)'), 'advanced');
     assert.strictEqual(getLevelKey('Proficiency (C2)'), 'proficiency');
 
-    // 2. CEFR codes A0..C2 (lower and upper case)
+    // 2. CEFR codes A1..C2 (lower and upper case)
     const cefrExpected = {
-        'a0': 'starter', 'A0': 'starter',
+        'a1': 'starter', 'A1': 'starter',
         'a1': 'starter', 'A1': 'starter',
         'a2': 'elementary', 'A2': 'elementary',
         'b1': 'intermediate', 'B1': 'intermediate',

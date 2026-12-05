@@ -9,7 +9,7 @@ Scene Match is a visual vocabulary learning game engine that renders interactive
 | --- | --- |
 | Category | Vocab & Puzzles |
 | Skill focus | vocabulary |
-| CEFR levels | A1–C2 |
+| CEFR levels | A1, A2, B1, B2, C1, C2 |
 | Learning languages | English 🇬🇧, Français 🇫🇷, Italiano 🇮🇹, Русский 🇷🇺, Ελληνικά 🇬🇷 |
 | Modes | Solo |
 | Duration | Varies by round settings; the setup screen shows the available modes. |

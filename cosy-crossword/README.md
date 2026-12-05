@@ -9,7 +9,7 @@ Solve language puzzles with tailored vocabulary clues and crosswords.
 | --- | --- |
 | Category | Vocab & Puzzles |
 | Skill focus | vocabulary |
-| CEFR levels | A1–C2 |
+| CEFR levels | A1, A2, B1, B2, C1, C2 |
 | Learning languages | English 🇬🇧 |
 | Modes | Solo |
 | Duration | Varies by round settings; the setup screen shows the available modes. |

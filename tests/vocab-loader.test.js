@@ -183,8 +183,8 @@ test('PART C(a): ensureFull fileMatch option filters basenames while preserving 
     const indexMap = {
         'id1': 'a2/jobs.json',
         'id2': 'a2/food.json',
-        'id3': 'a0_a1/jobs.json',
-        'id4': 'a0_a1/nationalities.json'
+        'id3': 'a1/jobs.json',
+        'id4': 'a1/nationalities.json'
     };
 
     const sandbox = createSandbox(async (url) => {
@@ -206,7 +206,7 @@ test('PART C(a): ensureFull fileMatch option filters basenames while preserving 
     const themeFetches = fetchedUrls.filter(u => !u.endsWith('index.json'));
     assert.strictEqual(themeFetches.length, 2);
     assert.ok(themeFetches[0].includes('a2/jobs.json'), 'Requested level A2 folder checked first');
-    assert.ok(themeFetches[1].includes('a0_a1/jobs.json'), 'Lower level A0_A1 folder checked second');
+    assert.ok(themeFetches[1].includes('a1/jobs.json'), 'Lower level A1 folder checked second');
     assert.ok(!themeFetches.some(u => u.includes('food.json') || u.includes('nationalities.json')), 'Non-matching files were not fetched');
 
     // Absent fileMatch scenario
@@ -271,8 +271,8 @@ test('PART B: hot-seat/game.js does not synthesize word + "s" for non-fallback e
 test('ensureFull - a. fetches index.json once and no more than maxFiles theme files; a second call re-uses cache', async () => {
     const fetchedUrls = [];
     const indexMap = {
-        'id1': 'a0_a1/f1.json',
-        'id2': 'a0_a1/f2.json'
+        'id1': 'a1/f1.json',
+        'id2': 'a1/f2.json'
     };
 
     const sandbox = createSandbox(async (url) => {
@@ -302,7 +302,7 @@ test('ensureFull - a. fetches index.json once and no more than maxFiles theme fi
 
 test('ensureFull - b. adapted entry shape with definitions, examples, article, gender, plural, transcription and emoji filtering', async () => {
     const indexMap = {
-        'id1': 'a0_a1/f1.json'
+        'id1': 'a1/f1.json'
     };
 
     const rawFile = [
@@ -364,9 +364,9 @@ test('ensureFull - b. adapted entry shape with definitions, examples, article, g
     });
 });
 
-test('ensureFull - c. level folder ordering: requested B1 with only a0_a1/a2 folders -> usedLevels [A2, A1], widened true; requested A1 -> widened false; A0 behaves like A1', async () => {
+test('ensureFull - c. level folder ordering: requested B1 with only a1/a2 folders -> usedLevels [A2, A1], widened true; requested A1 -> widened false; A1 behaves like A1', async () => {
     const indexMap = {
-        'id1': 'a0_a1/f1.json',
+        'id1': 'a1/f1.json',
         'id2': 'a2/f2.json'
     };
 
@@ -380,7 +380,7 @@ test('ensureFull - c. level folder ordering: requested B1 with only a0_a1/a2 fol
                 json: async () => [{ id: '1', word: 'w1', level: 'A2', form: 'noun', emoji: '⭐' }]
             };
         }
-        if (url.includes('a0_a1/f1.json')) {
+        if (url.includes('a1/f1.json')) {
             return {
                 ok: true,
                 json: async () => [{ id: '2', word: 'w2', level: 'A1', form: 'noun', emoji: '🌟' }]
@@ -389,21 +389,21 @@ test('ensureFull - c. level folder ordering: requested B1 with only a0_a1/a2 fol
         return { ok: false };
     });
 
-    // Requested B1: tries b1 (absent), then a2, then a0_a1
+    // Requested B1: tries b1 (absent), then a2, then a1
     const resB1 = await sandbox.window.COSYVocab.ensureFull('de', 'B1', { needEmoji: true, min: 2 });
     assert.strictEqual(resB1.ok, true);
     assert.strictEqual(resB1.widened, true);
     assert.deepStrictEqual(Array.from(resB1.usedLevels), ['A2', 'A1']);
 
-    // Requested A0: behaves like A1
-    const resA0 = await sandbox.window.COSYVocab.ensureFull('de', 'A0', { needEmoji: true, min: 1 });
+    // Requested A1: behaves like A1
+    const resA0 = await sandbox.window.COSYVocab.ensureFull('de', 'A1', { needEmoji: true, min: 1 });
     assert.strictEqual(resA0.ok, true);
     assert.strictEqual(resA0.widened, false);
     assert.deepStrictEqual(Array.from(resA0.usedLevels), ['A1']);
 });
 
 test('ensureFull - d. needEmoji and forms filters drop non-qualifying entries', async () => {
-    const indexMap = { 'id1': 'a0_a1/f1.json' };
+    const indexMap = { 'id1': 'a1/f1.json' };
     const rawFile = [
         { id: '1', word: 'run', level: 'A1', form: 'verb', emoji: '🏃' },
         { id: '2', word: 'cat', level: 'A1', form: 'noun', emoji: '🐱' },
@@ -429,8 +429,8 @@ test('ensureFull - e. index.json failure -> {ok:false, source:"unavailable"} wit
     assert.strictEqual(sandboxFail.window.vocabularyData, undefined);
 
     const indexMap = {
-        'id1': 'a0_a1/good.json',
-        'id2': 'a0_a1/bad.json'
+        'id1': 'a1/good.json',
+        'id2': 'a1/bad.json'
     };
 
     const sandboxPartial = createSandbox(async (url) => {
@@ -447,9 +447,9 @@ test('ensureFull - e. index.json failure -> {ok:false, source:"unavailable"} wit
 
 test('PART D a: buildLinkPuzzles returns valid puzzles with distinct words, correct themes, no markup/vague themes, deterministic with seeded rng', async () => {
     const indexMap = {
-        'id1': 'a0_a1/animals.json',
-        'id2': 'a0_a1/food.json',
-        'id3': 'a0_a1/vague.json'
+        'id1': 'a1/animals.json',
+        'id2': 'a1/food.json',
+        'id3': 'a1/vague.json'
     };
 
     const animalsFile = [
@@ -558,7 +558,7 @@ test('PART D c: Defensive filter drops entries containing <script> or markup cha
         { id: '5', word: 'elderberry', level: 'A1', form: 'noun', theme: 'food', definitions: ['a dark berry'] }
     ];
 
-    const indexMap = { 'id1': 'a0_a1/food.json' };
+    const indexMap = { 'id1': 'a1/food.json' };
 
     const sandbox = createSandbox(async (url) => {
         if (url.endsWith('search-index.json')) return { ok: true, json: async () => rawData };
@@ -649,9 +649,9 @@ test('Word Linker PART C a: COSYVocab.themeFamily maps correctly to coherent fam
 
 test('Word Linker PART C b: No generated puzzle ever contains a word from a school/work/jobs/general/common_nouns theme', async () => {
     const indexMap = {
-        'id1': 'a0_a1/school.json',
-        'id2': 'a0_a1/food.json',
-        'id3': 'a0_a1/body.json'
+        'id1': 'a1/school.json',
+        'id2': 'a1/food.json',
+        'id3': 'a1/body.json'
     };
 
     const schoolFile = [
@@ -695,9 +695,9 @@ test('Word Linker PART C b: No generated puzzle ever contains a word from a scho
 
 test('Word Linker PART C c: Odd puzzle family(odd theme) !== family(main theme); body_health vs health entries never paired', async () => {
     const indexMap = {
-        'id1': 'a0_a1/body_health.json',
-        'id2': 'a0_a1/health.json',
-        'id3': 'a0_a1/food.json'
+        'id1': 'a1/body_health.json',
+        'id2': 'a1/health.json',
+        'id3': 'a1/food.json'
     };
 
     const bodyHealthFile = [
@@ -740,9 +740,9 @@ test('Word Linker PART C c: Odd puzzle family(odd theme) !== family(main theme);
 
 test('Word Linker PART C d: A word present in two coherent families is never used (polysemy guard)', async () => {
     const indexMap = {
-        'id1': 'a0_a1/food.json',
-        'id2': 'a0_a1/nature.json',
-        'id3': 'a0_a1/animals.json'
+        'id1': 'a1/food.json',
+        'id2': 'a1/nature.json',
+        'id3': 'a1/animals.json'
     };
 
     const foodFile = [

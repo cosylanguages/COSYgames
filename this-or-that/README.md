@@ -9,7 +9,7 @@ Choose between two intriguing options and justify your choice.
 | --- | --- |
 | Category | Speaking & Fluency |
 | Skill focus | speaking |
-| CEFR levels | A0–B2 |
+| CEFR levels | A1, A2, B1, B2 |
 | Learning languages | English 🇬🇧, Français 🇫🇷, Italiano 🇮🇹, Русский 🇷🇺, Ελληνικά 🇬🇷 |
 | Modes | Solo or Group |
 | Duration | Varies by round settings; the setup screen shows the available modes. |

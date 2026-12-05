@@ -14,6 +14,6 @@ test('lucky-numbers mode list and COSYdata integration tests', async (t) => {
     });
 
     await t.test('b. COSYdata numbers endpoint path is correctly referenced', () => {
-        assert.ok(content.includes('a0_a1/numbers.json'), 'lucky-numbers/game.js should fetch COSYdata a0_a1/numbers.json');
+        assert.ok(content.includes('a1/numbers.json'), 'lucky-numbers/game.js should fetch COSYdata a1/numbers.json');
     });
 });

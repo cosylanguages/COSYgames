@@ -1,8 +1,8 @@
 {
-  "A0_A1": [
+  "A1": [
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Properties 🏠",
       "title": "Leo",
       "age": "24",
@@ -72,7 +72,7 @@
     },
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Properties 🏠",
       "title": "Lily",
       "age": "26",
@@ -128,7 +128,7 @@
     },
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Properties 🏠",
       "title": "Anna",
       "age": "20",
@@ -139,7 +139,7 @@
       "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
       "interests": [
         "#Properties",
-        "#A0-A1Level",
+        "#A1Level",
         "#Lifestyle9"
       ],
       "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -180,7 +180,7 @@
     },
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Properties 🏠",
       "title": "David",
       "age": "21",
@@ -191,7 +191,7 @@
       "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
       "interests": [
         "#Properties",
-        "#A0-A1Level",
+        "#A1Level",
         "#Lifestyle11"
       ],
       "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -232,7 +232,7 @@
     },
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Properties 🏠",
       "title": "Sophia",
       "age": "22",
@@ -243,7 +243,7 @@
       "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
       "interests": [
         "#Properties",
-        "#A0-A1Level",
+        "#A1Level",
         "#Lifestyle13"
       ],
       "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -284,7 +284,7 @@
     },
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Properties 🏠",
       "title": "Alex",
       "age": "23",
@@ -295,7 +295,7 @@
       "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
       "interests": [
         "#Properties",
-        "#A0-A1Level",
+        "#A1Level",
         "#Lifestyle15"
       ],
       "anthem": "🎵 'Fix You' by Coldplay",

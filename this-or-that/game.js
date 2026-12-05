@@ -1,7 +1,7 @@
 /**
  * games/this-or-that/game.js
  * Game logic for "This or That? (Speaking & Fluency Drills)"
- * Supports CEFR Levels (A0-A1, A2, B1, B2) & Vocabulary Decks
+ * Supports CEFR Levels (A1, A2, B1, B2) & Vocabulary Decks
  */
 (function() {
     const GAME_ID = 'thisorthat';
@@ -10,7 +10,7 @@
     const GENERAL_DILEMMAS = [
         {
             type: 'dilemma',
-            level: 'A0-A1',
+            level: 'A1',
             category: 'Daily Routine 🌅',
             title: 'Morning Person vs Night Owl',
             age: 'Forever',
@@ -84,11 +84,11 @@
               <div class="setup-field" style="margin-bottom: 1rem; text-align: left;">
                 <label style="font-weight:700; display:block; margin-bottom:0.4rem; font-size:0.9rem; color: var(--ink);">🎯 Target CEFR Level</label>
                 <select class="styled-sel" id="tot-level-sel" style="width: 100%; padding: 0.75rem; border-radius: 12px; border: 1px solid var(--border); background: var(--surface-color); color: var(--ink); font-weight:600;">
-                  <option value="A0_A1">A0–A1: Starter & Basic Words</option>
+                  <option value="A1">A1: Starter & Basic Words</option>
                   <option value="A2" selected>A2: Elementary & Daily Life</option>
                   <option value="B1">B1: Intermediate & Work/Travel</option>
                   <option value="B2">B2: Upper-Inter & Abstract Concepts</option>
-                  <option value="ALL">All Levels Combined (A0–B2)</option>
+                  <option value="ALL">All Levels Combined (A1–B2)</option>
                 </select>
               </div>
 
@@ -207,7 +207,7 @@
 
             if (deckSel === 'dilemmas') {
                 if (levelSel === 'ALL') {
-                    ['A0_A1', 'A2', 'B1', 'B2'].forEach(lvl => {
+                    ['A1', 'A2', 'B1', 'B2'].forEach(lvl => {
                         loadedCards.push(...extractCardsFromSource(activeDecksSource, lvl, 'dilemmas'));
                     });
                 } else {
@@ -216,12 +216,12 @@
                 if (loadedCards.length === 0) {
                     loadedCards = levelSel === 'ALL'
                         ? [...GENERAL_DILEMMAS]
-                        : GENERAL_DILEMMAS.filter(d => d.level === levelSel || (d.level === 'A0-A1' && levelSel.startsWith('A')));
+                        : GENERAL_DILEMMAS.filter(d => d.level === levelSel || (d.level === 'A1' && levelSel.startsWith('A')));
                     if (loadedCards.length === 0) loadedCards = [...GENERAL_DILEMMAS];
                 }
             } else {
                 if (levelSel === 'ALL') {
-                    ['A0_A1', 'A2', 'B1', 'B2'].forEach(lvl => {
+                    ['A1', 'A2', 'B1', 'B2'].forEach(lvl => {
                         const batch = extractCardsFromSource(activeDecksSource, lvl, deckSel);
                         loadedCards.push(...batch);
                     });
@@ -234,7 +234,7 @@
                 const english = await loadDeckSource('en');
                 if (english) {
                     activeDecksSource = english;
-                    ['A0_A1', 'A2', 'B1', 'B2'].forEach(lvl => {
+                    ['A1', 'A2', 'B1', 'B2'].forEach(lvl => {
                         const batch = extractCardsFromSource(activeDecksSource, lvl, deckSel);
                         loadedCards.push(...batch);
                     });

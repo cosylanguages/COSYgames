@@ -148,7 +148,6 @@
         "C2"
       ],
       "taxonomy": [
-        "A0",
         "A1",
         "A2",
         "B1",
@@ -158,7 +157,6 @@
     },
     "lucky-numbers": {
       "index": [
-        "A0",
         "A1"
       ],
       "taxonomy": []

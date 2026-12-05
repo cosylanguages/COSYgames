@@ -406,7 +406,7 @@
                             <option value="oneword" ${presetMode === 'oneword' ? 'selected' : ''}>☝️ One-Word Clue Description</option>
                             <option value="taboo" ${presetMode === 'taboo' ? 'selected' : ''}>⚡ Speed Run / Taboo (Hard Word Ban B1–B2)</option>
                             <option value="riddle" ${presetMode === 'riddle' ? 'selected' : ''}>📜 The Masterclass Riddle (Advanced C1–C2)</option>
-                            <option value="coop" ${presetMode === 'coop' ? 'selected' : ''}>🤝 Cooperative Stems (Beginner A0–A2)</option>
+                            <option value="coop" ${presetMode === 'coop' ? 'selected' : ''}>🤝 Cooperative Stems (Beginner A1–A2)</option>
                         </select>
                     </div>
 
@@ -695,7 +695,7 @@
             }
 
             // Select appropriate deck pool ensuring grammatical & lexical level appropriateness
-            const CEFR_ORDER = { a0: 1, a1: 1, a2: 2, b1: 3, b2: 4, c1: 5, c2: 6 };
+            const CEFR_ORDER = { a1: 1, a1: 1, a2: 2, b1: 3, b2: 4, c1: 5, c2: 6 };
             const reqCefrKey = (window.COSYVocab ? window.COSYVocab.levelCode(rawLevel || level) : (level || 'A1')).toLowerCase();
             const targetRank = CEFR_ORDER[reqCefrKey] || 1;
 

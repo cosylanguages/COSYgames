@@ -12,7 +12,7 @@ const DECK_FILES = {
   russian: 'russian.json',
   greek: 'greek.json'
 };
-const LEVELS = ['A0_A1', 'A2', 'B1', 'B2'];
+const LEVELS = ['A1', 'A2', 'B1', 'B2'];
 
 function readDeck(file) {
   return JSON.parse(fs.readFileSync(path.join(DECKS, file), 'utf8'));
@@ -57,7 +57,7 @@ test('the English deck backs every option in the deck selector', () => {
         `English ${category} has no cards at ${level}`
       );
     }
-    if (level !== 'A0_A1') {
+    if (level !== 'A1') {
       for (const category of grammarCategories) {
         assert.ok(
           Array.isArray(deck[level][category]) && deck[level][category].length > 0,

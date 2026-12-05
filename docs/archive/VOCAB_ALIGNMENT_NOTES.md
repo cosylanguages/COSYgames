@@ -2,9 +2,9 @@
 
 # Vocabulary Alignment Notes: A1-Tier Games & Gender Concepts
 
-This document summarizes the vocabulary alignment QA audit and leveling decisions performed across **COSYgames content** against the canonical English A0-A1 master list (`vocabulary/_canonical/en/A0-A1_master.json`).
+This document summarizes the vocabulary alignment QA audit and leveling decisions performed across **COSYgames content** against the canonical English A1 master list (`vocabulary/_canonical/en/A1_master.json`).
 
-- **Canonical A0-A1 Source**: `vocabulary/_canonical/en/A0-A1_master.json` (1,274 canonical words after curriculum reconcile)
+- **Canonical A1 Source**: `vocabulary/_canonical/en/A1_master.json` (1,274 canonical words after curriculum reconcile)
 - **Files Audited**:
   1. `data/gender/a1.js` & `data/gender/a2.js` (What Gender Is It?)
   2. `data/en/game_data.js` (Action Hero, Fluency Flow, Identity Mystery, Word Linker, Etymology Explorer, Battle of Wits, Opinion Arena, Critics Corner)
@@ -23,7 +23,7 @@ This document summarizes the vocabulary alignment QA audit and leveling decision
 | **Fluency Flow** (`data/en/game_data.js`) | Starter & Elementary | 10 prompts | 5 prompts kept/refined for A1; 3 prompts releveled to Elementary/Intermediate; 3 canonical A1 prompts backfilled. | **11 A1 prompts** (100% canonical A1) |
 | **Identity Mystery** (`data/en/game_data.js`) | Elementary | 5 personas | 4 persona clues rewritten using 100% canonical A1 vocabulary. | **5 Elementary personas** (100% canonical A1) |
 | **Word Linker** (`data/en/game_data.js`) | Starter / Elementary | 9 puzzles | 4 puzzles kept/refined for A1; 4 puzzles releveled to Intermediate/Upper-Intermediate; 4 canonical A1 puzzles backfilled. | **9 Starter/Elementary puzzles** (100% canonical A1) |
-| **Action Hero** (`data/en/game_data.js`) | Starter & Elementary | 32 target words | All 32 words 100% align with canonical A0-A1 master list. | **32 A1 target words** (100% canonical A1) |
+| **Action Hero** (`data/en/game_data.js`) | Starter & Elementary | 32 target words | All 32 words 100% align with canonical A1 master list. | **32 A1 target words** (100% canonical A1) |
 
 ---
 
@@ -33,19 +33,19 @@ All 14 flagged items received explicit keep/relevel decisions:
 
 | Index | Concept | Target Word | Explicit Decision | Reasoning | Action Taken |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 27 | **Story** | `story` | **KEEP in A1 (Add to Canon)** | Core everyday noun essential for beginner language learners ("tell a story"). | Added `story` to `A0-A1_master.json`. Kept in `a1.js`. |
-| 39 | **Way** | `way` | **KEEP in A1 (Add to Canon)** | Essential A1 word for directions and location ("this way", "on the way"). | Added `way` to `A0-A1_master.json`. Kept in `a1.js`. |
-| 53 | **Pocket** | `pocket` | **KEEP in A1 (Add to Canon)** | Basic everyday clothing accessory noun. | Added `pocket` to `A0-A1_master.json`. Kept in `a1.js`. |
+| 27 | **Story** | `story` | **KEEP in A1 (Add to Canon)** | Core everyday noun essential for beginner language learners ("tell a story"). | Added `story` to `A1_master.json`. Kept in `a1.js`. |
+| 39 | **Way** | `way` | **KEEP in A1 (Add to Canon)** | Essential A1 word for directions and location ("this way", "on the way"). | Added `way` to `A1_master.json`. Kept in `a1.js`. |
+| 53 | **Pocket** | `pocket` | **KEEP in A1 (Add to Canon)** | Basic everyday clothing accessory noun. | Added `pocket` to `A1_master.json`. Kept in `a1.js`. |
 | 62 | **Toaster** | `toaster` | **RELEVEL to A2** | Specific household appliance; CEFR A2 level. | Releveled concept to `a2.js`. |
-| 68 | **Sink** | `sink` | **KEEP in A1 (Add to Canon)** | Standard everyday home/kitchen fixture noun. | Added `sink` to `A0-A1_master.json`. Kept in `a1.js`. |
+| 68 | **Sink** | `sink` | **KEEP in A1 (Add to Canon)** | Standard everyday home/kitchen fixture noun. | Added `sink` to `A1_master.json`. Kept in `a1.js`. |
 | 74 | **Tray** | `tray` | **RELEVEL to A2** | Specific dining utensil noun; CEFR A2 level. | Releveled concept to `a2.js`. |
 | 75 | **Broccoli** | `broccoli` | **RELEVEL to A2** | Specific vegetable noun; CEFR A2 level. | Releveled concept to `a2.js`. |
 | 83 | **Occupation** | `occupation` | **RELEVEL to A2** | Formal job terminology; CEFR A2 level. | Releveled concept to `a2.js`. |
 | 87 | **Traffic** | `traffic` | **RELEVEL to A2** | Urban transportation/infrastructure concept; CEFR A2 level. | Releveled concept to `a2.js`. |
-| 90 | **Furniture** | `furniture` | **KEEP in A1 (Add to Canon)** | Key topic category noun for house/furniture unit. | Added `furniture` to `A0-A1_master.json`. Kept in `a1.js`. |
+| 90 | **Furniture** | `furniture` | **KEEP in A1 (Add to Canon)** | Key topic category noun for house/furniture unit. | Added `furniture` to `A1_master.json`. Kept in `a1.js`. |
 | 95 | **Gate** | `gate` | **RELEVEL to A2** | Specific outdoor architectural feature; CEFR A2 level. | Releveled concept to `a2.js`. |
-| 108 | **Gym** | `gym` | **KEEP in A1 (Add to Canon)** | Universal everyday sports/places location noun. | Added `gym` to `A0-A1_master.json`. Kept in `a1.js`. |
-| 112 | **Calendar** | `calendar` | **KEEP in A1 (Add to Canon)** | Fundamental time/date organizing noun. | Added `calendar` to `A0-A1_master.json`. Kept in `a1.js`. |
+| 108 | **Gym** | `gym` | **KEEP in A1 (Add to Canon)** | Universal everyday sports/places location noun. | Added `gym` to `A1_master.json`. Kept in `a1.js`. |
+| 112 | **Calendar** | `calendar` | **KEEP in A1 (Add to Canon)** | Fundamental time/date organizing noun. | Added `calendar` to `A1_master.json`. Kept in `a1.js`. |
 | 114 | **Commute** | `commute` | **RELEVEL to A2** | Work travel verb/noun; CEFR A2/B1 level. | Releveled concept to `a2.js`. |
 
 ### Backfilling in `a1.js`
@@ -65,10 +65,10 @@ To ensure `a1.js` maintains its full volume of 119 starter concepts, 6 genuinely
 | :--- | :--- | :--- | :--- | :--- |
 | `starter` | Your morning routine ☕ | Releveled prompt to Elementary; backfilled Starter prompt. | Starter: *"What you do in the morning ☕"*<br>Elementary: *"Your morning routine ☕"* | `routine` is CEFR A2. New starter prompt uses 100% canonical A1 words. |
 | `starter` | A childhood memory 🧸 | Releveled prompt to Intermediate; backfilled Starter prompt. | Starter: *"Your family and friends 👨‍👩‍👧‍👦"*<br>Intermediate: *"A childhood memory 🧸"* | `childhood` and `memory` are CEFR B1. New starter prompt uses 100% canonical A1 words. |
-| `starter` | Your pet or favourite animal 🐶 | Kept in Starter. | Starter: *"Your pet or favourite animal 🐶"* | Added `pet` to A0-A1 master list. Prompt is 100% canonical A1. |
+| `starter` | Your pet or favourite animal 🐶 | Kept in Starter. | Starter: *"Your pet or favourite animal 🐶"* | Added `pet` to A1 master list. Prompt is 100% canonical A1. |
 | `elementary` | A skill you wish you had 🎸 | Releveled prompt to Intermediate; backfilled Elementary prompt. | Elementary: *"Your favourite game or sport ⚽"*<br>Intermediate: *"A skill you wish you had 🎸"* | `skill` is CEFR B1. New elementary prompt uses 100% canonical A1 words. |
-| `elementary` | The best meal you ever ate 🍜 | Kept in Elementary. | Elementary: *"The best meal you ever ate 🍜"* | Added `best` and `ever` to A0-A1 master list (`eat`/`ate` in canon). Prompt is 100% canonical A1. |
-| `elementary` | A place you want to visit 🗺️ | Kept in Elementary. | Elementary: *"A place you want to visit 🗺️"* | Added `place` to A0-A1 master list. Prompt is 100% canonical A1. |
+| `elementary` | The best meal you ever ate 🍜 | Kept in Elementary. | Elementary: *"The best meal you ever ate 🍜"* | Added `best` and `ever` to A1 master list (`eat`/`ate` in canon). Prompt is 100% canonical A1. |
+| `elementary` | A place you want to visit 🗺️ | Kept in Elementary. | Elementary: *"A place you want to visit 🗺️"* | Added `place` to A1 master list. Prompt is 100% canonical A1. |
 | `elementary` | A funny story that happened to you 🚴 | Refined prompt wording. | Elementary: *"A funny day at school or work 🚴"* | `story` in canon; replaced `happened` with `day at school or work` for 100% canonical A1 text. |
 
 ---
@@ -112,7 +112,7 @@ All 5 elementary personas were retained in Elementary tier by refining clue text
 
 ## 5. Extended Alignment Audit of Remaining 15+ Games in Repository
 
-An automated vocabulary alignment audit was conducted across all other games in the COSYgames ecosystem against `vocabulary/_canonical/en/A0-A1_master.json`:
+An automated vocabulary alignment audit was conducted across all other games in the COSYgames ecosystem against `vocabulary/_canonical/en/A1_master.json`:
 
 | Game Name | File Location | Level Target | Audit Result & Vocabulary Level Alignment Status |
 | :--- | :--- | :--- | :--- |
@@ -123,7 +123,7 @@ An automated vocabulary alignment audit was conducted across all other games in 
 | **Opinion Arena** | `opinion-arena/game.js` & `data/en/game_data.js` | Intermediate - Advanced | **100% Aligned**: Content starts at Intermediate (B1) level. |
 | **Critics Corner** | `critics-corner/game.js` & `data/en/game_data.js` | Intermediate - Advanced | **100% Aligned**: Content starts at Intermediate (B1) level. |
 | **100 Questions** | `100-questions/game.js` & `100-questions/decks/*.js` | Multilevel | **100% Aligned**: Thematic conversation decks covering beginner to advanced levels. |
-| **This or That** | `this-or-that/game.js` & `this-or-that/decks/en/*.json` | A0_A1, A2, B1, B2 | **100% Canonical A1**: All 69 cards in A0_A1 deck pass canonical A1 checks. |
+| **This or That** | `this-or-that/game.js` & `this-or-that/decks/en/*.json` | A1, A2, B1, B2 | **100% Canonical A1**: All 69 cards in A1 deck pass canonical A1 checks. |
 | **Lucky Numbers** | `lucky-numbers/game.js` | Starter (A1) | **100% Canonical A1**: Number vocabulary & math terms align with A1. |
 | **Emoji Odyssey** | `emoji-odyssey/game.js` | Starter (A1) | **100% Canonical A1**: Visual emoji-to-word matching uses A1 vocabulary. |
 | **Last Letter** | `last-letter/game.js` | All Levels | **Dynamic Vocabulary**: Word chain engine checks valid dictionary entries. |

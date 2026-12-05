@@ -6,7 +6,6 @@
   "category": "Vocab & Puzzles",
   "skillFocus": "listening",
   "cefrLevels": [
-    "A0",
     "A1"
   ],
   "learningLanguages": [
@@ -29,7 +28,7 @@
   "duration": "varies-by-round-settings",
   "dataFiles": [],
   "externalDependencies": [
-    "COSYdata (a0_a1/numbers.json)",
+    "COSYdata (a1/numbers.json)",
     "i18n/games/lucky-numbers.js"
   ],
   "discovery": {

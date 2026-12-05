@@ -455,7 +455,6 @@
     "description_key": "desc_lucky_numbers",
     "category": "Vocab & Puzzles",
     "cefr_levels": [
-      "A0",
       "A1"
     ],
     "learning_languages": [
@@ -552,7 +551,6 @@
     "description_key": "desc_this_or_that",
     "category": "Speaking & Fluency",
     "cefr_levels": [
-      "A0",
       "A1",
       "A2",
       "B1",

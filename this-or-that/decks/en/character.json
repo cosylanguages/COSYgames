@@ -1,8 +1,8 @@
 {
-  "A0_A1": [
+  "A1": [
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Character Traits 🧠",
       "title": "Mia",
       "age": "20",
@@ -58,7 +58,7 @@
     },
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Character Traits 🧠",
       "title": "David",
       "age": "25",
@@ -114,7 +114,7 @@
     },
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Character Traits 🧠",
       "title": "Anna",
       "age": "20",
@@ -125,7 +125,7 @@
       "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
       "interests": [
         "#Character",
-        "#A0-A1Level",
+        "#A1Level",
         "#Lifestyle9"
       ],
       "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -166,7 +166,7 @@
     },
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Character Traits 🧠",
       "title": "David",
       "age": "21",
@@ -177,7 +177,7 @@
       "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
       "interests": [
         "#Character",
-        "#A0-A1Level",
+        "#A1Level",
         "#Lifestyle11"
       ],
       "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -218,7 +218,7 @@
     },
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Character Traits 🧠",
       "title": "Sophia",
       "age": "22",
@@ -229,7 +229,7 @@
       "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
       "interests": [
         "#Character",
-        "#A0-A1Level",
+        "#A1Level",
         "#Lifestyle13"
       ],
       "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -270,7 +270,7 @@
     },
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Character Traits 🧠",
       "title": "Alex",
       "age": "23",
@@ -281,7 +281,7 @@
       "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
       "interests": [
         "#Character",
-        "#A0-A1Level",
+        "#A1Level",
         "#Lifestyle15"
       ],
       "anthem": "🎵 'Fix You' by Coldplay",

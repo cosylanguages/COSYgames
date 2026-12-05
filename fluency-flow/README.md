@@ -9,7 +9,7 @@ Spin for a random topic and speak for 1–5 minutes without stopping. Flow, not 
 | --- | --- |
 | Category | Speaking & Fluency |
 | Skill focus | fluency |
-| CEFR levels | A1–C2 |
+| CEFR levels | A1, A2, B1, B2, C1, C2 |
 | Learning languages | English 🇬🇧, Français 🇫🇷, Español 🇪🇸, Deutsch 🇩🇪, Italiano 🇮🇹, Русский 🇷🇺, Ελληνικά 🇬🇷, Português 🇵🇹, Башҡортса 🇷🇺, Татарча 🇷🇺 |
 | Modes | Solo or Group |
 | Duration | Varies by round settings; the setup screen shows the available modes. |

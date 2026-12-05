@@ -1,8 +1,8 @@
 {
-  "A0_A1": [
+  "A1": [
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Grammar: Present Simple 🎯",
       "grammarTarget": "Present Simple",
       "title": "Emma (Daily Routine)",
@@ -26,7 +26,7 @@
           "greenFlags": [
             "✓ Clear daily habit model",
             "✓ Uses 'I wake up / I live'",
-            "✓ Easy A0-A1 vocabulary"
+            "✓ Easy A1 vocabulary"
           ],
           "redFlags": [
             "✗ Wakes up very early",
@@ -45,7 +45,7 @@
     },
     {
       "type": "profile",
-      "level": "A0-A1",
+      "level": "A1",
       "category": "Grammar: Present Continuous 🎯",
       "grammarTarget": "Present Continuous",
       "title": "Liam (Right Now)",

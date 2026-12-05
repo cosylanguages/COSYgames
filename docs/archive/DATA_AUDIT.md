@@ -24,13 +24,13 @@ To avoid duplication and drift while retaining full offline capability:
 
 | Local Dataset Path | Target Game(s) | Words/Items Audited | COSYdata Canonical Overlap | Status & Notes |
 | :--- | :--- | :---: | :---: | :--- |
-| `data/gender/a1.js` & `a2.js` | What Gender Is It? | 119 starter concepts | 100% (119/119) | All starter concepts mapped and reconciled with canonical `A0-A1_master.json`. |
-| `data/en/game_data.js` | Action Hero | 32 action verbs | 100% (32/32) | All 32 verbs align with canonical A0-A1 master list. |
+| `data/gender/a1.js` & `a2.js` | What Gender Is It? | 119 starter concepts | 100% (119/119) | All starter concepts mapped and reconciled with canonical `A1_master.json`. |
+| `data/en/game_data.js` | Action Hero | 32 action verbs | 100% (32/32) | All 32 verbs align with canonical A1 master list. |
 | `data/en/game_data.js` | Fluency Flow | 11 starter prompts | 100% (11/11) | Refined to use 100% canonical A1 vocabulary. |
 | `data/en/game_data.js` | Identity Mystery | 5 starter personas | 100% (5/5) | Persona clue descriptions rewritten using canonical A1 words. |
 | `data/en/game_data.js` | Word Linker | 9 starter puzzles | 100% (9/9) | Starter/Elementary puzzles aligned with canonical A1 vocabulary. |
 | `data/scenes/*.js` | Scene Match | ~50 room hotspots | ~85% overlap | Visual room vocabulary (house, furniture, kitchen). High overlap with COSYdata A1-A2 topics. |
-| `this-or-that/decks/` | This or That? | 69 A0-A1 cards | 100% (69/69) | A0-A1 deck audited and reconciled with canonical vocabulary. |
+| `this-or-that/decks/` | This or That? | 69 A1 cards | 100% (69/69) | A1 deck audited and reconciled with canonical vocabulary. |
 | `100-questions/decks/` | 100 Questions | ~100 prompts | Prompts/Questions | Conversation card prompts; overlap in core vocabulary. |
 | `data/shared/` | Etymology & Doublets | ~500 entries | Cross-Language Dataset | Shared etymology network, false friends, and doublets datasets. |
 

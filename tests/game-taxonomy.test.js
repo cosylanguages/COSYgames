@@ -14,7 +14,7 @@ test('Shared game taxonomy stays aligned with the hub', () => {
   assert.equal(taxonomy.games.length, 18, 'taxonomy should describe all 18 games');
   assert.equal(new Set(taxonomy.games.map(game => game.id)).size, 18, 'game IDs must be unique');
   assert.equal(new Set(taxonomy.categories.map(category => category.id)).size, taxonomy.categories.length, 'category IDs must be unique');
-  assert.deepEqual(taxonomy.cefrLevels.map(level => level.id), ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+  assert.deepEqual(taxonomy.cefrLevels.map(level => level.id), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
 
   const categoryIds = new Set(taxonomy.categories.map(category => category.id));
   const audienceIds = new Set(taxonomy.audiences.map(audience => audience.id));
@@ -65,7 +65,7 @@ test('Shared game taxonomy stays aligned with the hub', () => {
 
   const thisOrThat = taxonomy.games.find(game => game.id === 'this-or-that');
   assert.equal(thisOrThat.contentSets.length, 12, 'This or That should tag all twelve English decks');
-  assert.ok(thisOrThat.contentSets.every(set => set.levelBuckets && set.levelBuckets['A0-A1']), 'This or That decks should preserve their source CEFR buckets');
+  assert.ok(thisOrThat.contentSets.every(set => set.levelBuckets && set.levelBuckets['A1']), 'This or That decks should preserve their source CEFR buckets');
 
   const questions = taxonomy.games.find(game => game.id === '100-questions');
   assert.equal(questions.contentSets.length, 8, '100 Questions should tag all eight current decks');

@@ -2,7 +2,7 @@
 
 ## 1. Executive Summary & Vision
 
-The **"Guess!" Franchise** is a scalable, multi-edition language-learning game platform designed for interactive play across diverse learning environments. It unifies and expands upon the core question prompts of discovery (Who, What, Where, and When) across CEFR proficiency tiers (A0 through C2).
+The **"Guess!" Franchise** is a scalable, multi-edition language-learning game platform designed for interactive play across diverse learning environments. It unifies and expands upon the core question prompts of discovery (Who, What, Where, and When) across CEFR proficiency tiers (A1 through C2).
 
 ### 1.1 Games absorbed into the franchise
 
@@ -95,7 +95,7 @@ To solve this across Online, In-Person, and Hybrid play without requiring comple
 
 | CEFR Tier | Linguistic Focus | Game Mechanics & Clue Style | Example (Category: Animals) |
 | :--- | :--- | :--- | :--- |
-| **A0 – A2 (Beginner)** | High-frequency concrete vocabulary, basic adjectives, colors, sizes, simple present/past. | **Cooperative Clues**: Structured sentence stems (*"It is small. It is green. It jumps. It says ribbit."*). Visual emoji/icons. | *Frog* |
+| **A1 – A2 (Beginner)** | High-frequency concrete vocabulary, basic adjectives, colors, sizes, simple present/past. | **Cooperative Clues**: Structured sentence stems (*"It is small. It is green. It jumps. It says ribbit."*). Visual emoji/icons. | *Frog* |
 | **B1 – B2 (Intermediate)** | Synonyms, relative clauses, conditional sentences, passive voice, habitats, functions. | **Speed Run / Taboo**: 60-second timer sprint. Clue-givers must define the target word without using 3–5 forbidden root words. Acting/charades options. | *Chameleon* (Forbidden: lizard, color, blend, reptile) |
 | **C1 – C2 (Advanced)** | Idioms, nuance, academic/technical register, formal deduction. | **The Masterclass Riddle**: Formal, cryptic, or philosophical definitions requiring circumlocution and contextual deduction. | *Platypus* (*"An amphibious monotreme of Gondwanan heritage exhibiting electroreception and venomous spurs."*) |
 

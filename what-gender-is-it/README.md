@@ -9,7 +9,7 @@ Master noun genders with speed rounds and grammar memory triggers.
 | --- | --- |
 | Category | Vocab & Puzzles |
 | Skill focus | grammar |
-| CEFR levels | A1–C2 |
+| CEFR levels | A1, A2, B1, B2, C1, C2 |
 | Learning languages | Français 🇫🇷, Español 🇪🇸, Italiano 🇮🇹, Deutsch 🇩🇪, Русский 🇷🇺, Ελληνικά 🇬🇷, Brezhoneg 🏴 |
 | Modes | Solo |
 | Duration | Varies by round settings; the setup screen shows the available modes. |

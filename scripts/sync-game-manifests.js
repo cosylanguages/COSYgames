@@ -20,7 +20,7 @@ const {
 
 const START = '<!-- cosy:manifest:start -->';
 const END = '<!-- cosy:manifest:end -->';
-const ALL_CEFR = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const ALL_CEFR = ['A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 function formatLevels(levels) {
   if (!levels || levels.length === 0) return 'Not CEFR-assessed (uses difficulty modes)';

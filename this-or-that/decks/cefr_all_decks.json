@@ -1,9 +1,9 @@
 {
-  "A0_A1": {
+  "A1": {
     "appearance": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Physical Appearance 👁️",
         "title": "Anna",
         "age": "22",
@@ -73,7 +73,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Physical Appearance 👁️",
         "title": "Marco",
         "age": "25",
@@ -129,7 +129,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Physical Appearance 👁️",
         "title": "Anna",
         "age": "20",
@@ -140,7 +140,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Appearance",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle9"
         ],
         "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -181,7 +181,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Physical Appearance 👁️",
         "title": "David",
         "age": "21",
@@ -192,7 +192,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Appearance",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle11"
         ],
         "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -233,7 +233,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Physical Appearance 👁️",
         "title": "Sophia",
         "age": "22",
@@ -244,7 +244,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Appearance",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle13"
         ],
         "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -285,7 +285,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Physical Appearance 👁️",
         "title": "Alex",
         "age": "23",
@@ -296,7 +296,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Appearance",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle15"
         ],
         "anthem": "🎵 'Fix You' by Coldplay",
@@ -339,7 +339,7 @@
     "professions": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Professions 💼",
         "title": "Chef John",
         "age": "30",
@@ -409,7 +409,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Professions 💼",
         "title": "Dr. Sarah",
         "age": "31",
@@ -465,7 +465,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Professions 💼",
         "title": "Anna",
         "age": "20",
@@ -476,7 +476,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Professions",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle9"
         ],
         "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -517,7 +517,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Professions 💼",
         "title": "David",
         "age": "21",
@@ -528,7 +528,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Professions",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle11"
         ],
         "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -569,7 +569,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Professions 💼",
         "title": "Sophia",
         "age": "22",
@@ -580,7 +580,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Professions",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle13"
         ],
         "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -621,7 +621,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Professions 💼",
         "title": "Alex",
         "age": "23",
@@ -632,7 +632,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Professions",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle15"
         ],
         "anthem": "🎵 'Fix You' by Coldplay",
@@ -675,7 +675,7 @@
     "properties": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Properties 🏠",
         "title": "Leo",
         "age": "24",
@@ -745,7 +745,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Properties 🏠",
         "title": "Lily",
         "age": "26",
@@ -801,7 +801,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Properties 🏠",
         "title": "Anna",
         "age": "20",
@@ -812,7 +812,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Properties",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle9"
         ],
         "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -853,7 +853,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Properties 🏠",
         "title": "David",
         "age": "21",
@@ -864,7 +864,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Properties",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle11"
         ],
         "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -905,7 +905,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Properties 🏠",
         "title": "Sophia",
         "age": "22",
@@ -916,7 +916,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Properties",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle13"
         ],
         "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -957,7 +957,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Properties 🏠",
         "title": "Alex",
         "age": "23",
@@ -968,7 +968,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Properties",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle15"
         ],
         "anthem": "🎵 'Fix You' by Coldplay",
@@ -1011,7 +1011,7 @@
     "character": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Character Traits 🧠",
         "title": "Mia",
         "age": "20",
@@ -1067,7 +1067,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Character Traits 🧠",
         "title": "David",
         "age": "25",
@@ -1123,7 +1123,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Character Traits 🧠",
         "title": "Anna",
         "age": "20",
@@ -1134,7 +1134,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Character",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle9"
         ],
         "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -1175,7 +1175,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Character Traits 🧠",
         "title": "David",
         "age": "21",
@@ -1186,7 +1186,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Character",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle11"
         ],
         "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -1227,7 +1227,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Character Traits 🧠",
         "title": "Sophia",
         "age": "22",
@@ -1238,7 +1238,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Character",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle13"
         ],
         "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -1279,7 +1279,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Character Traits 🧠",
         "title": "Alex",
         "age": "23",
@@ -1290,7 +1290,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Character",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle15"
         ],
         "anthem": "🎵 'Fix You' by Coldplay",
@@ -1333,7 +1333,7 @@
     "hobbies": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Hobbies 🎨",
         "title": "Oliver",
         "age": "23",
@@ -1403,7 +1403,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Hobbies 🎨",
         "title": "Emma",
         "age": "21",
@@ -1459,7 +1459,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Hobbies 🎨",
         "title": "Anna",
         "age": "20",
@@ -1470,7 +1470,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Hobbies",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle9"
         ],
         "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -1511,7 +1511,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Hobbies 🎨",
         "title": "David",
         "age": "21",
@@ -1522,7 +1522,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Hobbies",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle11"
         ],
         "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -1563,7 +1563,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Hobbies 🎨",
         "title": "Sophia",
         "age": "22",
@@ -1574,7 +1574,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Hobbies",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle13"
         ],
         "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -1615,7 +1615,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Hobbies 🎨",
         "title": "Alex",
         "age": "23",
@@ -1626,7 +1626,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Hobbies",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle15"
         ],
         "anthem": "🎵 'Fix You' by Coldplay",
@@ -1669,7 +1669,7 @@
     "nationalities": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Nationalities & Cultures 🌍",
         "title": "Kenji",
         "age": "24",
@@ -1725,7 +1725,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Nationalities & Cultures 🌍",
         "title": "Sofia",
         "age": "23",
@@ -1795,7 +1795,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Nationalities & Cultures 🌍",
         "title": "Anna",
         "age": "20",
@@ -1806,7 +1806,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Nationalities",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle9"
         ],
         "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -1847,7 +1847,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Nationalities & Cultures 🌍",
         "title": "David",
         "age": "21",
@@ -1858,7 +1858,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Nationalities",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle11"
         ],
         "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -1899,7 +1899,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Nationalities & Cultures 🌍",
         "title": "Sophia",
         "age": "22",
@@ -1910,7 +1910,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Nationalities",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle13"
         ],
         "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -1951,7 +1951,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Nationalities & Cultures 🌍",
         "title": "Alex",
         "age": "23",
@@ -1962,7 +1962,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Nationalities",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle15"
         ],
         "anthem": "🎵 'Fix You' by Coldplay",
@@ -2005,7 +2005,7 @@
     "food": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Food & Cuisine 🍜",
         "title": "Marco",
         "age": "23",
@@ -2075,7 +2075,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Food & Cuisine 🍜",
         "title": "Kenji",
         "age": "25",
@@ -2145,7 +2145,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Food & Cuisine 🍜",
         "title": "Anna",
         "age": "20",
@@ -2156,7 +2156,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Food",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle9"
         ],
         "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -2197,7 +2197,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Food & Cuisine 🍜",
         "title": "David",
         "age": "21",
@@ -2208,7 +2208,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Food",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle11"
         ],
         "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -2249,7 +2249,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Food & Cuisine 🍜",
         "title": "Sophia",
         "age": "22",
@@ -2260,7 +2260,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Food",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle13"
         ],
         "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -2301,7 +2301,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Food & Cuisine 🍜",
         "title": "Alex",
         "age": "23",
@@ -2312,7 +2312,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Food",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle15"
         ],
         "anthem": "🎵 'Fix You' by Coldplay",
@@ -2355,7 +2355,7 @@
     "travel": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Travel & Destinations ✈️",
         "title": "Lucas",
         "age": "24",
@@ -2421,11 +2421,11 @@
           "Cold mountain trips!",
           "Swimming in the sea!"
         ],
-        "prompt": "Describe Lucas's beach vacation habits using simple A0-A1 vocabulary."
+        "prompt": "Describe Lucas's beach vacation habits using simple A1 vocabulary."
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Travel & Destinations ✈️",
         "title": "Sophia",
         "age": "22",
@@ -2495,7 +2495,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Travel & Destinations ✈️",
         "title": "Anna",
         "age": "20",
@@ -2506,7 +2506,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Travel",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle9"
         ],
         "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -2547,7 +2547,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Travel & Destinations ✈️",
         "title": "David",
         "age": "21",
@@ -2558,7 +2558,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Travel",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle11"
         ],
         "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -2599,7 +2599,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Travel & Destinations ✈️",
         "title": "Sophia",
         "age": "22",
@@ -2610,7 +2610,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Travel",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle13"
         ],
         "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -2651,7 +2651,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Travel & Destinations ✈️",
         "title": "Alex",
         "age": "23",
@@ -2662,7 +2662,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Travel",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle15"
         ],
         "anthem": "🎵 'Fix You' by Coldplay",
@@ -2705,7 +2705,7 @@
     "entertainment": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Books, Films & Music 🎬",
         "title": "Maya",
         "age": "21",
@@ -2775,7 +2775,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Books, Films & Music 🎬",
         "title": "Leo",
         "age": "23",
@@ -2845,7 +2845,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Books, Films & Music 🎬",
         "title": "Anna",
         "age": "20",
@@ -2856,7 +2856,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Entertainment",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle9"
         ],
         "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -2897,7 +2897,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Books, Films & Music 🎬",
         "title": "David",
         "age": "21",
@@ -2908,7 +2908,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Entertainment",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle11"
         ],
         "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -2949,7 +2949,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Books, Films & Music 🎬",
         "title": "Sophia",
         "age": "22",
@@ -2960,7 +2960,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Entertainment",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle13"
         ],
         "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -3001,7 +3001,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Books, Films & Music 🎬",
         "title": "Alex",
         "age": "23",
@@ -3012,7 +3012,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Entertainment",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle15"
         ],
         "anthem": "🎵 'Fix You' by Coldplay",
@@ -3055,7 +3055,7 @@
     "daily_habits": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Daily Routines & Habits 🌅",
         "title": "Emma",
         "age": "22",
@@ -3125,7 +3125,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Daily Routines & Habits 🌅",
         "title": "Noah",
         "age": "24",
@@ -3195,7 +3195,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Daily Routines & Habits 🌅",
         "title": "Anna",
         "age": "20",
@@ -3206,7 +3206,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Daily_habits",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle9"
         ],
         "anthem": "🎵 'Shake It Off' by Taylor Swift",
@@ -3247,7 +3247,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Daily Routines & Habits 🌅",
         "title": "David",
         "age": "21",
@@ -3258,7 +3258,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Daily_habits",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle11"
         ],
         "anthem": "🎵 'Happy' by Pharrell Williams",
@@ -3299,7 +3299,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Daily Routines & Habits 🌅",
         "title": "Sophia",
         "age": "22",
@@ -3310,7 +3310,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Daily_habits",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle13"
         ],
         "anthem": "🎵 'Sweet Caroline' by Neil Diamond",
@@ -3351,7 +3351,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Daily Routines & Habits 🌅",
         "title": "Alex",
         "age": "23",
@@ -3362,7 +3362,7 @@
         "visualDescription": "Friendly person in a stylish jacket with short hair and an expressive smile.",
         "interests": [
           "#Daily_habits",
-          "#A0-A1Level",
+          "#A1Level",
           "#Lifestyle15"
         ],
         "anthem": "🎵 'Fix You' by Coldplay",
@@ -3405,7 +3405,7 @@
     "grammar_present": [
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Grammar: Present Simple 🎯",
         "grammarTarget": "Present Simple",
         "title": "Emma (Daily Routine)",
@@ -3429,7 +3429,7 @@
             "greenFlags": [
               "✓ Clear daily habit model",
               "✓ Uses 'I wake up / I live'",
-              "✓ Easy A0-A1 vocabulary"
+              "✓ Easy A1 vocabulary"
             ],
             "redFlags": [
               "✗ Wakes up very early",
@@ -3448,7 +3448,7 @@
       },
       {
         "type": "profile",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Grammar: Present Continuous 🎯",
         "grammarTarget": "Present Continuous",
         "title": "Liam (Right Now)",
@@ -3496,7 +3496,7 @@
     "dilemmas": [
       {
         "type": "dilemma",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Daily Routine 🌅",
         "title": "Morning Person vs Night Owl",
         "age": "Forever",
@@ -3516,163 +3516,163 @@
       },
       {
         "type": "dilemma",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Dilemmas ⚖️",
         "title": "Anna's Dilemma #5",
-        "age": "CEFR A0-A1",
+        "age": "CEFR A1",
         "location": "📍 Worldwide",
         "verified": true,
         "optionA": {
           "emoji": "🅰️",
           "title": "Option A #5",
-          "desc": "Description for Option A in dilemma #5 at A0-A1 level."
+          "desc": "Description for Option A in dilemma #5 at A1 level."
         },
         "optionB": {
           "emoji": "🅱️",
           "title": "Option B #5",
-          "desc": "Description for Option B in dilemma #5 at A0-A1 level."
+          "desc": "Description for Option B in dilemma #5 at A1 level."
         },
-        "prompt": "Which option do you prefer and why? Explain your choice in A0-A1 English."
+        "prompt": "Which option do you prefer and why? Explain your choice in A1 English."
       },
       {
         "type": "dilemma",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Dilemmas ⚖️",
         "title": "David's Dilemma #7",
-        "age": "CEFR A0-A1",
+        "age": "CEFR A1",
         "location": "📍 Worldwide",
         "verified": true,
         "optionA": {
           "emoji": "🅰️",
           "title": "Option A #7",
-          "desc": "Description for Option A in dilemma #7 at A0-A1 level."
+          "desc": "Description for Option A in dilemma #7 at A1 level."
         },
         "optionB": {
           "emoji": "🅱️",
           "title": "Option B #7",
-          "desc": "Description for Option B in dilemma #7 at A0-A1 level."
+          "desc": "Description for Option B in dilemma #7 at A1 level."
         },
-        "prompt": "Which option do you prefer and why? Explain your choice in A0-A1 English."
+        "prompt": "Which option do you prefer and why? Explain your choice in A1 English."
       },
       {
         "type": "dilemma",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Dilemmas ⚖️",
         "title": "Sophia's Dilemma #9",
-        "age": "CEFR A0-A1",
+        "age": "CEFR A1",
         "location": "📍 Worldwide",
         "verified": true,
         "optionA": {
           "emoji": "🅰️",
           "title": "Option A #9",
-          "desc": "Description for Option A in dilemma #9 at A0-A1 level."
+          "desc": "Description for Option A in dilemma #9 at A1 level."
         },
         "optionB": {
           "emoji": "🅱️",
           "title": "Option B #9",
-          "desc": "Description for Option B in dilemma #9 at A0-A1 level."
+          "desc": "Description for Option B in dilemma #9 at A1 level."
         },
-        "prompt": "Which option do you prefer and why? Explain your choice in A0-A1 English."
+        "prompt": "Which option do you prefer and why? Explain your choice in A1 English."
       },
       {
         "type": "dilemma",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Dilemmas ⚖️",
         "title": "Alex's Dilemma #11",
-        "age": "CEFR A0-A1",
+        "age": "CEFR A1",
         "location": "📍 Worldwide",
         "verified": true,
         "optionA": {
           "emoji": "🅰️",
           "title": "Option A #11",
-          "desc": "Description for Option A in dilemma #11 at A0-A1 level."
+          "desc": "Description for Option A in dilemma #11 at A1 level."
         },
         "optionB": {
           "emoji": "🅱️",
           "title": "Option B #11",
-          "desc": "Description for Option B in dilemma #11 at A0-A1 level."
+          "desc": "Description for Option B in dilemma #11 at A1 level."
         },
-        "prompt": "Which option do you prefer and why? Explain your choice in A0-A1 English."
+        "prompt": "Which option do you prefer and why? Explain your choice in A1 English."
       },
       {
         "type": "dilemma",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Dilemmas ⚖️",
         "title": "Freja's Dilemma #13",
-        "age": "CEFR A0-A1",
+        "age": "CEFR A1",
         "location": "📍 Worldwide",
         "verified": true,
         "optionA": {
           "emoji": "🅰️",
           "title": "Option A #13",
-          "desc": "Description for Option A in dilemma #13 at A0-A1 level."
+          "desc": "Description for Option A in dilemma #13 at A1 level."
         },
         "optionB": {
           "emoji": "🅱️",
           "title": "Option B #13",
-          "desc": "Description for Option B in dilemma #13 at A0-A1 level."
+          "desc": "Description for Option B in dilemma #13 at A1 level."
         },
-        "prompt": "Which option do you prefer and why? Explain your choice in A0-A1 English."
+        "prompt": "Which option do you prefer and why? Explain your choice in A1 English."
       },
       {
         "type": "dilemma",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Dilemmas ⚖️",
         "title": "Marcus's Dilemma #15",
-        "age": "CEFR A0-A1",
+        "age": "CEFR A1",
         "location": "📍 Worldwide",
         "verified": true,
         "optionA": {
           "emoji": "🅰️",
           "title": "Option A #15",
-          "desc": "Description for Option A in dilemma #15 at A0-A1 level."
+          "desc": "Description for Option A in dilemma #15 at A1 level."
         },
         "optionB": {
           "emoji": "🅱️",
           "title": "Option B #15",
-          "desc": "Description for Option B in dilemma #15 at A0-A1 level."
+          "desc": "Description for Option B in dilemma #15 at A1 level."
         },
-        "prompt": "Which option do you prefer and why? Explain your choice in A0-A1 English."
+        "prompt": "Which option do you prefer and why? Explain your choice in A1 English."
       },
       {
         "type": "dilemma",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Dilemmas ⚖️",
         "title": "Aria's Dilemma #17",
-        "age": "CEFR A0-A1",
+        "age": "CEFR A1",
         "location": "📍 Worldwide",
         "verified": true,
         "optionA": {
           "emoji": "🅰️",
           "title": "Option A #17",
-          "desc": "Description for Option A in dilemma #17 at A0-A1 level."
+          "desc": "Description for Option A in dilemma #17 at A1 level."
         },
         "optionB": {
           "emoji": "🅱️",
           "title": "Option B #17",
-          "desc": "Description for Option B in dilemma #17 at A0-A1 level."
+          "desc": "Description for Option B in dilemma #17 at A1 level."
         },
-        "prompt": "Which option do you prefer and why? Explain your choice in A0-A1 English."
+        "prompt": "Which option do you prefer and why? Explain your choice in A1 English."
       },
       {
         "type": "dilemma",
-        "level": "A0-A1",
+        "level": "A1",
         "category": "Dilemmas ⚖️",
         "title": "Soren's Dilemma #19",
-        "age": "CEFR A0-A1",
+        "age": "CEFR A1",
         "location": "📍 Worldwide",
         "verified": true,
         "optionA": {
           "emoji": "🅰️",
           "title": "Option A #19",
-          "desc": "Description for Option A in dilemma #19 at A0-A1 level."
+          "desc": "Description for Option A in dilemma #19 at A1 level."
         },
         "optionB": {
           "emoji": "🅱️",
           "title": "Option B #19",
-          "desc": "Description for Option B in dilemma #19 at A0-A1 level."
+          "desc": "Description for Option B in dilemma #19 at A1 level."
         },
-        "prompt": "Which option do you prefer and why? Explain your choice in A0-A1 English."
+        "prompt": "Which option do you prefer and why? Explain your choice in A1 English."
       }
     ]
   },

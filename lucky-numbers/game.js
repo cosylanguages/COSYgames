@@ -44,7 +44,7 @@
             ? window.COSY_DATA_BASE
             : 'https://cosylanguages.github.io/COSYdata/vocabulary';
 
-        const url = `${baseUrl}/${lang}/a0_a1/numbers.json`;
+        const url = `${baseUrl}/${lang}/a1/numbers.json`;
 
         try {
             const res = await fetch(url);

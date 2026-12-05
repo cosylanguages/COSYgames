@@ -9,7 +9,7 @@ Practice numbers, counting, and math expressively in your target language.
 | --- | --- |
 | Category | Vocab & Puzzles |
 | Skill focus | listening |
-| CEFR levels | A0, A1 |
+| CEFR levels | A1 |
 | Learning languages | English 🇬🇧, Français 🇫🇷, Español 🇪🇸, Deutsch 🇩🇪, Italiano 🇮🇹, Русский 🇷🇺, Ελληνικά 🇬🇷 |
 | Modes | Solo or Group |
 | Duration | Varies by round settings; the setup screen shows the available modes. |
@@ -18,7 +18,7 @@ Practice numbers, counting, and math expressively in your target language.
 **Data and dependencies**
 
 - None listed in `GAMES_INVENTORY.json`.
-- **External dependencies:** `COSYdata (a0_a1/numbers.json)`, `i18n/games/lucky-numbers.js`
+- **External dependencies:** `COSYdata (a1/numbers.json)`, `i18n/games/lucky-numbers.js`
 - **Discovery topics:** words-grammar, everyday-life
 
 **Contract**
