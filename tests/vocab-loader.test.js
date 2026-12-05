@@ -396,10 +396,10 @@ test('ensureFull - c. level folder ordering: requested B1 with only a1/a2 folder
     assert.deepStrictEqual(Array.from(resB1.usedLevels), ['A2', 'A1']);
 
     // Requested A1: behaves like A1
-    const resA0 = await sandbox.window.COSYVocab.ensureFull('de', 'A1', { needEmoji: true, min: 1 });
-    assert.strictEqual(resA0.ok, true);
-    assert.strictEqual(resA0.widened, false);
-    assert.deepStrictEqual(Array.from(resA0.usedLevels), ['A1']);
+    const resA1 = await sandbox.window.COSYVocab.ensureFull('de', 'A1', { needEmoji: true, min: 1 });
+    assert.strictEqual(resA1.ok, true);
+    assert.strictEqual(resA1.widened, false);
+    assert.deepStrictEqual(Array.from(resA1.usedLevels), ['A1']);
 });
 
 test('ensureFull - d. needEmoji and forms filters drop non-qualifying entries', async () => {
