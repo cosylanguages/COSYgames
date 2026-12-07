@@ -128,7 +128,7 @@ An automated vocabulary alignment audit was conducted across all other games in 
 | **Emoji Odyssey** | `emoji-odyssey/game.js` | Starter (A1) | **100% Canonical A1**: Visual emoji-to-word matching uses A1 vocabulary. |
 | **Last Letter** | `last-letter/game.js` | All Levels | **Dynamic Vocabulary**: Word chain engine checks valid dictionary entries. |
 | **Object Quest** | `object-quest/game.js` | Starter (A1) | **100% Canonical A1**: Object identification uses A1 vocabulary. |
-| **Cosy Crossword** | `cosy-crossword/game.js` | Starter (A1) | **100% Canonical A1**: Crossword clues use basic A1 vocabulary. |
+| **COSYgames Crossword** | `cosy-crossword/game.js` | Starter (A1) | **100% Canonical A1**: Crossword clues use basic A1 vocabulary. |
 | **Story Chain / Weaver** | `story-chain/`, `story-weaver/` | Intermediate - Advanced | **100% Aligned**: Open-ended creative writing engines. |
 | **Hot Seat** | `hot-seat/game.js` | All Levels | **100% Aligned**: Party game engine using vocabulary dataset topics. |
 

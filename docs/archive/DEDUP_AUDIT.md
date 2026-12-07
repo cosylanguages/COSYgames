@@ -59,7 +59,7 @@ Prior to this cleanup, the repository contained duplicate directories per game r
 - **`battle_of_wits/`**: Contains legacy stub (`index.html`, 50 lines) and identical `game.js`.
 - **Canonical Folder**: `battle-of-wits/`.
 
-### 3. Cosy Crossword (`cosy-crossword/` vs `cosy_crossword/`)
+### 3. COSYgames Crossword (`cosy-crossword/` vs `cosy_crossword/`)
 - **`cosy-crossword/`**: Contains modern standalone COSYgames layout (`index.html`, 123 lines) and `game.js`.
 - **`cosy_crossword/`**: Contains legacy stub (`index.html`, 50 lines) and identical `game.js`.
 - **Canonical Folder**: `cosy-crossword/`.

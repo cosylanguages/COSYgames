@@ -57,7 +57,7 @@ This report documents the central migration of all **19 interactive language gam
 | 13 | **Word Linker** | Vocab & Puzzles | `/games/word-linker/` | `/word-linker/` | `/vocab-puzzles/word-linker/` |
 | 14 | **Last Letter** | Vocab & Puzzles | `/games/last-letter/` | `/last-letter/` | `/vocab-puzzles/last-letter/` |
 | 15 | **Emoji Odyssey** | Vocab & Puzzles | `/games/emoji-odyssey/` | `/emoji-odyssey/` | `/vocab-puzzles/emoji-odyssey/` |
-| 16 | **Cosy Crossword** | Vocab & Puzzles | `/games/cosy-crossword/` | `/cosy-crossword/` | `/vocab-puzzles/cosy-crossword/` |
+| 16 | **COSYgames Crossword** | Vocab & Puzzles | `/games/cosy-crossword/` | `/cosy-crossword/` | `/vocab-puzzles/cosy-crossword/` |
 | 17 | **Lucky Numbers** | Vocab & Puzzles | `/games/lucky-numbers/` | `/lucky-numbers/` | `/vocab-puzzles/lucky-numbers/` |
 | 18 | **Etymology Explorer** | Vocab & Puzzles | `/games/etymology-explorer/` | `/etymology-explorer/` | `/vocab-puzzles/etymology-explorer/` |
 | 19 | **What Gender Is It?** | Vocab & Puzzles | `/games/what-gender-is-it/` | `/what-gender-is-it/` | `/vocab-puzzles/what-gender-is-it/` |

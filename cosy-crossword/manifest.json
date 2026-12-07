@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "cosy-crossword",
-  "displayName": "Cosy Crossword",
+  "displayName": "COSYgames Crossword",
   "description": "Solve language puzzles with tailored vocabulary clues and crosswords.",
   "category": "Vocab & Puzzles",
   "skillFocus": "vocabulary",

@@ -1,4 +1,4 @@
-# Cosy Crossword
+# COSYgames Crossword
 
 Solve language puzzles with tailored vocabulary clues and crosswords.
 
