@@ -111,8 +111,8 @@ test('Shared game taxonomy stays aligned with the hub', () => {
   assert.deepEqual(lastLetter.levels, ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], 'Last Letter levels should match explicit setup options');
 
   const crossword = taxonomy.games.find(game => game.id === 'cosy-crossword');
-  assert.deepEqual(crossword.levels, ['A1', 'A2', 'B1', 'B2', 'C1'], 'Cosy Crossword levels should match explicit setup options');
-  assert.ok(crossword.audienceNotes.includes('English only'), 'Cosy Crossword should document that its word lists are English only');
+  assert.deepEqual(crossword.levels, ['A1', 'A2', 'B1', 'B2', 'C1'], 'COSYgames Crossword levels should match explicit setup options');
+  assert.ok(crossword.audienceNotes.includes('English only'), 'COSYgames Crossword should document that its word lists are English only');
 
   const etymology = taxonomy.games.find(game => game.id === 'etymology-explorer');
   assert.deepEqual(etymology.levels, [], 'Etymology Explorer should not present non-CEFR difficulty modes as CEFR levels');

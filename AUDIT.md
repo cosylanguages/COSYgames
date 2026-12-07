@@ -99,7 +99,7 @@ Below is the directory tree to depth 3 with direct file counts, total nested fil
   - `_engine/`: (10 direct files, 10 total nested files) — Core game engine runtime scripts, score system, loader, and demo context.
   - `action-hero/`: (3 direct files, 3 total nested files) — Interactive action verb practice game ("Action Hero").
   - `battle-of-wits/`: (3 direct files, 3 total nested files) — Rapid-fire debate and argument practice game ("Battle of Wits").
-  - `cosy-crossword/`: (3 direct files, 3 total nested files) — Dynamic crossword puzzle game engine and UI ("COSY Crossword").
+  - `cosy-crossword/`: (3 direct files, 3 total nested files) — Dynamic crossword puzzle game engine and UI ("COSYgames Crossword").
   - `critics-corner/`: (3 direct files, 3 total nested files) — Media, film, and book review discussion game ("Critics' Corner").
   - `data/`: (1 direct file, 189 total nested files) — Modular per-language and per-game dataset storage.
     - `ba/`: (10 direct files, 11 total nested files) — Bashkir language game datasets.

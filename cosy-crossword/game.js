@@ -1,13 +1,13 @@
 /**
  * games/cosy-crossword/game.js
- * Standalone logic for Cosy Crossword with "Stamped Ink" reveal identity,
+ * Standalone logic for COSYgames Crossword with "Stamped Ink" reveal identity,
  * phone-safe input layout with TurnBanner sticky clue, and online multi-player context.
  */
 (function() {
     'use strict';
 
     const GAME_ID = 'crossword';
-    const GAME_TITLE = 'Cosy Crossword 🧩';
+    const GAME_TITLE = 'COSYgames Crossword 🧩';
 
     // Preset Vocabularies for A1 (small grid) and B2 (large grid) with fallbacks
     const VOCAB_PRESETS = {
@@ -227,7 +227,7 @@
               <div class="cw-container">
                 <div class="cw-header-card">
                   <div class="cw-title-row">
-                    <div class="cw-game-title">Cosy Crossword 🧩</div>
+                    <div class="cw-game-title">COSYgames Crossword 🧩</div>
                     <div class="cw-level-badge">Level ${this.activeLevel} (${this.gridSize}×${this.gridSize})</div>
                   </div>
                   <div class="game-prompt" id="cw-active-clue-display" style="padding: 0.6rem 0.8rem; background: #eef2ff; border-radius: 8px; font-weight: 700; color: #3730A3;">
