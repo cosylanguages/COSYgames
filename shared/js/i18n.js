@@ -99,8 +99,6 @@
       filter_all_subtopics: "All subtopics",
       filter_level: "Level:",
       filter_all_levels: "All levels",
-      filter_audience: "Audience:",
-      filter_all_ages: "All ages",
       card_counter: "Card {n} / {total}"
     },
     fr: {
@@ -200,8 +198,6 @@
       filter_all_subtopics: "Tous les sous-thèmes",
       filter_level: "Niveau :",
       filter_all_levels: "Tous les niveaux",
-      filter_audience: "Public :",
-      filter_all_ages: "Tous les âges",
       card_counter: "Carte {n} / {total}"
     },
     es: {
@@ -301,8 +297,6 @@
       filter_all_subtopics: "Todos los subtemas",
       filter_level: "Nivel:",
       filter_all_levels: "Todos los niveles",
-      filter_audience: "Público:",
-      filter_all_ages: "Todas las edades",
       card_counter: "Tarjeta {n} / {total}"
     },
     de: {
@@ -402,8 +396,6 @@
       filter_all_subtopics: "Alle Unterthemen",
       filter_level: "Niveau:",
       filter_all_levels: "Alle Niveaus",
-      filter_audience: "Zielgruppe:",
-      filter_all_ages: "Alle Altersgruppen",
       card_counter: "Karte {n} / {total}"
     },
     ru: {
@@ -503,8 +495,6 @@
       filter_all_subtopics: "Все подтемы",
       filter_level: "Уровень:",
       filter_all_levels: "Все уровни",
-      filter_audience: "Аудитория:",
-      filter_all_ages: "Все возрасты",
       card_counter: "Карточка {n} / {total}"
     },
     it: {
@@ -604,8 +594,6 @@
       filter_all_subtopics: "Tutti i sottotemi",
       filter_level: "Livello:",
       filter_all_levels: "Tutti i livelli",
-      filter_audience: "Pubblico:",
-      filter_all_ages: "Tutte le età",
       card_counter: "Carta {n} / {total}"
     },
     el: {
@@ -705,8 +693,6 @@
       filter_all_subtopics: "Όλα τα υποθέματα",
       filter_level: "Επίπεδο:",
       filter_all_levels: "Όλα τα επίπεδα",
-      filter_audience: "Κοινό:",
-      filter_all_ages: "Όλες οι ηλικίες",
       card_counter: "Κάρτα {n} / {total}"
     }
   };

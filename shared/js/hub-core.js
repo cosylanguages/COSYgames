@@ -20,7 +20,6 @@
       modes: tokens(attrs.modes),
       formats: tokens(attrs.formats),
       levels: tokens(attrs.levels),
-      audiences: tokens(attrs.audiences),
     };
   }
 
@@ -34,7 +33,6 @@
       gameId: game.id,
       categories: game.categories.join(' '),
       levels: game.levels.join(' '),
-      audiences: game.audiences.join(' '),
       modes: game.modes.join(' '),
       formats: game.formats.join(' '),
       subcategories: JSON.stringify(Object.keys(subcategories)),
@@ -44,7 +42,7 @@
   var ALL = 'all';
   var pick = function (value) { return value === undefined || value === null || value === '' ? ALL : value; };
 
-  // selection: { players, skill, category, subcategory, level, audience, mode, format }; missing means "all".
+  // selection: { players, skill, category, subcategory, level, mode, format }; missing means "all".
   function cardMatches(card, selection) {
     var s = selection || {};
     var is = function (value, list) { return pick(value) === ALL || list.indexOf(value) !== -1; };
@@ -53,7 +51,6 @@
       is(s.category, card.categories) &&
       is(s.subcategory, card.subcategories) &&
       is(s.level, card.levels) &&
-      is(s.audience, card.audiences) &&
       is(s.mode, card.modes) &&
       is(s.format, card.formats);
   }

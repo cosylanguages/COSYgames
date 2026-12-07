@@ -6,10 +6,9 @@
   const categorySelect = document.getElementById('filter-category');
   const subcategorySelect = document.getElementById('filter-subcategory');
   const levelSelect = document.getElementById('filter-level');
-  const audienceSelect = document.getElementById('filter-audience');
   const modeSelect = document.getElementById('filter-mode');
   const formatSelect = document.getElementById('filter-format');
-  if (!categorySelect || !subcategorySelect || !levelSelect || !audienceSelect || !modeSelect || !formatSelect) return;
+  if (!categorySelect || !subcategorySelect || !levelSelect || !modeSelect || !formatSelect) return;
 
   function addOptions(select, items, getValue, getLabel) {
     items.forEach(function (item) {
@@ -64,7 +63,6 @@
     .then(function (taxonomy) {
       addOptions(categorySelect, taxonomy.categories, function (item) { return item.id; }, function (item) { return item.label; });
       addOptions(levelSelect, taxonomy.cefrLevels, function (item) { return item.id; }, function (item) { return item.label; });
-      addOptions(audienceSelect, taxonomy.audiences, function (item) { return item.id; }, function (item) { return item.label; });
       addOptions(modeSelect, taxonomy.playModes, function (item) { return item.id; }, function (item) { return item.label; });
       addOptions(formatSelect, taxonomy.playFormats, function (item) { return item.id; }, function (item) { return item.label; });
 
