@@ -12,7 +12,7 @@
       footer_github: 'GitHub Repository',
       footer_tagline: 'Your friendly corner to master new languages and connect with the world. 🌍',
       footer_rights: '© 2022-2026 COSY Languages. All rights reserved.',
-      footer_ecosystem: 'COSY Ecosystem',
+      footer_ecosystem: 'COSYlanguages ecosystem',
       footer_explore: 'Explore',
       footer_contact: 'Contact',
       footer_languages: 'Languages 🌍',
