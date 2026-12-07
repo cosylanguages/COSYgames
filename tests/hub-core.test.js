@@ -20,13 +20,11 @@ function legacyMatches(card, st) {
   const modes = (card.modes || '').split(/\s+/).filter(Boolean);
   const formats = (card.formats || '').split(/\s+/).filter(Boolean);
   const levels = (card.levels || '').split(/\s+/).filter(Boolean);
-  const audiences = (card.audiences || '').split(/\s+/).filter(Boolean);
   return (st.players === 'all' || pAttr.includes(st.players)) &&
     (st.skill === 'all' || (card.skill || '') === st.skill) &&
     (st.category === 'all' || categories.includes(st.category)) &&
     (st.subcategory === 'all' || subcategories.includes(st.subcategory)) &&
     (st.level === 'all' || levels.includes(st.level)) &&
-    (st.audience === 'all' || audiences.includes(st.audience)) &&
     (st.mode === 'all' || modes.includes(st.mode)) &&
     (st.format === 'all' || formats.includes(st.format));
 }
@@ -80,7 +78,6 @@ test('filtering: new cardMatches equals the pre-refactor logic on every single f
     category: ['all', ...taxonomy.categories.map((x) => x.id)],
     subcategory: ['all', ...subs],
     level: ['all', ...taxonomy.cefrLevels.map((x) => x.id)],
-    audience: ['all', ...taxonomy.audiences.map((x) => x.id)],
     mode: ['all', ...taxonomy.playModes.map((x) => x.id)],
     format: ['all', ...taxonomy.playFormats.map((x) => x.id)],
   };

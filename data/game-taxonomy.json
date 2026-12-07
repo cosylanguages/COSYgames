@@ -33,28 +33,6 @@
       "description": "Precise, nuanced and sophisticated use"
     }
   ],
-  "audiences": [
-    {
-      "id": "young-learners",
-      "label": "Young learners"
-    },
-    {
-      "id": "children",
-      "label": "Children"
-    },
-    {
-      "id": "teens",
-      "label": "Teenagers"
-    },
-    {
-      "id": "adults",
-      "label": "Adults"
-    },
-    {
-      "id": "mixed-ages",
-      "label": "Mixed ages"
-    }
-  ],
   "playModes": [
     {
       "id": "solo",
@@ -277,13 +255,6 @@
         "C1"
       ],
       "levelAvailability": "prompt-tagged",
-      "audiences": [
-        "young-learners",
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "everyday-life",
         "places-travel",
@@ -498,11 +469,6 @@
         "C2"
       ],
       "levelAvailability": "content-dependent",
-      "audiences": [
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "opinions-ideas",
         "society-culture",
@@ -569,12 +535,6 @@
         "C1"
       ],
       "levelAvailability": "prompt-tagged",
-      "audiences": [
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "opinions-ideas",
         "everyday-life",
@@ -661,10 +621,6 @@
         "C2"
       ],
       "levelAvailability": "content-dependent",
-      "audiences": [
-        "teens",
-        "adults"
-      ],
       "categories": [
         "opinions-ideas",
         "society-culture",
@@ -725,12 +681,6 @@
         "C2"
       ],
       "levelAvailability": "deck-dependent",
-      "audiences": [
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "everyday-life",
         "hobbies-entertainment",
@@ -776,10 +726,6 @@
           ],
           "levelBasis": "not-assessed",
           "sourceLevelNote": "The source uses progressive content stages, not CEFR labels; no CEFR equivalence is asserted.",
-          "audiences": [
-            "teens",
-            "adults"
-          ],
           "audienceNote": "Civic exam questions are country-specific and assume interest in civic knowledge; adapt region settings and review for learner context."
         },
         {
@@ -797,12 +743,6 @@
           ],
           "levelBasis": "not-assessed",
           "sourceLevelNote": "The source progresses from daily life to deeper relationships; these stages are not CEFR assessments.",
-          "audiences": [
-            "children",
-            "teens",
-            "adults",
-            "mixed-ages"
-          ],
           "audienceNote": "Source provides a children-friendly card side and an adult-friendly side; choose the side appropriate to the group."
         },
         {
@@ -821,10 +761,6 @@
           ],
           "levelBasis": "not-assessed",
           "sourceLevelNote": "The source progresses from safe icebreakers to more personal topics; stages are not CEFR assessments.",
-          "audiences": [
-            "teens",
-            "adults"
-          ],
           "audienceNote": "Prompts become personal and include relationships, boundaries, and conflict; preview for younger groups."
         },
         {
@@ -843,10 +779,6 @@
           ],
           "levelBasis": "not-assessed",
           "sourceLevelNote": "The source uses interview stages, not CEFR labels; language demands vary by role and answer.",
-          "audiences": [
-            "teens",
-            "adults"
-          ],
           "audienceNote": "Interview and workplace prompts are best suited to learners ready for career-related discussion."
         },
         {
@@ -865,12 +797,6 @@
           ],
           "levelBasis": "not-assessed",
           "sourceLevelNote": "The source contains multiple themed progressions; no CEFR equivalence is asserted.",
-          "audiences": [
-            "children",
-            "teens",
-            "adults",
-            "mixed-ages"
-          ],
           "audienceNote": "Source provides a children-friendly card side and an adult-friendly side; choose the side appropriate to the group."
         },
         {
@@ -890,10 +816,6 @@
           ],
           "levelBasis": "not-assessed",
           "sourceLevelNote": "The source uses narrative stages and media themes, not CEFR labels.",
-          "audiences": [
-            "teens",
-            "adults"
-          ],
           "audienceNote": "Media/documentary prompts may refer to mature themes; preview the selected questions and source material."
         },
         {
@@ -913,12 +835,6 @@
           ],
           "levelBasis": "not-assessed",
           "sourceLevelNote": "The source uses progressive topic stages, not CEFR labels; audience suitability is separate from proficiency.",
-          "audiences": [
-            "children",
-            "teens",
-            "adults",
-            "mixed-ages"
-          ],
           "audienceNote": "Source provides a children-friendly card side and an adult-friendly side; choose the side appropriate to the group."
         },
         {
@@ -939,16 +855,10 @@
           ],
           "levelBasis": "not-assessed",
           "sourceLevelNote": "The source uses themed stages and humour; no CEFR equivalence is asserted.",
-          "audiences": [
-            "children",
-            "teens",
-            "adults",
-            "mixed-ages"
-          ],
           "audienceNote": "Teacher-student framing can be used across ages, but select questions and humour for the actual group."
         }
       ],
-      "audienceNotes": "Audience suitability depends on deck and card side. The Family, Student, and Myself decks explicitly provide a children-friendly side and an adult-friendly side. Other decks may contain personal, sensitive, civic, or adult-oriented prompts; do not treat the game-wide audience tags as blanket approval for every deck or question.",
+      "audienceNotes": "Audience suitability depends on the deck. The Family and Student decks keep only the adult side of each card; the Civic deck assumes interest in civic knowledge, so adapt the region settings and review the learner context.",
       "modeNotes": "The game supports individual and group lesson types. The UI says both players or the whole group can answer; solo mode should be treated as self-reflection/teacher-led preparation rather than a verified standalone game mode.",
       "subcategoryMappings": {
         "Funny": [],
@@ -985,12 +895,6 @@
         "C2"
       ],
       "levelAvailability": "prompt-dependent",
-      "audiences": [
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "stories-mystery",
         "everyday-life",
@@ -1053,12 +957,6 @@
         "C2"
       ],
       "levelAvailability": "vocabulary-dependent",
-      "audiences": [
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "stories-mystery",
         "everyday-life",
@@ -1126,12 +1024,6 @@
         "C2"
       ],
       "levelAvailability": "vocabulary-dependent",
-      "audiences": [
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "everyday-life",
         "nature-world",
@@ -1194,12 +1086,6 @@
         "B2"
       ],
       "levelAvailability": "deck-tagged",
-      "audiences": [
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "everyday-life",
         "hobbies-entertainment",
@@ -1726,12 +1612,6 @@
         "C2"
       ],
       "levelAvailability": "prompt-tagged",
-      "audiences": [
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "people-feelings",
         "hobbies-entertainment",
@@ -1844,13 +1724,6 @@
         "C2"
       ],
       "levelAvailability": "scene-tagged",
-      "audiences": [
-        "young-learners",
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "everyday-life",
         "places-travel",
@@ -2278,12 +2151,6 @@
         "B2"
       ],
       "levelAvailability": "prompt-tagged",
-      "audiences": [
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "everyday-life",
         "nature-world",
@@ -2425,12 +2292,6 @@
         "C2"
       ],
       "levelAvailability": "vocabulary-dependent",
-      "audiences": [
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "everyday-life",
         "nature-world",
@@ -2492,12 +2353,6 @@
         "C2"
       ],
       "levelAvailability": "puzzle-dependent",
-      "audiences": [
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "everyday-life",
         "hobbies-entertainment",
@@ -2556,12 +2411,6 @@
         "C1"
       ],
       "levelAvailability": "vocabulary-dependent",
-      "audiences": [
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "everyday-life",
         "nature-world",
@@ -2616,13 +2465,6 @@
       "name": "Lucky Numbers",
       "levels": [],
       "levelAvailability": "special-category-selection",
-      "audiences": [
-        "young-learners",
-        "children",
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "words-grammar",
         "everyday-life"
@@ -2669,10 +2511,6 @@
       "name": "Etymology Explorer",
       "levels": [],
       "levelAvailability": "mode-based-not-cefr",
-      "audiences": [
-        "teens",
-        "adults"
-      ],
       "categories": [
         "words-grammar",
         "learning-knowledge",
@@ -2740,11 +2578,6 @@
         "C2"
       ],
       "levelAvailability": "language-dependent",
-      "audiences": [
-        "teens",
-        "adults",
-        "mixed-ages"
-      ],
       "categories": [
         "words-grammar",
         "everyday-life"

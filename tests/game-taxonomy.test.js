@@ -17,14 +17,12 @@ test('Shared game taxonomy stays aligned with the hub', () => {
   assert.deepEqual(taxonomy.cefrLevels.map(level => level.id), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
 
   const categoryIds = new Set(taxonomy.categories.map(category => category.id));
-  const audienceIds = new Set(taxonomy.audiences.map(audience => audience.id));
   const modeIds = new Set(taxonomy.playModes.map(mode => mode.id));
   const formatIds = new Set(taxonomy.playFormats.map(format => format.id));
   taxonomy.games.forEach(game => {
     assert.ok(categoryIds.size > 0);
     assert.ok(game.categories.length > 0, game.id + ' needs at least one topic');
     game.categories.forEach(id => assert.ok(categoryIds.has(id), game.id + ' references unknown category ' + id));
-    game.audiences.forEach(id => assert.ok(audienceIds.has(id), game.id + ' references unknown audience ' + id));
     game.modes.forEach(id => assert.ok(modeIds.has(id), game.id + ' references unknown mode ' + id));
     game.formats.forEach(id => assert.ok(formatIds.has(id), game.id + ' references unknown format ' + id));
     game.levels.forEach(id => assert.ok(taxonomy.cefrLevels.some(level => level.id === id), game.id + ' references unknown CEFR level ' + id));
@@ -83,10 +81,8 @@ test('Shared game taxonomy stays aligned with the hub', () => {
 
   const hundredQuestions = taxonomy.games.find(game => game.id === '100-questions');
   assert.deepEqual(hundredQuestions.levels, ['A2', 'B1', 'B2', 'C1', 'C2'], '100 Questions game-level CEFR list should match the explicit A2-C2 setup description');
-  assert.ok(hundredQuestions.audienceNotes.includes('depends on deck'), '100 Questions should warn that suitability varies by deck and card side');
+  assert.ok(hundredQuestions.audienceNotes.includes('depends on the deck'), '100 Questions should warn that suitability varies by deck');
   assert.ok(hundredQuestions.modeNotes.includes('solo mode'), '100 Questions should distinguish individual lesson preparation from verified solo play');
-  assert.ok(hundredQuestions.contentSets.filter(set => ['family', 'student', 'myself'].includes(set.id)).every(set => set.audienceNote && set.audiences.includes('children')), 'Child-friendly sides should be documented for Family, Student, and Myself decks');
-  assert.ok(hundredQuestions.contentSets.filter(set => ['friends', 'interview', 'civic', 'netflix'].includes(set.id)).every(set => set.audienceNote && set.audiences.includes('adults')), 'Deck-specific suitability notes should exist for Friends, Interview, Civic, and Netflix');
 
   for (const id of ['story-chain', 'story-weaver', 'hot-seat']) {
     const game = taxonomy.games.find(item => item.id === id);
@@ -141,7 +137,7 @@ test('Shared game taxonomy stays aligned with the hub', () => {
   const emojiOdyssey = taxonomy.games.find(game => game.id === 'emoji-odyssey');
   assert.ok(emojiOdyssey.audienceNotes.includes('Guess and Story'), 'Emoji Odyssey should document its two modes and content suitability');
 
-  ['filter-category', 'filter-subcategory', 'filter-level', 'filter-audience', 'filter-mode', 'filter-format'].forEach(id => {
+  ['filter-category', 'filter-subcategory', 'filter-level', 'filter-mode', 'filter-format'].forEach(id => {
     assert.ok(html.includes('id="' + id + '"'), 'hub should expose ' + id);
   });
   assert.ok(html.includes('shared/js/game-taxonomy.js'), 'hub should load taxonomy filter logic');
@@ -163,7 +159,7 @@ test('Shared game taxonomy stays aligned with the hub', () => {
     );
   });
   assert.ok(filterScript.includes('data/game-taxonomy.json'), 'filter logic should load the shared taxonomy');
-  ['filter-category', 'filter-subcategory', 'filter-level', 'filter-audience', 'filter-mode', 'filter-format'].forEach(id => {
+  ['filter-category', 'filter-subcategory', 'filter-level', 'filter-mode', 'filter-format'].forEach(id => {
     assert.ok(hubScript.includes("selectValue('" + id + "')"), 'result filtering should read ' + id);
   });
   assert.ok(hubScript.includes('core.cardMatches(data, selection)'), 'all taxonomy selectors should combine in result filtering through the shared core');

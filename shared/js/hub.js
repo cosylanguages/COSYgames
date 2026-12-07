@@ -43,7 +43,7 @@
       var selection = {
         players: state.players, skill: state.skill,
         category: selectValue('filter-category'), subcategory: selectValue('filter-subcategory'),
-        level: selectValue('filter-level'), audience: selectValue('filter-audience'),
+        level: selectValue('filter-level'),
         mode: selectValue('filter-mode'), format: selectValue('filter-format'),
       };
       ['grid-speaking', 'grid-mystery', 'grid-vocab'].forEach(function (gridId) {
@@ -55,7 +55,7 @@
           var data = core.cardFromAttributes({
             players: card.getAttribute('data-players'), skill: card.getAttribute('data-skill'),
             categories: card.dataset.categories, subcategories: card.dataset.subcategories, modes: card.dataset.modes,
-            formats: card.dataset.formats, levels: card.dataset.levels, audiences: card.dataset.audiences,
+            formats: card.dataset.formats, levels: card.dataset.levels,
           });
           if (core.cardMatches(data, selection)) {
             card.removeAttribute('hidden');

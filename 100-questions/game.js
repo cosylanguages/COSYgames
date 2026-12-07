@@ -52,8 +52,7 @@
                 "Honesty must not offend. An answer is a gift, not evidence.",
                 "Once per evening you can say \"pass\". Without explanation.",
                 "Levels go from easy to difficult. Do not skip them.",
-                "And most importantly: this is a way to get to know a person whom you \"already know\".",
-                "Two-sided cards: Student, Family, and Myself decks have a children-friendly side. Click/Tap the card to reveal the Adult-friendly side!"
+                "And most importantly: this is a way to get to know a person whom you \"already know\"."
             ],
             level_select_title: "Select Level 🗺️",
             level_select_desc: "Levels are carefully structured from safe and easy to deep and daring. Do not skip levels!",
@@ -97,8 +96,7 @@
                 "На честность нельзя обижаться. Ответ: подарок, а не улика.",
                 "Раз за вечер можно сказать «пропускаю». Без объяснений.",
                 "Уровни идут от лёгких к трудным. Не перескакивайте.",
-                "И главное: это способ узнать человека, которого вы «и так знаете».",
-                "Двусторонние карты: в колодах студента, семьи и себя есть детская сторона. Кликните на карту, чтобы открыть взрослую!"
+                "И главное: это способ узнать человека, которого вы «и так знаете»."
             ],
             level_select_title: "Выберите уровень 🗺️",
             level_select_desc: "Уровни идут от легких к трудным. Рекомендуется проходить их последовательно!",
@@ -142,8 +140,7 @@
                 "L'honnêteté ne doit pas blesser. Une réponse est un cadeau, pas une preuve.",
                 "Une fois par soirée, vous pouvez dire « je passe ». Sans explication.",
                 "Les niveaux vont du plus facile au plus difficile. Ne sautez pas les étapes.",
-                "C'est une façon de découvrir une personne que vous « connaissez déjà ».",
-                "Cartes double-face: les paquets Élève, Famille et Moi-même ont une face enfant. Cliquez sur la carte pour révéler la face Adulte !"
+                "C'est une façon de découvrir une personne que vous « connaissez déjà »."
             ],
             level_select_title: "Sélectionner le niveau 🗺️",
             level_select_desc: "Les niveaux sont structurés du plus simple au plus profond. Ne sautez pas les étapes !",
@@ -741,11 +738,11 @@
             const progressMax = level.questions.length;
             const globalNum = parseInt(level.range.split(/[–-]/)[0]) + state.currentQuestionIdx;
 
-            const hasTwoSides = (state.deckKey === 'student' || state.deckKey === 'family' || state.deckKey === 'myself');
+            const hasTwoSides = Boolean(q && q.c);
             let qText = '';
 
             if (hasTwoSides) {
-                const sideData = state.cardFlipped ? q.a : q.c;
+                const sideData = hasTwoSides && !state.cardFlipped ? q.c : (q.a || q.c);
                 qText = sideData[state.lang] || sideData['en'] || '...';
             } else {
                 qText = q[state.lang] || q['en'] || '...';
@@ -887,11 +884,11 @@
             const deck = window.HUNDRED_QUESTIONS_DECKS[state.deckKey];
             const level = (state.deckKey === 'myself' ? deck[state.subgroup].levels : deck.levels)[state.currentLevelIdx];
             const q = level.questions[state.currentQuestionIdx];
-            const hasTwoSides = (state.deckKey === 'student' || state.deckKey === 'family' || state.deckKey === 'myself');
+            const hasTwoSides = Boolean(q && q.c);
 
             let qText = '';
             if (hasTwoSides) {
-                const sideData = state.cardFlipped ? q.a : q.c;
+                const sideData = hasTwoSides && !state.cardFlipped ? q.c : (q.a || q.c);
                 qText = sideData[state.lang] || sideData['en'] || '';
             } else {
                 qText = q[state.lang] || q['en'] || '';

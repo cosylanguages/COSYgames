@@ -61,7 +61,6 @@ function renderManifestBlock(game, context) {
   const deps = inventory.externalDeps || [];
   const discovery = taxonomy ? {
     topics: taxonomy.categories || [],
-    audiences: taxonomy.audiences || [],
     formats: taxonomy.formats || [],
     levelAvailability: taxonomy.levelAvailability || 'cefr',
     contentSetCount: (taxonomy.contentSets || []).length,
@@ -116,7 +115,6 @@ function renderManifestJson(game, context) {
     externalDependencies: inventory.externalDeps || [],
     discovery: taxonomy ? {
       topics: taxonomy.categories || [],
-      audiences: taxonomy.audiences || [],
       formats: taxonomy.formats || [],
       levelAvailability: taxonomy.levelAvailability || 'cefr',
       contentSetCount: (taxonomy.contentSets || []).length,
