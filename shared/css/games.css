@@ -111,7 +111,7 @@
 }
 
 /* ── STANDARD GAMEPLAY BUTTONS ── */
-.btn-start-game, .btn-g-primary { background: var(--ink); color: var(--cream); border: none; border-radius: 100px; font-family: var(--cosy-font-sans); font-size: .95rem; font-weight: 700; padding: 12px 28px; min-height: 48px; cursor: pointer; transition: all .2s cubic-bezier(0.25, 0.8, 0.25, 1); display: inline-flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 4px 12px rgba(26, 43, 29, 0.12); }
+.btn-start-game, .btn-g-primary { background: var(--ink); color: var(--cream); border: none; border-radius: 100px; font-family: var(--cosy-font-sans); font-size: 1rem; font-weight: 700; padding: 0 28px; min-height: 46px; cursor: pointer; transition: all .2s cubic-bezier(0.25, 0.8, 0.25, 1); display: inline-flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 4px 12px rgba(26, 43, 29, 0.12); }
 .btn-start-game:hover, .btn-g-primary:hover { background: var(--teal); color: #fff; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(107, 143, 113, 0.25); }
 .btn-start-game:active, .btn-g-primary:active { transform: translateY(1px) scale(0.98); }
 .btn-start-game:focus-visible, .btn-g-primary:focus-visible, .btn-g-secondary:focus-visible, .btn-g-danger:focus-visible, .setup-opt:focus-visible, .go-back:focus-visible, .word-opt:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
