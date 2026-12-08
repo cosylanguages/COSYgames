@@ -524,3 +524,11 @@ html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
   color: var(--teal, #0d9488);
   margin: 0.5rem 0;
 }
+
+/* COSY pill/badge language (canonical, mirrors COSYlanguages) */
+.tag-pill {
+  border-radius: 100px;
+  padding: 4px 12px;
+  font-weight: 800;
+  font-size: 0.72rem;
+}
