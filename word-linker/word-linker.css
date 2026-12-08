@@ -8,7 +8,7 @@
   --bridge-metal: var(--cosy-color-sage-soft, #6b9474);
 }
 
-[data-theme="dark"] {
+[data-theme="cosy-dark-disabled"] {
   --game-accent: var(--cosy-brand-primary, #2fd6cf);
   --game-accent-dim: var(--cosy-brand-glow, rgba(47, 214, 207, 0.2));
   --game-accent-contrast: var(--cosy-brand-ink, #032b29);

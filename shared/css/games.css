@@ -438,113 +438,113 @@ html[data-context="phone"] .cg-footer-links,
 }
 
 /* ── Dark Mode Adaptations for Games ── */
-html[data-theme="dark"] .styled-sel,
-body.theme-dark .styled-sel,
-html[data-theme="dark"] #game-canvas select,
-body.theme-dark #game-canvas select {
+html[data-theme="cosy-dark-disabled"] .styled-sel,
+body.cosy-dark-disabled .styled-sel,
+html[data-theme="cosy-dark-disabled"] #game-canvas select,
+body.cosy-dark-disabled #game-canvas select {
   background-color: var(--surface-color, #222b22);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2386efac' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
   color: var(--ink, #e8f0e9);
   border-color: var(--border, rgba(107, 143, 113, 0.25));
 }
 
-html[data-theme="dark"] .gc,
-body.theme-dark .gc {
+html[data-theme="cosy-dark-disabled"] .gc,
+body.cosy-dark-disabled .gc {
     background: var(--surface-color);
     border-color: var(--border-hover);
 }
 
-html[data-theme="dark"] .game-card,
-body.theme-dark .game-card {
+html[data-theme="cosy-dark-disabled"] .game-card,
+body.cosy-dark-disabled .game-card {
     background: var(--surface-color);
     border-color: var(--border-hover);
     color: var(--ink);
 }
 
-html[data-theme="dark"] .setup-opt,
-body.theme-dark .setup-opt {
+html[data-theme="cosy-dark-disabled"] .setup-opt,
+body.cosy-dark-disabled .setup-opt {
     background: var(--surface-color);
     border-color: var(--border-hover);
     color: var(--ink-soft);
 }
 
-html[data-theme="dark"] .setup-opt:hover,
-body.theme-dark .setup-opt:hover {
+html[data-theme="cosy-dark-disabled"] .setup-opt:hover,
+body.cosy-dark-disabled .setup-opt:hover {
     border-color: var(--sage);
     color: var(--ink);
 }
 
-html[data-theme="dark"] .word-opt,
-body.theme-dark .word-opt {
+html[data-theme="cosy-dark-disabled"] .word-opt,
+body.cosy-dark-disabled .word-opt {
     background: var(--surface-color);
     border-color: var(--border-hover);
     color: var(--ink);
 }
 
-html[data-theme="dark"] .chain-display,
-body.theme-dark .chain-display {
+html[data-theme="cosy-dark-disabled"] .chain-display,
+body.cosy-dark-disabled .chain-display {
     background: var(--sage-mist);
     border-color: var(--border-hover);
     color: var(--ink);
 }
 
-html[data-theme="dark"] .score-bar,
-body.theme-dark .score-bar {
+html[data-theme="cosy-dark-disabled"] .score-bar,
+body.cosy-dark-disabled .score-bar {
     background: var(--sage-light);
     border-color: var(--border-hover);
     color: var(--ink);
 }
 
-html[data-theme="dark"] .sb-val,
-body.theme-dark .sb-val {
+html[data-theme="cosy-dark-disabled"] .sb-val,
+body.cosy-dark-disabled .sb-val {
     color: var(--sage-dark);
 }
 
-html[data-theme="dark"] .game-input,
-body.theme-dark .game-input {
+html[data-theme="cosy-dark-disabled"] .game-input,
+body.cosy-dark-disabled .game-input {
     background: var(--sage-mist);
     border-color: var(--border-hover);
     color: var(--ink);
 }
 
-html[data-theme="dark"] .btn-g-secondary,
-body.theme-dark .btn-g-secondary {
+html[data-theme="cosy-dark-disabled"] .btn-g-secondary,
+body.cosy-dark-disabled .btn-g-secondary {
     background: var(--surface-color);
     border-color: var(--border-hover);
     color: var(--ink);
 }
 
-html[data-theme="dark"] .round-end,
-body.theme-dark .round-end {
+html[data-theme="cosy-dark-disabled"] .round-end,
+body.cosy-dark-disabled .round-end {
     background: var(--surface-color);
     border-color: var(--border-hover);
     color: var(--ink);
 }
 
-html[data-theme="dark"] .re-stats,
-body.theme-dark .re-stats {
+html[data-theme="cosy-dark-disabled"] .re-stats,
+body.cosy-dark-disabled .re-stats {
     background: var(--sage-mist);
     border-color: var(--border-hover);
 }
 
-html[data-theme="dark"] .re-title,
-body.theme-dark .re-title {
+html[data-theme="cosy-dark-disabled"] .re-title,
+body.cosy-dark-disabled .re-title {
     color: var(--ink);
 }
 
-html[data-theme="dark"] .why-container,
-body.theme-dark .why-container {
+html[data-theme="cosy-dark-disabled"] .why-container,
+body.cosy-dark-disabled .why-container {
     background: var(--sage-light);
     color: var(--ink);
 }
 
-html[data-theme="dark"] .why-text,
-body.theme-dark .why-text {
+html[data-theme="cosy-dark-disabled"] .why-text,
+body.cosy-dark-disabled .why-text {
     color: var(--ink);
 }
 
-html[data-theme="dark"] .btn-gender,
-body.theme-dark .btn-gender {
+html[data-theme="cosy-dark-disabled"] .btn-gender,
+body.cosy-dark-disabled .btn-gender {
     background: var(--surface-color);
     color: var(--ink);
     border-color: var(--border-hover);

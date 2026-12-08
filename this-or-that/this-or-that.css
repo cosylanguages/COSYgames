@@ -9,7 +9,7 @@
   --swipe-accent: var(--cosy-color-sage, #416b49);
 }
 
-html[data-theme="dark"], body.theme-dark {
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
   --swipe-like: #688e6e;
   --swipe-pass: #f87171;
   --swipe-surface: var(--cosy-color-surface, #222b22);

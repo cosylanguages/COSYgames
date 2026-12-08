@@ -404,8 +404,8 @@ progress::-moz-progress-bar {
 }
 
 /* ── Dark mode ────────────────────────────────────────────────────────── */
-html[data-theme="dark"],
-body.theme-dark {
+html[data-theme="cosy-dark-disabled"],
+body.cosy-dark-disabled {
   --cosy-brand-primary: #2fd6cf;
   --cosy-brand-secondary: #35b8c4;
   --cosy-brand-deep: #7fe9e3;
@@ -455,87 +455,87 @@ body.theme-dark {
   --cg-footer-link: #7fe9e3;
 }
 
-html[data-theme="dark"] .cosy-ecosystem-strip,
-body.theme-dark .cosy-ecosystem-strip {
+html[data-theme="cosy-dark-disabled"] .cosy-ecosystem-strip,
+body.cosy-dark-disabled .cosy-ecosystem-strip {
   background: #011817;
 }
 
-html[data-theme="dark"] .fpill,
-body.theme-dark .fpill {
+html[data-theme="cosy-dark-disabled"] .fpill,
+body.cosy-dark-disabled .fpill {
   background: var(--cosy-color-surface, #222b22);
   border-color: var(--cosy-brand-border);
   color: var(--cosy-color-ink, #f0f7f1);
 }
 
-html[data-theme="dark"] .fpill:hover,
-body.theme-dark .fpill:hover {
+html[data-theme="cosy-dark-disabled"] .fpill:hover,
+body.cosy-dark-disabled .fpill:hover {
   background: var(--cosy-brand-tint);
   border-color: var(--cosy-brand-secondary);
 }
 
-html[data-theme="dark"] .fpill.active,
-body.theme-dark .fpill.active {
+html[data-theme="cosy-dark-disabled"] .fpill.active,
+body.cosy-dark-disabled .fpill.active {
   background: var(--cosy-brand-primary);
   border-color: var(--cosy-brand-primary);
   color: var(--cosy-brand-ink);
 }
 
-html[data-theme="dark"] .hero-tag,
-body.theme-dark .hero-tag {
+html[data-theme="cosy-dark-disabled"] .hero-tag,
+body.cosy-dark-disabled .hero-tag {
   background: var(--cosy-brand-tint);
   color: var(--cosy-brand-deep);
   border-color: var(--cosy-brand-border);
 }
 
-html[data-theme="dark"] .gc,
-body.theme-dark .gc {
+html[data-theme="cosy-dark-disabled"] .gc,
+body.cosy-dark-disabled .gc {
   background: linear-gradient(135deg, var(--cosy-color-surface, #222b22) 0%, var(--cosy-brand-mist) 100%);
   border-color: var(--cosy-brand-border);
 }
 
-html[data-theme="dark"] .gc-name,
-html[data-theme="dark"] .gc-name a,
-body.theme-dark .gc-name,
-body.theme-dark .gc-name a {
+html[data-theme="cosy-dark-disabled"] .gc-name,
+html[data-theme="cosy-dark-disabled"] .gc-name a,
+body.cosy-dark-disabled .gc-name,
+body.cosy-dark-disabled .gc-name a {
   color: var(--cosy-color-ink, #f0f7f1);
 }
 
-html[data-theme="dark"] .gtag,
-body.theme-dark .gtag,
-html[data-theme="dark"] .gtag.solo,
-body.theme-dark .gtag.solo,
-html[data-theme="dark"] .gtag.combo,
-body.theme-dark .gtag.combo,
-html[data-theme="dark"] .gtag.multi,
-body.theme-dark .gtag.multi,
-html[data-theme="dark"] .gtag.mystery,
-body.theme-dark .gtag.mystery {
+html[data-theme="cosy-dark-disabled"] .gtag,
+body.cosy-dark-disabled .gtag,
+html[data-theme="cosy-dark-disabled"] .gtag.solo,
+body.cosy-dark-disabled .gtag.solo,
+html[data-theme="cosy-dark-disabled"] .gtag.combo,
+body.cosy-dark-disabled .gtag.combo,
+html[data-theme="cosy-dark-disabled"] .gtag.multi,
+body.cosy-dark-disabled .gtag.multi,
+html[data-theme="cosy-dark-disabled"] .gtag.mystery,
+body.cosy-dark-disabled .gtag.mystery {
   background: var(--cosy-brand-tint);
   border-color: var(--cosy-brand-border);
   color: var(--cosy-brand-primary);
 }
 
-html[data-theme="dark"] .sec-title .sec-title-text,
-body.theme-dark .sec-title .sec-title-text {
+html[data-theme="cosy-dark-disabled"] .sec-title .sec-title-text,
+body.cosy-dark-disabled .sec-title .sec-title-text {
   color: var(--cosy-color-ink, #f0f7f1);
 }
 
-html[data-theme="dark"] .cg-nav-brand-text,
-body.theme-dark .cg-nav-brand-text {
+html[data-theme="cosy-dark-disabled"] .cg-nav-brand-text,
+body.cosy-dark-disabled .cg-nav-brand-text {
   color: var(--cosy-color-ink, #f0f7f1);
 }
 
-html[data-theme="dark"] .cg-nav-hub-link:hover,
-html[data-theme="dark"] .cg-nav-hub-link:focus-visible,
-body.theme-dark .cg-nav-hub-link:hover,
-body.theme-dark .cg-nav-hub-link:focus-visible {
+html[data-theme="cosy-dark-disabled"] .cg-nav-hub-link:hover,
+html[data-theme="cosy-dark-disabled"] .cg-nav-hub-link:focus-visible,
+body.cosy-dark-disabled .cg-nav-hub-link:hover,
+body.cosy-dark-disabled .cg-nav-hub-link:focus-visible {
   color: var(--cosy-brand-primary);
 }
 
-html[data-theme="dark"] body.games-hub-page,
-html[data-theme="dark"] body.cosy-game-theme,
-body.theme-dark.games-hub-page,
-body.theme-dark.cosy-game-theme {
+html[data-theme="cosy-dark-disabled"] body.games-hub-page,
+html[data-theme="cosy-dark-disabled"] body.cosy-game-theme,
+body.cosy-dark-disabled.games-hub-page,
+body.cosy-dark-disabled.cosy-game-theme {
   background-image:
     radial-gradient(circle at 10% -4%, rgba(47, 214, 207, 0.14), transparent 30rem),
     radial-gradient(circle at 92% 2%, rgba(53, 184, 196, 0.1), transparent 26rem);

@@ -10,7 +10,7 @@
     --manuscript-gold: #c59b27;
 }
 
-html[data-theme="dark"], body.theme-dark {
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
     --game-accent: #c49a70;
     --game-accent-dim: rgba(196, 154, 112, 0.22);
     --game-accent-hover: #d8af82;

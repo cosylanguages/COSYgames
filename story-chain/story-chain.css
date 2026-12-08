@@ -9,7 +9,7 @@
     --paper-border: rgba(139, 92, 246, 0.25);
 }
 
-html[data-theme="dark"], body.theme-dark {
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
     --game-accent: #a78bfa;            /* Lavender Dark Mode */
     --game-accent-dim: rgba(167, 139, 250, 0.22);
     --game-accent-hover: #8b5cf6;

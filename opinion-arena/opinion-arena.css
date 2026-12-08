@@ -13,7 +13,7 @@
     --arena-bg-soft: var(--cosy-color-sage-mist, #f0f5f1);
 }
 
-html[data-theme="dark"], body.theme-dark {
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
     --game-accent-a: #f87171;
     --game-accent-a-dim: rgba(248, 113, 113, 0.22);
     --game-accent-b: #60a5fa;
