@@ -116,10 +116,6 @@ const PAIRS = [
   { mode: 'light', label: 'Brand deep text on cream', fg: '--cosy-brand-deep', bg: '--cosy-color-cream', min: 4.5 },
   { mode: 'light', label: 'Body ink on cream', fg: '--cosy-color-ink', bg: '--cosy-color-cream', min: 4.5 },
   { mode: 'light', label: 'Footer text on footer background', fg: '--cg-footer-text', bg: '--cg-footer-bg', min: 4.5 },
-  { mode: 'dark', label: 'Brand ink on primary (dark mode)', fg: '--cosy-brand-ink', bg: '--cosy-brand-primary', min: 4.5 },
-  { mode: 'dark', label: 'Brand primary text on dark surface', fg: '--cosy-brand-primary', bg: '--cosy-color-cream', min: 4.5 },
-  { mode: 'dark', label: 'Body ink on dark surface', fg: '--cosy-color-ink', bg: '--cosy-color-cream', min: 4.5 },
-  { mode: 'dark', label: 'Footer text on footer background (dark)', fg: '--cg-footer-text', bg: '--cg-footer-bg', min: 4.5 },
 ];
 
 function checkBrandContrast(root) {

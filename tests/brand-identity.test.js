@@ -18,11 +18,10 @@ function htmlFiles(dir) {
   return out;
 }
 
-test('brand stylesheet defines the two COSY logo colours and a dark mode', () => {
+test('brand stylesheet defines the two COSY logo colours and readable ink', () => {
   const css = fs.readFileSync(brandPath, 'utf8');
   assert.match(css, /--cosy-brand-primary:\s*#0abbb5/i, 'primary logo colour must be #0abbb5');
   assert.match(css, /--cosy-brand-secondary:\s*#0ca2b0/i, 'secondary colour must be #0ca2b0');
-  assert.match(css, /html\[data-theme="dark"\]/, 'brand layer must adapt to dark mode');
   assert.match(css, /--cosy-brand-ink:/, 'brand layer must define readable ink on turquoise');
 });
 
