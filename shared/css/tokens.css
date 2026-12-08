@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=DM+Sans:wght@400;500;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&display=swap');
+@import url('./fonts.css');
 
 /**
  * COSYlanguages Master Ecosystem Design Tokens
@@ -16,15 +16,15 @@
 
 :root {
     /* ── 1. Base Neutrals & Surface Palette (Light Mode) ──────────────── */
-    --cosy-color-cream:                  #fdfcf8;
+    --cosy-color-cream:                  #FAF7F2;
     --cosy-color-cream-dark:             #f5ede0;
     --cosy-color-warm-white:             #FFFEFB;
     --cosy-color-surface:                #FFFFFF;
 
-    --cosy-color-ink:                    #2a2a2a;
+    --cosy-color-ink:                    #1C1917;
     --cosy-color-ink-soft:               #4a4a4a;
-    --cosy-color-ink-muted:              #4a4a4a;
-    --cosy-color-ink-faint:              #5c5957;
+    --cosy-color-ink-muted:              #5C5957;
+    --cosy-color-ink-faint:              #6B6B6B;
     --cosy-color-muted:                  #5c5957;
 
     --cosy-color-border:                 rgba(74, 107, 80, 0.12);
@@ -175,8 +175,8 @@
     --focus-ring:                        0 0 0 3px rgba(65, 107, 73, 0.4);
 
     /* ── 6. Typography Scale & Font Stacks ──────────────────────────────── */
-    --cosy-font-sans:                    'Nunito', 'DM Sans', sans-serif;
-    --cosy-font-serif:                   'Fraunces', 'Lora', serif;
+    --cosy-font-sans:                    'Commissioner', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --cosy-font-serif:                   'Fraunces', 'Literata', Georgia, 'Times New Roman', serif;
     --cosy-font-mono:                    'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
 
     --font-sans:                         var(--cosy-font-sans);
@@ -279,7 +279,7 @@
 .cosy-ecosystem-strip {
     background: var(--cosy-color-sage-deep, #233827);
     color: var(--cosy-color-sage-mist, #f0f5f1);
-    font-family: var(--cosy-font-sans, 'Nunito', 'DM Sans', sans-serif);
+    font-family: var(--cosy-font-sans, 'Commissioner', sans-serif);
     font-size: 0.78rem;
     padding: 6px 1.5rem;
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
@@ -393,16 +393,16 @@
 
 /* ── 12. Dark Mode Theme Overrides ───────────────────────────────────────── */
 html[data-theme="dark"], body.theme-dark {
-    --cosy-color-cream:                  #1a1f1a;
+    --cosy-color-cream:                  #181C18;
     --cosy-color-cream-dark:             #141914;
     --cosy-color-warm-white:             #222b22;
     --cosy-color-surface:                #222b22;
 
-    --cosy-color-ink:                    #f0f7f1;
-    --cosy-color-ink-soft:               #d2e0d3;
-    --cosy-color-ink-muted:              #d2e0d3;
-    --cosy-color-ink-faint:              #9eb3a0;
-    --cosy-color-muted:                  #9eb3a0;
+    --cosy-color-ink:                    #E8F0E9;
+    --cosy-color-ink-soft:               #C8D8C9;
+    --cosy-color-ink-muted:              #A8B8A9;
+    --cosy-color-ink-faint:              #8A9E8B;
+    --cosy-color-muted:                  #8A9E8B;
 
     --cosy-color-border:                 rgba(134, 179, 141, 0.25);
     --cosy-color-border-hover:           rgba(134, 179, 141, 0.45);
