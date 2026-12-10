@@ -1,0 +1,173 @@
+(function () {
+    'use strict';
+
+    const API = 'https://cosylanguages.github.io/COSYpractice/data/daily/';
+    const LANGS = ['en', 'fr', 'it', 'ru', 'el'];
+    const languageLabels = typeof window.cosyLanguageLabels === 'function'
+        ? window.cosyLanguageLabels(["en", "fr", "it", "ru", "el"])
+        : [];
+    if (languageLabels.length) {
+        document.querySelectorAll('#rp-lang option').forEach((option) => {
+            const label = languageLabels.find((item) => item.code === option.value);
+            if (label && label.label) option.textContent = label.label;
+        });
+    }
+    const state = { lang: 'en', level: 'A2', mode: 'general', cards: [], current: null, timer: null, remaining: 0 };
+
+    const el = (id) => document.getElementById(id);
+    const escapeHtml = (value) => String(value)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+
+    function bandOf(level) {
+        const value = String(level || '').toUpperCase();
+        return /^(A1|A2|B1|B2|C1|C2)$/.test(value) ? value : null;
+    }
+
+    function initialParams() {
+        const params = new URLSearchParams(window.location.search);
+        if (LANGS.includes(params.get('lang'))) state.lang = params.get('lang');
+        const requested = (params.get('level') || '').toUpperCase();
+        const exact = requested === 'B1-B2' ? 'B1' : requested === 'C1-C2' ? 'C1' : requested;
+        if (/^(A1|A2|B1|B2|C1|C2)$/.test(exact)) state.level = exact;
+        if (params.get('mode') === 'exam') state.mode = 'exam';
+        el('rp-lang').value = state.lang;
+    }
+
+    function syncLevelButtons() {
+        document.querySelectorAll('.rp-levels button').forEach((button) => {
+            const active = button.dataset.level === state.level;
+            button.classList.toggle('active', active);
+            button.setAttribute('aria-pressed', String(active));
+        });
+        document.querySelectorAll('.rp-modes button').forEach((button) => {
+            const active = button.dataset.mode === state.mode;
+            button.classList.toggle('active', active);
+            button.setAttribute('aria-pressed', String(active));
+        });
+    }
+
+    async function loadCards() {
+        const card = el('rp-card');
+        card.innerHTML = '<p class="rp-status">Loading a roleplay card…</p>';
+        try {
+            const response = await fetch(`${API}${state.lang}/speaking.json`, { cache: 'no-store' });
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+            const items = await response.json();
+            state.cards = items.filter((item) => {
+                if (!item || item.curated === false) return false;
+                if (bandOf(item.level) !== bandOf(state.level)) return false;
+                if (state.mode === 'exam') return item.track === 'exam';
+                return item.track !== 'exam' && item.activity === 'role-play';
+            });
+            if (!state.cards.length) {
+                card.innerHTML = `<p class="rp-status">No ${state.mode === 'exam' ? 'exam' : 'roleplay'} card is available at this level for this language yet. Try another level or mode.</p>`;
+                return;
+            }
+            pickCard();
+        } catch (error) {
+            card.innerHTML = '<p class="rp-status">The roleplay cards could not load. Check your connection and try again.</p>';
+        }
+    }
+
+    function pickCard() {
+        if (!state.cards.length) return;
+        let next = state.cards[Math.floor(Math.random() * state.cards.length)];
+        if (state.cards.length > 1 && state.current) {
+            while (next.id === state.current.id) {
+                next = state.cards[Math.floor(Math.random() * state.cards.length)];
+            }
+        }
+        state.current = next;
+        renderCard();
+    }
+
+    function renderCard() {
+        const item = state.current;
+        if (!item) return;
+        const seconds = Number(item.speak_seconds) > 0 ? Number(item.speak_seconds) : 60;
+        state.remaining = seconds;
+        const followUps = Array.isArray(item.follow_ups) ? item.follow_ups.filter(Boolean) : [];
+        el('rp-card').innerHTML = `
+            <div class="rp-meta">
+                <span class="rp-chip">${escapeHtml(state.level)}</span>
+                <span class="rp-chip">${state.mode === 'exam' ? 'Exam speaking' : 'Role-play'}</span>
+                ${item.exam ? `<span class="rp-chip">${escapeHtml(item.exam)}</span>` : ''}
+                ${item.part ? `<span class="rp-chip">${escapeHtml(item.part)}</span>` : ''}
+                <span class="rp-chip">Speak ${Math.round(seconds / 60 * 10) / 10} min</span>
+            </div>
+            <p class="rp-prompt">${escapeHtml(item.prompt || '')}</p>
+            ${item.task && item.task !== item.prompt ? `<p class="rp-task">${escapeHtml(item.task)}</p>` : ''}
+            ${followUps.length ? `
+                <div class="rp-followups">
+                    <h2>Follow-up questions</h2>
+                    <ul>${followUps.map((question) => `<li>${escapeHtml(question)}</li>`).join('')}</ul>
+                </div>
+            ` : ''}
+        `;
+        stopTimer();
+        el('rp-timer').textContent = 'Start 1-minute timer';
+    }
+
+    function stopTimer() {
+        if (state.timer) window.clearInterval(state.timer);
+        state.timer = null;
+    }
+
+    function toggleTimer() {
+        if (state.timer) {
+            stopTimer();
+            el('rp-timer').textContent = 'Start 1-minute timer';
+            return;
+        }
+        state.remaining = 60;
+        el('rp-timer').textContent = '60s';
+        state.timer = window.setInterval(() => {
+            state.remaining -= 1;
+            el('rp-timer').textContent = `${state.remaining}s`;
+            if (state.remaining <= 0) {
+                stopTimer();
+                el('rp-timer').textContent = 'Time! Next scene';
+            }
+        }, 1000);
+    }
+
+    function listen() {
+        if (!state.current || !window.speechSynthesis) return;
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(state.current.prompt || '');
+        utterance.lang = { en: 'en-GB', fr: 'fr-FR', it: 'it-IT', ru: 'ru-RU', el: 'el-GR' }[state.lang] || 'en-GB';
+        window.speechSynthesis.speak(utterance);
+    }
+
+    function bind() {
+        el('rp-lang').addEventListener('change', (event) => {
+            state.lang = event.target.value;
+            loadCards();
+        });
+        document.querySelectorAll('.rp-levels button').forEach((button) => {
+            button.addEventListener('click', () => {
+                state.level = button.dataset.level;
+                syncLevelButtons();
+                loadCards();
+            });
+        });
+        document.querySelectorAll('.rp-modes button').forEach((button) => {
+            button.addEventListener('click', () => {
+                state.mode = button.dataset.mode;
+                syncLevelButtons();
+                loadCards();
+            });
+        });
+        el('rp-next').addEventListener('click', pickCard);
+        el('rp-timer').addEventListener('click', toggleTimer);
+        el('rp-listen').addEventListener('click', listen);
+    }
+
+    initialParams();
+    syncLevelButtons();
+    bind();
+    loadCards();
+})();

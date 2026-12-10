@@ -9,9 +9,10 @@
 
     function renderSetup() {
         const body = document.getElementById('go-body');
+        body.classList.remove('sm-photo-body');
         const lang = (window.COSY_I18N && window.COSY_I18N.currentLang) || 'en';
 
-        const titleText = window.t('scene_match_title') || 'Scene Match 🖼️';
+        const titleText = window.t('scene_match_title') || 'Photo Description 🖼️';
 
         document.getElementById('go-title').textContent = titleText;
 
@@ -34,10 +35,16 @@
         body.innerHTML = `
             <div class="setup-screen">
               <h2>${titleText}</h2>
-              <p data-i18n="scene_match_instruction">Select a word from the bank, then click or press Enter on the matching object in the room!</p>
+              <p>Choose Photo description for a real photo task, or Scene match for interactive illustrated rooms.</p>
               <div class="setup-field"><label data-i18n="ui_practice_language">Practice language</label>
                 <select class="styled-sel" id="sm-s-lang">
                     ${LANG_OPTS.map(l => `<option value="${l.code}" ${l.code === lang ? 'selected' : ''}>${l.label}</option>`).join('')}
+                </select>
+              </div>
+              <div class="setup-field"><label>Game mode</label>
+                <select class="styled-sel" id="sm-s-mode">
+                    <option value="photo" selected>📷 Photo description</option>
+                    <option value="match">🖼️ Scene match</option>
                 </select>
               </div>
               <div class="setup-field"><label>CEFR Target Level</label>
@@ -53,9 +60,67 @@
         return [...arr].sort(() => Math.random() - 0.5);
     }
 
+    const PHOTO_CARDS = [
+        {
+            src: '../images/scenes/Cafe.jpg',
+            title: 'A café in the city',
+            alt: 'A warm café with a wooden counter, a barista, tables, chairs, a coffee machine, cakes and large windows onto a city street.'
+        },
+        {
+            src: '../images/scenes/City Street (outdoor hub).jpg',
+            title: 'A city street',
+            alt: 'A Paris-style street with a bakery, a pharmacy sign, a bus, a red car, a bicycle, trees, a bench and people walking.'
+        },
+        {
+            src: '../images/scenes/Living Room (Home Hub).jpg',
+            title: 'A living room',
+            alt: 'A living room with a blue sofa, yellow cushions, a wooden coffee table, a rug, a bookshelf, a plant, a television and doors to a kitchen and bedroom.'
+        },
+        {
+            src: '../images/scenes/Park & Nature.jpg',
+            title: 'A park in the evening',
+            alt: 'A green park with a pond, ducks, a small bridge, a fountain, a bicycle, flower beds, a bench and a large tree in golden evening light.'
+        },
+        {
+            src: '../images/scenes/market-sub-scene-fruit-vegetable-stall.jpg',
+            title: 'A market stall',
+            alt: 'A wooden market stall filled with boxes of apples, bananas, oranges, tomatoes, carrots and potatoes, with an old metal scale.'
+        }
+    ];
+
+    function photoPrompt(level, mode) {
+        if (mode === 'general') {
+            return 'Describe the photo for 60 seconds. Say what you can see, where it is and what is happening.';
+        }
+        const prompts = {
+            A1: 'Look at the photo. Name five things you can see, then say where they are.',
+            A2: 'Describe the photo in five sentences. Say what you see, where it is and what the people are doing.',
+            B1: 'Describe the photo for one minute. Compare two parts of the scene and say what might happen next.',
+            B2: 'Describe the photo and explain what it suggests about the place and the people. Give reasons for your ideas.',
+            C1: 'Describe the photo in detail, then analyse the mood, the composition and the story it suggests.',
+            C2: 'Describe the photo and discuss what it reveals about the society, values or moment it captures. Use precise language.'
+        };
+        return prompts[level] || prompts.A2;
+    }
+
+    function photoFollowUps(level) {
+        if (level === 'A1' || level === 'A2') {
+            return ['What is in the foreground?', 'What is in the background?', 'What would you do in this place?'];
+        }
+        return [
+            'Which detail catches your eye first, and why?',
+            'What might have happened just before this moment?',
+            'How would the scene feel different at night or in the rain?'
+        ];
+    }
+
     window.COSY_GAME = {
         activeSceneId: 'apartment',
         activeLevel: 'ALL',
+        activeMode: 'photo',
+        photoTrack: 'general',
+        photoIndex: 0,
+        photoTimer: null,
         selectedWordId: null,
         sceneMatches: {},
 
@@ -71,7 +136,21 @@
             }
 
             const levelSelect = document.getElementById('sm-s-level');
-            this.activeLevel = level || (levelSelect && levelSelect.value) || 'ALL';
+            const modeSelect = document.getElementById('sm-s-mode');
+            const urlParams = new URLSearchParams(window.location.search);
+            const urlLevel = (urlParams.get('level') || '').toUpperCase();
+            const urlScene = urlParams.get('scene');
+            const urlMode = urlParams.get('mode');
+            this.activeMode = urlMode === 'match' || urlMode === 'photo' ? urlMode : (modeSelect && modeSelect.value) || 'photo';
+            this.photoTrack = urlParams.get('track') === 'exam' ? 'exam' : 'general';
+            this.activeLevel = level || urlLevel || (levelSelect && levelSelect.value) || 'ALL';
+
+            if (this.activeMode === 'photo') {
+                if (!['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(this.activeLevel)) this.activeLevel = 'A2';
+                COSYGame.init(GAME_ID, this.activeLang, this.activeLevel);
+                this.renderPhotoGame();
+                return;
+            }
 
             const allSceneKeys = Object.keys(window.COSY_SCENE_DATA);
             this.sceneMatches = {};
@@ -83,6 +162,8 @@
             const handoff = window.COSYLoader && window.COSYLoader.getHandoffParams ? window.COSYLoader.getHandoffParams() : {};
             if (sceneId && window.COSY_SCENE_DATA[sceneId]) {
                 this.activeSceneId = sceneId;
+            } else if (urlScene && window.COSY_SCENE_DATA[urlScene]) {
+                this.activeSceneId = urlScene;
             } else if (handoff.topic && window.COSY_SCENE_DATA[handoff.topic]) {
                 this.activeSceneId = handoff.topic;
             } else if (this.activeLevel === 'A2') {
@@ -121,6 +202,101 @@
             return filtered;
         },
 
+        setMode(mode) {
+            this.activeMode = mode;
+            if (mode === 'photo') {
+                if (!['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(this.activeLevel)) this.activeLevel = 'A2';
+                this.renderPhotoGame();
+            } else {
+                this.renderGame();
+            }
+        },
+
+        setPhotoLevel(level) {
+            this.activeLevel = level;
+            this.renderPhotoGame();
+        },
+
+        setPhotoTrack(track) {
+            this.photoTrack = track === 'exam' ? 'exam' : 'general';
+            this.renderPhotoGame();
+        },
+
+        photoNext() {
+            this.photoIndex = (this.photoIndex + 1) % PHOTO_CARDS.length;
+            this.renderPhotoGame();
+        },
+
+        photoTimerToggle() {
+            const button = document.getElementById('sm-photo-timer');
+            if (this.photoTimer) {
+                clearInterval(this.photoTimer);
+                this.photoTimer = null;
+                if (button) button.textContent = 'Start 1-minute timer';
+                return;
+            }
+            let remaining = 60;
+            if (button) button.textContent = '60s';
+            this.photoTimer = setInterval(() => {
+                remaining -= 1;
+                if (button) button.textContent = remaining > 0 ? `${remaining}s` : 'Time!';
+                if (remaining <= 0) {
+                    clearInterval(this.photoTimer);
+                    this.photoTimer = null;
+                }
+            }, 1000);
+        },
+
+        photoListen() {
+            const card = PHOTO_CARDS[this.photoIndex % PHOTO_CARDS.length];
+            if (!card || !window.speechSynthesis) return;
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(photoPrompt(this.activeLevel, this.activeMode));
+            utterance.lang = { en: 'en-GB', fr: 'fr-FR', it: 'it-IT', ru: 'ru-RU', el: 'el-GR' }[this.activeLang] || 'en-GB';
+            window.speechSynthesis.speak(utterance);
+        },
+
+        renderPhotoGame() {
+            const body = document.getElementById('go-body');
+            body.classList.add('sm-photo-body');
+            const card = PHOTO_CARDS[this.photoIndex % PHOTO_CARDS.length];
+            const levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+            const followUps = photoFollowUps(this.activeLevel);
+            body.innerHTML = `
+              <div class="sm-photo-shell">
+                <div class="sm-mode-tabs" role="group" aria-label="Game mode">
+                  <button type="button" class="sm-mode-btn active" aria-pressed="true" onclick="COSY_GAME.setMode('photo')">📷 Photo description</button>
+                  <button type="button" class="sm-mode-btn" aria-pressed="false" onclick="COSY_GAME.setMode('match')">🖼️ Scene match</button>
+                </div>
+                <div class="sm-photo-tracks" role="group" aria-label="Photo task type">
+                  <button type="button" class="${this.photoTrack === 'general' ? 'active' : ''}" aria-pressed="${this.photoTrack === 'general'}" onclick="COSY_GAME.setPhotoTrack('general')">General practice</button>
+                  <button type="button" class="${this.photoTrack === 'exam' ? 'active' : ''}" aria-pressed="${this.photoTrack === 'exam'}" onclick="COSY_GAME.setPhotoTrack('exam')">Exam task</button>
+                </div>
+                <div class="sm-photo-card">
+                  <figure class="sm-photo-figure">
+                    <img class="sm-photo" src="${card.src}" alt="${card.alt}">
+                    <figcaption>${card.title}</figcaption>
+                  </figure>
+                  <div class="sm-photo-panel">
+                    <div class="sm-photo-levels" role="group" aria-label="CEFR level">
+                      ${levels.map(level => `<button type="button" class="${level === this.activeLevel ? 'active' : ''}" aria-pressed="${level === this.activeLevel}" onclick="COSY_GAME.setPhotoLevel('${level}')">${level}</button>`).join('')}
+                    </div>
+                    <p class="sm-photo-mode-label">${this.photoTrack === 'exam' ? 'Exam task' : 'General practice'} · ${this.activeLevel}</p>
+                    <p class="sm-photo-prompt">${photoPrompt(this.activeLevel, this.photoTrack)}</p>
+                    <div class="sm-photo-followups">
+                      <strong>Follow-up questions</strong>
+                      <ul>${followUps.map(q => `<li>${q}</li>`).join('')}</ul>
+                    </div>
+                    <div class="sm-photo-actions">
+                      <button type="button" class="sm-photo-btn primary" onclick="COSY_GAME.photoNext()">New photo →</button>
+                      <button type="button" class="sm-photo-btn" id="sm-photo-timer" onclick="COSY_GAME.photoTimerToggle()">Start 1-minute timer</button>
+                      <button type="button" class="sm-photo-btn" onclick="COSY_GAME.photoListen()">🔊 Listen</button>
+                    </div>
+                  </div>
+                </div>
+              </div>`;
+        },
+
         switchScene(sceneId) {
             if (!window.COSY_SCENE_DATA[sceneId]) return;
             this.activeSceneId = sceneId;
@@ -130,6 +306,7 @@
 
         renderGame() {
             const body = document.getElementById('go-body');
+            body.classList.remove('sm-photo-body');
             const data = window.COSY_SCENE_DATA[this.activeSceneId];
             const lang = this.activeLang;
 

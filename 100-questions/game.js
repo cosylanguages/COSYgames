@@ -14,6 +14,7 @@
         familyTarget: 'grandma', // 'grandma'/'grandpa' or 'brother'/'sister'
         lessonType: 'individual', // 'individual' / 'group'
         lang: 'en',        // 'en', 'ru', 'fr'
+        interviewMode: 'exam', // 'exam' or 'general'
         currentLevelIdx: 0,
         currentQuestionIdx: 0,
         passUsed: false,
@@ -31,6 +32,9 @@
             setup_desc: "A game of deep conversations, genuine interest, and absolute honesty. Play with friends, partners, students, or family. (CEFR A2–C2)",
             deck_lbl: "Select Deck",
             lang_lbl: "Select Language",
+            mode_lbl: "Interview mode",
+            mode_general: "General conversation",
+            mode_exam: "Exam interview",
             subgroup_lbl: "Select Subgroup",
             lesson_type_lbl: "Lesson Type",
             target_role_lbl: "Target Relation",
@@ -75,6 +79,9 @@
             setup_desc: "Игра для глубоких разговоров, искреннего интереса и абсолютной честности. Играйте с друзьями, близкими, учениками или семьей. (CEFR A2–C2)",
             deck_lbl: "Выберите колоду",
             lang_lbl: "Язык вопросов",
+            mode_lbl: "Режим интервью",
+            mode_general: "Обычный разговор",
+            mode_exam: "Экзаменационное интервью",
             subgroup_lbl: "Выберите подгруппу",
             lesson_type_lbl: "Тип урока",
             target_role_lbl: "Цель беседы",
@@ -119,6 +126,9 @@
             setup_desc: "Un jeu de conversations profondes, d'intérêt sincère et d'honnêteté absolue. Jouez avec des amis, des partenaires, des élèves ou la famille. (CEFR A2–C2)",
             deck_lbl: "Sélectionner le jeu",
             lang_lbl: "Sélectionner la langue",
+            mode_lbl: "Mode entretien",
+            mode_general: "Conversation générale",
+            mode_exam: "Entretien d'examen",
             subgroup_lbl: "Sélectionner le sous-groupe",
             lesson_type_lbl: "Type de cours",
             target_role_lbl: "Relation cible",
@@ -298,6 +308,16 @@
         if (urlParams.has('lvl')) {
             state.currentLevelIdx = parseInt(urlParams.get('lvl'), 10) || 0;
         }
+        if (urlParams.get('mode') === 'general') state.interviewMode = 'general';
+        if (urlParams.has('level') && window.HUNDRED_QUESTIONS_DECKS) {
+            const wanted = (urlParams.get('level') || '').toUpperCase();
+            const deck = window.HUNDRED_QUESTIONS_DECKS[state.deckKey];
+            const levels = deck && (state.deckKey === 'myself' ? deck[state.subgroup].levels : deck.levels);
+            if (levels) {
+                const idx = levels.findIndex(lvl => (lvl.cefr || '').toUpperCase() === wanted);
+                if (idx >= 0) state.currentLevelIdx = idx;
+            }
+        }
         if (urlParams.has('subgroup')) {
             state.subgroup = urlParams.get('subgroup');
         }
@@ -308,14 +328,30 @@
         return false;
     }
 
+    function getDeckLevels() {
+        const deck = window.HUNDRED_QUESTIONS_DECKS[state.deckKey];
+        if (!deck) return [];
+        const levels = state.deckKey === 'myself' ? deck[state.subgroup].levels : deck.levels;
+        if (state.deckKey === 'interview' && state.interviewMode === 'general') {
+            return levels.filter(lvl => ['A2', 'B1'].includes((lvl.cefr || '').toUpperCase()));
+        }
+        return levels;
+    }
+
     function renderSetup() {
         if (window.COSYLoader && window.COSYLoader.getHandoffParams) {
             const { lang, level, topic } = window.COSYLoader.getHandoffParams();
             if (lang && ['en', 'fr', 'ru'].includes(lang)) state.lang = lang;
             if (topic && window.HUNDRED_QUESTIONS_DECKS && window.HUNDRED_QUESTIONS_DECKS[topic]) state.deckKey = topic;
             if (level) {
+                const wanted = String(level).toUpperCase();
+                const levels = state.deckKey === 'myself' && window.HUNDRED_QUESTIONS_DECKS[state.deckKey][state.subgroup]
+                    ? window.HUNDRED_QUESTIONS_DECKS[state.deckKey][state.subgroup].levels
+                    : (window.HUNDRED_QUESTIONS_DECKS[state.deckKey] || {}).levels;
+                const idx = levels ? levels.findIndex(lvl => (lvl.cefr || '').toUpperCase() === wanted) : -1;
                 const levelIdxMap = { 'A2': 0, 'B1': 1, 'B2': 2, 'C1': 3, 'C2': 4 };
-                if (levelIdxMap[level] !== undefined) state.currentLevelIdx = levelIdxMap[level];
+                if (idx >= 0) state.currentLevelIdx = idx;
+                else if (levelIdxMap[wanted] !== undefined) state.currentLevelIdx = levelIdxMap[wanted];
             }
         }
 
@@ -357,6 +393,15 @@
 
                 <div id="dynamic-fields-container"></div>
 
+                ${state.deckKey === 'interview' ? `
+                <div class="setup-field" style="margin-bottom: 1.5rem;">
+                    <label style="font-weight: 700; margin-bottom: 0.5rem; display: block; font-size: 0.9rem; color: var(--ink-muted); text-transform: uppercase;">${UI_TEXTS[state.lang].mode_lbl}</label>
+                    <div style="display: flex; gap: 10px;">
+                        <button type="button" id="s-mode-general" style="flex: 1; padding: 12px; border-radius: 12px; border: 1px solid var(--border); cursor: pointer; font-weight: 700; background: ${state.interviewMode === 'general' ? 'var(--game-accent, #E05A47)' : 'var(--card-bg)'}; color: ${state.interviewMode === 'general' ? '#fff' : 'var(--ink)'};">${UI_TEXTS[state.lang].mode_general}</button>
+                        <button type="button" id="s-mode-exam" style="flex: 1; padding: 12px; border-radius: 12px; border: 1px solid var(--border); cursor: pointer; font-weight: 700; background: ${state.interviewMode === 'exam' ? 'var(--game-accent, #E05A47)' : 'var(--card-bg)'}; color: ${state.interviewMode === 'exam' ? '#fff' : 'var(--ink)'};">${UI_TEXTS[state.lang].mode_exam}</button>
+                    </div>
+                </div>` : ''}
+
                 <div class="setup-field" style="margin-bottom: 2rem;">
                     <label style="font-weight: 700; margin-bottom: 0.5rem; display: block; font-size: 0.9rem; color: var(--ink-muted); text-transform: uppercase;">
                         ${label_lang}
@@ -387,9 +432,13 @@
         if (selectDeck) {
             selectDeck.addEventListener('change', () => {
                 state.deckKey = selectDeck.value;
-                updateDynamicFields();
+                renderSetup();
             });
         }
+        const modeGeneral = document.getElementById('s-mode-general');
+        const modeExam = document.getElementById('s-mode-exam');
+        if (modeGeneral) modeGeneral.addEventListener('click', () => { state.interviewMode = 'general'; state.currentLevelIdx = 0; renderSetup(); });
+        if (modeExam) modeExam.addEventListener('click', () => { state.interviewMode = 'exam'; state.currentLevelIdx = 0; renderSetup(); });
     }
 
     function updateDynamicFields() {
@@ -632,8 +681,7 @@
         goToLevels() {
             const t = UI_TEXTS[state.lang];
             const body = document.getElementById('go-body');
-            const deck = window.HUNDRED_QUESTIONS_DECKS[state.deckKey];
-            const levels = state.deckKey === 'myself' ? deck[state.subgroup].levels : deck.levels;
+            const levels = getDeckLevels();
 
             body.innerHTML = `
                 <div class="levels-screen" style="max-width: 600px; margin: 0 auto; padding: 2rem 1rem;">
@@ -643,7 +691,7 @@
                     <div style="display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 2rem;">
                         ${levels.map((lvl, idx) => {
                             const name = lvl.name[state.lang] || lvl.name['en'] || 'Level';
-                            const lvlLevelBadge = state.deckKey === 'civic' ? ' · CEFR B1+' : '';
+                            const lvlLevelBadge = lvl.cefr ? ` · CEFR ${lvl.cefr}` : (state.deckKey === 'civic' ? ' · CEFR B1+' : '');
                             return `
                                 <div class="lvl-card" onclick="COSY_GAME.startLevel(${idx})" style="background: var(--card-bg, rgba(255,255,255,0.7)); backdrop-filter: blur(12px); border: 1px solid var(--border); border-radius: 16px; padding: 16px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; transition: transform 0.2s, border-color 0.2s;">
                                     <div>
@@ -729,8 +777,7 @@
         renderQuestion() {
             const t = UI_TEXTS[state.lang];
             const body = document.getElementById('go-body');
-            const deck = window.HUNDRED_QUESTIONS_DECKS[state.deckKey];
-            const level = (state.deckKey === 'myself' ? deck[state.subgroup].levels : deck.levels)[state.currentLevelIdx];
+            const level = getDeckLevels()[state.currentLevelIdx];
             const q = level.questions[state.currentQuestionIdx];
 
             const lvlName = level.name[state.lang] || level.name['en'] || 'Level';
@@ -881,8 +928,7 @@
         },
 
         speakQuestion() {
-            const deck = window.HUNDRED_QUESTIONS_DECKS[state.deckKey];
-            const level = (state.deckKey === 'myself' ? deck[state.subgroup].levels : deck.levels)[state.currentLevelIdx];
+            const level = getDeckLevels()[state.currentLevelIdx];
             const q = level.questions[state.currentQuestionIdx];
             const hasTwoSides = Boolean(q && q.c);
 
@@ -923,8 +969,7 @@
         },
 
         nextQuestion() {
-            const deck = window.HUNDRED_QUESTIONS_DECKS[state.deckKey];
-            const level = (state.deckKey === 'myself' ? deck[state.subgroup].levels : deck.levels)[state.currentLevelIdx];
+            const level = getDeckLevels()[state.currentLevelIdx];
             if (state.currentQuestionIdx < level.questions.length - 1) {
                 state.currentQuestionIdx++;
                 state.cardFlipped = false;

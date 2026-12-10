@@ -16,6 +16,7 @@
             "fr": "ÉTAPE 01 : Contact & Présentation"
         },
         "range": "1–13",
+        "cefr": "A2",
         "questions": [
             {
                 "en": "Tell me about yourself in three sentences.",
@@ -91,6 +92,7 @@
             "fr": "ÉTAPE 02 : Expérience Professionnelle"
         },
         "range": "14–25",
+        "cefr": "B1",
         "questions": [
             {
                 "en": "How has your background prepared you for this role?",
@@ -161,6 +163,7 @@
             "fr": "ÉTAPE 03 : Compétences Relationnelles (Soft Skills)"
         },
         "range": "26–38",
+        "cefr": "B1",
         "questions": [
             {
                 "en": "How do you handle constructive criticism from team members?",
@@ -236,6 +239,7 @@
             "fr": "ÉTAPE 04 : Compétences Techniques & Résolution de Problèmes"
         },
         "range": "39–50",
+        "cefr": "B2",
         "questions": [
             {
                 "en": "What is your preferred methodology for troubleshooting complex technical issues?",
@@ -306,6 +310,7 @@
             "fr": "ÉTAPE 05 : Conflit & Stress"
         },
         "range": "51–63",
+        "cefr": "B2",
         "questions": [
             {
                 "en": "How do you de-escalate a heated argument with a teammate?",
@@ -381,6 +386,7 @@
             "fr": "ÉTAPE 06 : Leadership & Stratégie"
         },
         "range": "64–75",
+        "cefr": "C1",
         "questions": [
             {
                 "en": "What is your personal leadership philosophy?",
@@ -451,6 +457,7 @@
             "fr": "ÉTAPE 07 : Culture & Évolution"
         },
         "range": "76–88",
+        "cefr": "C1",
         "questions": [
             {
                 "en": "What kind of company culture allows you to perform best?",
@@ -526,6 +533,7 @@
             "fr": "STAGE 08 : Questions Insolites"
         },
         "range": "89–100",
+        "cefr": "C2",
         "questions": [
             {
                 "en": "If you could change one thing about our industry, what would it be?",

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "scene-match",
-  "displayName": "Scene Match",
-  "description": "Explore interactive visual rooms and match vocabulary items to scene objects.",
+  "displayName": "Photo Description",
+  "description": "Describe a real photo in general or exam mode, then match vocabulary in interactive scenes.",
   "category": "Vocab & Puzzles",
   "skillFocus": "vocabulary",
   "cefrLevels": [

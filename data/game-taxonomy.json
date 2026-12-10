@@ -1714,7 +1714,7 @@
     },
     {
       "id": "scene-match",
-      "name": "Scene Match",
+      "name": "Photo Description",
       "levels": [
         "A1",
         "A2",
@@ -2615,6 +2615,61 @@
           "Noun gender"
         ],
         "Mixed practice": []
+      }
+    },
+    {
+      "id": "roleplay",
+      "name": "Roleplay",
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "levelAvailability": "prompt-dependent",
+      "categories": [
+        "everyday-life",
+        "places-travel",
+        "work-future",
+        "real-life-communication"
+      ],
+      "subcategories": [
+        "Daily routines",
+        "Shopping",
+        "Sightseeing",
+        "Role-play",
+        "Interviews"
+      ],
+      "modes": [
+        "solo",
+        "pairs",
+        "mini-group",
+        "big-group"
+      ],
+      "formats": [
+        "online",
+        "in-person"
+      ],
+      "audienceNotes": "Scenarios are everyday transactions and conversations. Preview the prompt before using it with younger learners.",
+      "modeNotes": "A learner can speak alone or take one role while a partner takes the other; the follow-up questions extend the scene.",
+      "subcategoryMappings": {
+        "Daily routines": [
+          "Daily routines"
+        ],
+        "Shopping": [
+          "Shopping"
+        ],
+        "Sightseeing": [
+          "Sightseeing"
+        ],
+        "Role-play": [
+          "Role-play"
+        ],
+        "Interviews": [
+          "Interviews"
+        ]
       }
     }
   ],
