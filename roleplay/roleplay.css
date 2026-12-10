@@ -14,7 +14,7 @@
 
 .rp-eyebrow {
     margin: 0;
-    color: var(--cosy-signal-deep);
+    color: var(--sage-dark);
     font-weight: 700;
     letter-spacing: .08em;
     text-transform: uppercase;
@@ -25,6 +25,12 @@
     margin: 0;
     color: var(--ink-muted);
     max-width: 55ch;
+}
+
+.rp-header .go-meta {
+    margin-top: .65rem;
+    color: var(--ink-muted);
+    font-size: .85rem;
 }
 
 .rp-controls {
@@ -46,7 +52,7 @@
     padding: .6rem .75rem;
     border-radius: 12px;
     border: 1px solid var(--border);
-    background: var(--card-bg);
+    background: var(--surface-color);
     color: var(--ink);
     font: inherit;
 }
@@ -61,7 +67,7 @@
 .rp-modes button,
 .rp-levels button {
     border: 1px solid var(--border);
-    background: var(--card-bg);
+    background: var(--surface-color);
     color: var(--ink);
     border-radius: 999px;
     padding: .5rem .8rem;
@@ -73,13 +79,13 @@
 .rp-modes button:hover,
 .rp-levels button.active,
 .rp-levels button:hover {
-    background: var(--cosy-signal-deep);
-    border-color: var(--cosy-signal-deep);
+    background: var(--game-accent, #416b49);
+    border-color: var(--game-accent, #416b49);
     color: #fff;
 }
 
 .rp-card {
-    background: var(--card-bg);
+    background: var(--surface-color);
     border: 1px solid var(--border);
     border-radius: 22px;
     padding: clamp(1.25rem, 4vw, 2rem);
@@ -99,8 +105,8 @@
 }
 
 .rp-chip {
-    background: var(--cosy-signal-soft);
-    color: var(--cosy-signal-ink);
+    background: var(--sage-light);
+    color: var(--sage-deep);
     border-radius: 999px;
     padding: .3rem .65rem;
     font-size: .8rem;
@@ -141,7 +147,7 @@
 
 .rp-btn {
     border: 1px solid var(--border);
-    background: var(--card-bg);
+    background: var(--surface-color);
     color: var(--ink);
     border-radius: 999px;
     padding: .7rem 1rem;
@@ -151,8 +157,8 @@
 }
 
 .rp-btn-primary {
-    background: var(--cosy-signal-deep);
-    border-color: var(--cosy-signal-deep);
+    background: var(--game-accent, #416b49);
+    border-color: var(--game-accent, #416b49);
     color: #fff;
 }
 
@@ -163,5 +169,15 @@
 }
 
 .rp-footnote a {
-    color: var(--cosy-signal-ink);
+    color: var(--sage-deep);
+}
+
+@media (max-width: 360px) {
+    .rp-levels {
+        gap: .2rem;
+    }
+
+    .rp-levels button {
+        padding: .45rem .5rem;
+    }
 }

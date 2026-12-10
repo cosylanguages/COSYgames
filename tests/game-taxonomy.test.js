@@ -163,4 +163,7 @@ test('Shared game taxonomy stays aligned with the hub', () => {
     assert.ok(hubScript.includes("selectValue('" + id + "')"), 'result filtering should read ' + id);
   });
   assert.ok(hubScript.includes('core.cardMatches(data, selection)'), 'all taxonomy selectors should combine in result filtering through the shared core');
+  assert.ok(!filterScript.includes('audienceSelect'), 'taxonomy filters should not reference the removed audience selector');
+  const filterIds = [...filterScript.matchAll(/getElementById\('([^']+)'\)/g)].map(match => match[1]);
+  filterIds.forEach(id => assert.ok(html.includes('id="' + id + '"'), 'taxonomy filter element ' + id + ' should exist on the hub'));
 });

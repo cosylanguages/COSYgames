@@ -82,14 +82,14 @@
         populateSubcategories(taxonomy);
         refreshExistingFilters();
       });
-      [subcategorySelect, levelSelect, audienceSelect, modeSelect, formatSelect].forEach(function (select) {
+      [subcategorySelect, levelSelect, modeSelect, formatSelect].forEach(function (select) {
         select.addEventListener('change', refreshExistingFilters);
       });
       refreshExistingFilters();
     })
     .catch(function (error) {
       console.error('[COSYgames] Taxonomy filters unavailable:', error);
-      [categorySelect, subcategorySelect, levelSelect, audienceSelect, modeSelect, formatSelect].forEach(function (select) {
+      [categorySelect, subcategorySelect, levelSelect, modeSelect, formatSelect].forEach(function (select) {
         select.disabled = true;
       });
       const loadError = document.getElementById('taxonomy-load-error');

@@ -36,18 +36,18 @@
             <div class="setup-screen">
               <h2>${titleText}</h2>
               <p>Choose Photo description for a real photo task, or Scene match for interactive illustrated rooms.</p>
-              <div class="setup-field"><label data-i18n="ui_practice_language">Practice language</label>
+              <div class="setup-field"><label for="sm-s-lang" data-i18n="ui_practice_language">Practice language</label>
                 <select class="styled-sel" id="sm-s-lang">
                     ${LANG_OPTS.map(l => `<option value="${l.code}" ${l.code === lang ? 'selected' : ''}>${l.label}</option>`).join('')}
                 </select>
               </div>
-              <div class="setup-field"><label>Game mode</label>
+              <div class="setup-field"><label for="sm-s-mode">Game mode</label>
                 <select class="styled-sel" id="sm-s-mode">
                     <option value="photo" selected>📷 Photo description</option>
                     <option value="match">🖼️ Scene match</option>
                 </select>
               </div>
-              <div class="setup-field"><label>CEFR Target Level</label>
+              <div class="setup-field"><label for="sm-s-level">CEFR Target Level</label>
                 <select class="styled-sel" id="sm-s-level">
                     ${LEVEL_OPTS.map(lvl => `<option value="${lvl.code}">${lvl.label}</option>`).join('')}
                 </select>
