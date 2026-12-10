@@ -11,8 +11,8 @@ test('Shared game taxonomy stays aligned with the hub', () => {
   const hubScript = fs.readFileSync(path.join(root, 'shared', 'js', 'hub.js'), 'utf8');
   const hubCore = require(path.join(root, 'shared', 'js', 'hub-core.js'));
 
-  assert.equal(taxonomy.games.length, 18, 'taxonomy should describe all 18 games');
-  assert.equal(new Set(taxonomy.games.map(game => game.id)).size, 18, 'game IDs must be unique');
+  assert.equal(taxonomy.games.length, 19, 'taxonomy should describe all 19 games');
+  assert.equal(new Set(taxonomy.games.map(game => game.id)).size, 19, 'game IDs must be unique');
   assert.equal(new Set(taxonomy.categories.map(category => category.id)).size, taxonomy.categories.length, 'category IDs must be unique');
   assert.deepEqual(taxonomy.cefrLevels.map(level => level.id), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
 

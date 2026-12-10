@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "roleplay",
+  "displayName": "Roleplay",
+  "description": "Take a real-life scene, speak your part, then answer the follow-up questions.",
+  "category": "Speaking & Fluency",
+  "skillFocus": "speaking",
+  "cefrLevels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "learningLanguages": [
+    "en",
+    "fr",
+    "it",
+    "ru",
+    "el"
+  ],
+  "modes": [
+    "solo",
+    "group"
+  ],
+  "aliases": [
+    "role-play"
+  ],
+  "entry": "index.html",
+  "duration": "varies-by-round-settings",
+  "dataFiles": [],
+  "externalDependencies": [
+    "COSYpractice / data/daily/<lang>/speaking.json"
+  ],
+  "discovery": {
+    "topics": [
+      "everyday-life",
+      "places-travel",
+      "work-future",
+      "real-life-communication"
+    ],
+    "formats": [
+      "online",
+      "in-person"
+    ],
+    "levelAvailability": "prompt-dependent",
+    "contentSetCount": 0
+  },
+  "generatedBy": "scripts/sync-game-manifests.js"
+}

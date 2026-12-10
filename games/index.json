@@ -295,8 +295,8 @@
   {
     "id": "scene-match",
     "folder_path": "scene-match/",
-    "display_name": "Scene Match",
-    "icon": "🖼️",
+    "display_name": "Photo Description",
+    "icon": "📷",
     "description_key": "desc_scene_match",
     "category": "Vocab & Puzzles",
     "cefr_levels": [
@@ -570,6 +570,37 @@
     ],
     "aliases": [
       "thisorthat"
+    ]
+  },
+  {
+    "id": "roleplay",
+    "folder_path": "roleplay/",
+    "display_name": "Roleplay",
+    "icon": "🎭",
+    "description_key": "desc_roleplay",
+    "category": "Speaking & Fluency",
+    "cefr_levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2",
+      "C1",
+      "C2"
+    ],
+    "learning_languages": [
+      "en",
+      "fr",
+      "it",
+      "ru",
+      "el"
+    ],
+    "skill_focus": "speaking",
+    "mode": [
+      "solo",
+      "group"
+    ],
+    "aliases": [
+      "role-play"
     ]
   }
 ]

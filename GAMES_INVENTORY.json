@@ -346,5 +346,19 @@
       "COSYdata / shared/js/vocab-loader.js",
       "i18n/games/word-linker.js"
     ]
+  },
+  {
+    "game": "roleplay",
+    "languages": [
+      "en",
+      "fr",
+      "it",
+      "ru",
+      "el"
+    ],
+    "dataFiles": [],
+    "externalDeps": [
+      "COSYpractice / data/daily/<lang>/speaking.json"
+    ]
   }
 ]

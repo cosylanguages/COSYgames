@@ -2,6 +2,8 @@
 
 Pick a deck and answer deep, funny, or philosophical questions. Perfect for speaking practice.
 
+The Interview deck has a **General conversation** mode (A2–B1 warm-up stages) and an **Exam interview** mode (the full A2–C2 sequence). Deep links accept `?deck=interview&mode=general`.
+
 <!-- cosy:manifest:start -->
 **At a glance**
 

@@ -1,6 +1,6 @@
-# Scene Match Game Engine & Scene Creator Tools 🖼️
+# Photo Description & Scene Match 🖼️
 
-Scene Match is a visual vocabulary learning game engine that renders interactive 2D spatial environments, market stalls, and navigation map hubs across CEFR levels A1–C2.
+Photo Description is the default mode: a real photograph appears with a general or exam speaking task at A1–C2, a timer and follow-up questions. Scene Match remains available as a second mode: an interactive visual vocabulary engine for 2D rooms, market stalls and navigation hubs.
 
 <!-- cosy:manifest:start -->
 **At a glance**
@@ -30,6 +30,11 @@ See [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) for the isolation contract
 <!-- cosy:manifest:end -->
 
 ---
+
+## Modes
+
+- **Photo description**: `?mode=photo&level=A2&track=exam` shows one of the photographs in `images/scenes/`, a general or exam task, follow-up questions and a one-minute timer.
+- **Scene match**: `?mode=match&level=A1` keeps the original hotspot game over `data/scenes/*.js`.
 
 ## 🛠️ Internal Developer Tools
 

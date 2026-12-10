@@ -20,6 +20,10 @@
     "games": {
       "base": "https://cosylanguages.github.io/COSYgames",
       "legacy": []
+    },
+    "practice": {
+      "base": "https://cosylanguages.github.io/COSYpractice",
+      "legacy": []
     }
   },
   "repository": "https://github.com/cosylanguages/COSYgames",

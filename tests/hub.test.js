@@ -16,7 +16,7 @@ test('Hub drift and integrity tests', () => {
   const cardOpeningTags = [...indexHtml.matchAll(cardOpeningTagRegex)];
 
   const N = cardOpeningTags.length;
-  assert.equal(N, 18, 'Card count N should be exactly 18');
+  assert.equal(N, 19, 'Card count N should be exactly 19');
 
   // Load translations from i18n.js
   let transObj = {};
