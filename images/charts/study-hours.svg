@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Weekly study hours by level</title>
+<desc id="desc">Line chart showing average weekly study hours rising from 2 hours at A1 to 3 at A2, 5 at B1, 7 at B2, 9 at C1 and 11 at C2.</desc>
+<rect width="1200" height="675" fill="#FAF7F2"/>
+<text x="70" y="72" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#1C1917" text-anchor="start">Weekly study hours by level</text>
+<text x="70" y="108" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#57534E" text-anchor="start">Average hours learners report studying each week</text>
+<line x1="150" y1="160" x2="150" y2="560" stroke="#D8D2C8" stroke-width="2"/>
+<line x1="150" y1="560" x2="1120" y2="560" stroke="#D8D2C8" stroke-width="2"/>
+<line x1="150" y1="560.0" x2="1120" y2="560.0" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="566.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">0h</text>
+<line x1="150" y1="500.0" x2="1120" y2="500.0" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="506.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">2h</text>
+<line x1="150" y1="440.0" x2="1120" y2="440.0" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="446.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">4h</text>
+<line x1="150" y1="380.0" x2="1120" y2="380.0" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">6h</text>
+<line x1="150" y1="320.0" x2="1120" y2="320.0" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="326.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">8h</text>
+<line x1="150" y1="260.0" x2="1120" y2="260.0" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="266.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">10h</text>
+<line x1="150" y1="200.0" x2="1120" y2="200.0" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="206.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">12h</text>
+<polyline points="220.0,500.0 390.0,470.0 560.0,410.0 730.0,350.0 900.0,290.0 1070.0,230.0" fill="none" stroke="#0ABBB5" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="220.0" cy="500.0" r="10" fill="#087A80" stroke="#FAF7F2" stroke-width="4"/>
+<text x="220" y="478.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1C1917" text-anchor="middle">2h</text>
+<text x="220" y="595" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="middle">A1</text>
+<circle cx="390.0" cy="470.0" r="10" fill="#087A80" stroke="#FAF7F2" stroke-width="4"/>
+<text x="390" y="448.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1C1917" text-anchor="middle">3h</text>
+<text x="390" y="595" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="middle">A2</text>
+<circle cx="560.0" cy="410.0" r="10" fill="#087A80" stroke="#FAF7F2" stroke-width="4"/>
+<text x="560" y="388.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1C1917" text-anchor="middle">5h</text>
+<text x="560" y="595" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="middle">B1</text>
+<circle cx="730.0" cy="350.0" r="10" fill="#087A80" stroke="#FAF7F2" stroke-width="4"/>
+<text x="730" y="328.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1C1917" text-anchor="middle">7h</text>
+<text x="730" y="595" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="middle">B2</text>
+<circle cx="900.0" cy="290.0" r="10" fill="#087A80" stroke="#FAF7F2" stroke-width="4"/>
+<text x="900" y="268.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1C1917" text-anchor="middle">9h</text>
+<text x="900" y="595" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="middle">C1</text>
+<circle cx="1070.0" cy="230.0" r="10" fill="#087A80" stroke="#FAF7F2" stroke-width="4"/>
+<text x="1070" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1C1917" text-anchor="middle">11h</text>
+<text x="1070" y="595" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="middle">C2</text>
+<text x="70" y="640" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57534E">Illustrative data created for COSYgames practice.</text>
+</svg>

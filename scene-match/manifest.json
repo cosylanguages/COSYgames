@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "scene-match",
   "displayName": "Photo Description",
-  "description": "Describe a real photo in general or exam mode, then match vocabulary in interactive scenes.",
+  "description": "Describe a real photo or a data chart in general or exam mode, then match vocabulary in interactive scenes.",
   "category": "Vocab & Puzzles",
   "skillFocus": "vocabulary",
   "cefrLevels": [

@@ -12,7 +12,7 @@
         body.classList.remove('sm-photo-body');
         const lang = (window.COSY_I18N && window.COSY_I18N.currentLang) || 'en';
 
-        const titleText = window.t('scene_match_title') || 'Photo Description 🖼️';
+        const titleText = window.t('scene_match_title') || 'Photo & Chart Description';
 
         document.getElementById('go-title').textContent = titleText;
 
@@ -35,7 +35,7 @@
         body.innerHTML = `
             <div class="setup-screen">
               <h2>${titleText}</h2>
-              <p>Choose Photo description for a real photo task, or Scene match for interactive illustrated rooms.</p>
+              <p>Choose Photo description for a real photo task, Chart description for a data task, or Scene match for interactive illustrated rooms.</p>
               <div class="setup-field"><label for="sm-s-lang" data-i18n="ui_practice_language">Practice language</label>
                 <select class="styled-sel" id="sm-s-lang">
                     ${LANG_OPTS.map(l => `<option value="${l.code}" ${l.code === lang ? 'selected' : ''}>${l.label}</option>`).join('')}
@@ -44,6 +44,7 @@
               <div class="setup-field"><label for="sm-s-mode">Game mode</label>
                 <select class="styled-sel" id="sm-s-mode">
                     <option value="photo" selected>📷 Photo description</option>
+                    <option value="chart">📊 Chart description</option>
                     <option value="match">🖼️ Scene match</option>
                 </select>
               </div>
@@ -85,8 +86,182 @@
             src: '../images/scenes/market-sub-scene-fruit-vegetable-stall.jpg',
             title: 'A market stall',
             alt: 'A wooden market stall filled with boxes of apples, bananas, oranges, tomatoes, carrots and potatoes, with an old metal scale.'
+        },
+        {
+            src: '../images/scenes/open-cafe-1up.jpg',
+            title: 'A café with a view of the street',
+            alt: 'A café interior with wooden tables, green chairs, plants, a window onto a street and a chalkboard menu outside.',
+            credit: {
+                author: 'Andy Li',
+                license: 'CC0 1.0',
+                licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+                source: 'https://commons.wikimedia.org/wiki/File:Interior_of_1UP_Cafe_2024-02-18.jpg'
+            }
+        },
+        {
+            src: '../images/scenes/open-paris-street-night.jpg',
+            title: 'A city street at night',
+            alt: 'A tree-lined Paris street at night with parked bicycles, cars, lit windows and a wide pavement.',
+            credit: {
+                author: 'Wilfredo Rodríguez (Wilfredor)',
+                license: 'CC0 1.0',
+                licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+                source: 'https://commons.wikimedia.org/wiki/File:Paris_street_at_night_with_parked_bicycles.jpg'
+            }
+        },
+        {
+            src: '../images/scenes/open-living-room-rio.jpg',
+            title: 'A living room',
+            alt: 'A living room with two white sofas, two brown armchairs, a low table, plants, a television and large windows.',
+            credit: {
+                author: 'Wilfredo Rodríguez (Wilfredor)',
+                license: 'CC0 1.0',
+                licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+                source: 'https://commons.wikimedia.org/wiki/File:Living_room_in_apartment_of_Condom%C3%ADnio_do_Edif%C3%ADcio_Zaher,_Le_Blond,_Rio_de_Janeiro,_Brazil.jpg'
+            }
+        },
+        {
+            src: '../images/scenes/open-bushy-park-bridge.jpg',
+            title: 'A park bridge over a pond',
+            alt: 'A wooden footbridge over a pond in a park, with ducks, trees and grass on a sunny day.',
+            credit: {
+                author: 'AndyScott',
+                license: 'CC0 1.0',
+                licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+                source: 'https://commons.wikimedia.org/wiki/File:Bushy_Park,_Woodland_Gardens,_Triss%27s_pond_bridge.jpg'
+            }
+        },
+        {
+            src: '../images/scenes/open-canterbury-market.jpg',
+            title: 'A fruit and vegetable market',
+            alt: 'A market stall with tomatoes, avocados, peppers and handwritten price signs.',
+            credit: {
+                author: 'Canadian2006',
+                license: 'CC0 1.0',
+                licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+                source: 'https://commons.wikimedia.org/wiki/File:Canterbury_market_stall_2026.jpg'
+            }
+        },
+        {
+            src: '../images/scenes/open-boutique-moda.jpg',
+            title: 'A clothing boutique',
+            alt: 'A small clothing boutique with mannequins, dresses, jewellery displays and an open door to the street.',
+            credit: {
+                author: 'Rakoon',
+                license: 'CC0 1.0',
+                licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+                source: 'https://commons.wikimedia.org/wiki/File:20200725_114216_Boutique_Moda_%26_Szyk.jpg'
+            }
         }
     ];
+
+    const CHART_CARDS = [
+        {
+            src: '../images/charts/cinema-visits.svg',
+            title: 'Cinema visits by year',
+            alt: 'Bar chart of cinema visits: 2019 40 percent, 2020 10 percent, 2021 20 percent, 2022 35 percent.',
+            simple: [
+                'Which year has the highest bar?',
+                'Which year has the lowest bar?',
+                'Did cinema visits go up or down after 2020?'
+            ],
+            general: [
+                'Which year had the biggest drop, and what might explain it?',
+                'How does 2022 compare with 2019?',
+                'What does the chart not tell you about why visits changed?'
+            ],
+            exam: [
+                'What overview sentence would you write first?',
+                'Which two years make the clearest comparison?',
+                'Which figure would you quote to support the main trend?'
+            ]
+        },
+        {
+            src: '../images/charts/transport-by-age.svg',
+            title: 'How people travel to work',
+            alt: 'Grouped bar chart of car and public transport use by age group: 18 to 24, 25 to 44, 45 to 64 and 65 plus.',
+            simple: [
+                'Which age group uses public transport most?',
+                'Which age group uses cars most?',
+                'Do older people use public transport more or less than younger people?'
+            ],
+            general: [
+                'Why might car use rise in the middle age groups?',
+                'How does public transport use change with age?',
+                'What would you expect the chart to show in ten years?'
+            ],
+            exam: [
+                'Which group has the widest gap between car and public transport?',
+                'What is the overall pattern across the age groups?',
+                'Which comparison would you put in the overview?'
+            ]
+        },
+        {
+            src: '../images/charts/household-energy.svg',
+            title: 'Household energy use',
+            alt: 'Donut chart of household energy use: heating 55 percent, appliances 20 percent, water heating 15 percent, lighting 10 percent.',
+            simple: [
+                'Which use takes the largest share?',
+                'Which use takes the smallest share?',
+                'Do heating and appliances together take more than half of the energy?'
+            ],
+            general: [
+                'How could a household reduce its heating share?',
+                'Which two slices are closest in size?',
+                'What does the chart leave out about total energy use?'
+            ],
+            exam: [
+                'What are the two largest categories, and what share do they take together?',
+                'How would you group the smaller categories?',
+                'Which comparison is most useful in the overview?'
+            ]
+        },
+        {
+            src: '../images/charts/study-hours.svg',
+            title: 'Weekly study hours by level',
+            alt: 'Line chart of weekly study hours: A1 2 hours, A2 3, B1 5, B2 7, C1 9, C2 11.',
+            simple: [
+                'How many hours does an A1 learner study?',
+                'How many hours does a C2 learner study?',
+                'Does the number of hours go up or down as the level rises?'
+            ],
+            general: [
+                'How many hours does a B2 learner study compared with an A2 learner?',
+                'What trend does the line show?',
+                'Do you think the figures are realistic? Why?'
+            ],
+            exam: [
+                'What is the overall trend from A1 to C2?',
+                'Which step shows the biggest increase?',
+                'How would you describe the line without listing every point?'
+            ]
+        },
+        {
+            src: '../images/charts/library-reasons.svg',
+            title: 'Why people use the library',
+            alt: 'Horizontal bar chart of library use: borrow books 70 percent, study space 45 percent, free Wi-Fi 30 percent, help from staff 25 percent, events 20 percent.',
+            simple: [
+                'Which reason is most common?',
+                'Which reason is least common?',
+                'Do more people borrow books or use the free Wi-Fi?'
+            ],
+            general: [
+                'Why might borrowing books still matter?',
+                'How could a library attract people who come for the Wi-Fi?',
+                'Which reason would you add to the chart?'
+            ],
+            exam: [
+                'Which two reasons are most similar in popularity?',
+                'What is the main pattern in the chart?',
+                'Which figure would you highlight in the overview?'
+            ]
+        }
+    ];
+
+    function photoCredit(card) {
+        if (!card.credit) return '';
+        return `<p class="sm-credit">Image: ${card.credit.author} · <a href="${card.credit.licenseUrl}" target="_blank" rel="noopener noreferrer">${card.credit.license}</a> · <a href="${card.credit.source}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></p>`;
+    }
 
     function photoPrompt(level, mode) {
         if (mode === 'general') {
@@ -114,12 +289,40 @@
         ];
     }
 
+    function chartPrompt(level, track) {
+        if (track === 'exam') {
+            if (level === 'A1' || level === 'A2') {
+                return 'Describe the chart for an exam task. Give an overview and report two key figures.';
+            }
+            if (level === 'C1' || level === 'C2') {
+                return 'Describe the chart as you would for IELTS Academic Task 1. Write a precise overview, select the key features, and make meaningful comparisons without listing every number.';
+            }
+            return 'Describe the chart as you would for IELTS Academic Task 1. Give an overview first, then report the key figures and make two comparisons.';
+        }
+        const prompts = {
+            A1: 'Look at the chart. Say what it shows, then read three numbers from it.',
+            A2: 'Describe the chart in five sentences. What are the highest and lowest figures?',
+            B1: 'Describe the main trend in the chart and compare two groups.',
+            B2: 'Summarise the chart, explain the most important comparison, and say what the data suggests.',
+            C1: 'Summarise the chart, analyse the most significant comparison, and comment on what the data does not show.',
+            C2: 'Evaluate the chart as evidence: summarise the pattern, question the framing, and discuss what a reader should conclude.'
+        };
+        return prompts[level] || prompts.A2;
+    }
+
+    function chartFollowUps(card, level, track) {
+        if (track === 'exam') return card.exam;
+        if (level === 'A1' || level === 'A2') return card.simple;
+        return card.general;
+    }
+
     window.COSY_GAME = {
         activeSceneId: 'apartment',
         activeLevel: 'ALL',
         activeMode: 'photo',
         photoTrack: 'general',
         photoIndex: 0,
+        chartIndex: 0,
         photoTimer: null,
         selectedWordId: null,
         sceneMatches: {},
@@ -141,14 +344,15 @@
             const urlLevel = (urlParams.get('level') || '').toUpperCase();
             const urlScene = urlParams.get('scene');
             const urlMode = urlParams.get('mode');
-            this.activeMode = urlMode === 'match' || urlMode === 'photo' ? urlMode : (modeSelect && modeSelect.value) || 'photo';
+            this.activeMode = ['match', 'photo', 'chart'].includes(urlMode) ? urlMode : (modeSelect && modeSelect.value) || 'photo';
             this.photoTrack = urlParams.get('track') === 'exam' ? 'exam' : 'general';
             this.activeLevel = level || urlLevel || (levelSelect && levelSelect.value) || 'ALL';
 
-            if (this.activeMode === 'photo') {
+            if (this.activeMode === 'photo' || this.activeMode === 'chart') {
                 if (!['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(this.activeLevel)) this.activeLevel = 'A2';
                 COSYGame.init(GAME_ID, this.activeLang, this.activeLevel);
-                this.renderPhotoGame();
+                if (this.activeMode === 'chart') this.renderChartGame();
+                else this.renderPhotoGame();
                 return;
             }
 
@@ -204,9 +408,10 @@
 
         setMode(mode) {
             this.activeMode = mode;
-            if (mode === 'photo') {
+            if (mode === 'photo' || mode === 'chart') {
                 if (!['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(this.activeLevel)) this.activeLevel = 'A2';
-                this.renderPhotoGame();
+                if (mode === 'chart') this.renderChartGame();
+                else this.renderPhotoGame();
             } else {
                 this.renderGame();
             }
@@ -214,17 +419,24 @@
 
         setPhotoLevel(level) {
             this.activeLevel = level;
-            this.renderPhotoGame();
+            if (this.activeMode === 'chart') this.renderChartGame();
+            else this.renderPhotoGame();
         },
 
         setPhotoTrack(track) {
             this.photoTrack = track === 'exam' ? 'exam' : 'general';
-            this.renderPhotoGame();
+            if (this.activeMode === 'chart') this.renderChartGame();
+            else this.renderPhotoGame();
         },
 
         photoNext() {
             this.photoIndex = (this.photoIndex + 1) % PHOTO_CARDS.length;
             this.renderPhotoGame();
+        },
+
+        chartNext() {
+            this.chartIndex = (this.chartIndex + 1) % CHART_CARDS.length;
+            this.renderChartGame();
         },
 
         photoTimerToggle() {
@@ -256,6 +468,14 @@
             window.speechSynthesis.speak(utterance);
         },
 
+        chartListen() {
+            if (!window.speechSynthesis) return;
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(chartPrompt(this.activeLevel, this.photoTrack));
+            utterance.lang = { en: 'en-GB', fr: 'fr-FR', it: 'it-IT', ru: 'ru-RU', el: 'el-GR' }[this.activeLang] || 'en-GB';
+            window.speechSynthesis.speak(utterance);
+        },
+
         renderPhotoGame() {
             const body = document.getElementById('go-body');
             body.classList.add('sm-photo-body');
@@ -266,6 +486,7 @@
               <div class="sm-photo-shell">
                 <div class="sm-mode-tabs" role="group" aria-label="Game mode">
                   <button type="button" class="sm-mode-btn active" aria-pressed="true" onclick="COSY_GAME.setMode('photo')">📷 Photo description</button>
+                  <button type="button" class="sm-mode-btn" aria-pressed="false" onclick="COSY_GAME.setMode('chart')">📊 Chart description</button>
                   <button type="button" class="sm-mode-btn" aria-pressed="false" onclick="COSY_GAME.setMode('match')">🖼️ Scene match</button>
                 </div>
                 <div class="sm-photo-tracks" role="group" aria-label="Photo task type">
@@ -276,6 +497,7 @@
                   <figure class="sm-photo-figure">
                     <img class="sm-photo" src="${card.src}" alt="${card.alt}">
                     <figcaption>${card.title}</figcaption>
+                    ${photoCredit(card)}
                   </figure>
                   <div class="sm-photo-panel">
                     <div class="sm-photo-levels" role="group" aria-label="CEFR level">
@@ -291,6 +513,49 @@
                       <button type="button" class="sm-photo-btn primary" onclick="COSY_GAME.photoNext()">New photo →</button>
                       <button type="button" class="sm-photo-btn" id="sm-photo-timer" onclick="COSY_GAME.photoTimerToggle()">Start 1-minute timer</button>
                       <button type="button" class="sm-photo-btn" onclick="COSY_GAME.photoListen()">🔊 Listen</button>
+                    </div>
+                  </div>
+                </div>
+              </div>`;
+        },
+
+        renderChartGame() {
+            const body = document.getElementById('go-body');
+            body.classList.add('sm-photo-body');
+            const card = CHART_CARDS[this.chartIndex % CHART_CARDS.length];
+            const levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+            const followUps = chartFollowUps(card, this.activeLevel, this.photoTrack);
+            body.innerHTML = `
+              <div class="sm-photo-shell">
+                <div class="sm-mode-tabs" role="group" aria-label="Game mode">
+                  <button type="button" class="sm-mode-btn" aria-pressed="false" onclick="COSY_GAME.setMode('photo')">📷 Photo description</button>
+                  <button type="button" class="sm-mode-btn active" aria-pressed="true" onclick="COSY_GAME.setMode('chart')">📊 Chart description</button>
+                  <button type="button" class="sm-mode-btn" aria-pressed="false" onclick="COSY_GAME.setMode('match')">🖼️ Scene match</button>
+                </div>
+                <div class="sm-photo-tracks" role="group" aria-label="Chart task type">
+                  <button type="button" class="${this.photoTrack === 'general' ? 'active' : ''}" aria-pressed="${this.photoTrack === 'general'}" onclick="COSY_GAME.setPhotoTrack('general')">General practice</button>
+                  <button type="button" class="${this.photoTrack === 'exam' ? 'active' : ''}" aria-pressed="${this.photoTrack === 'exam'}" onclick="COSY_GAME.setPhotoTrack('exam')">Exam task</button>
+                </div>
+                <div class="sm-photo-card">
+                  <figure class="sm-photo-figure">
+                    <img class="sm-photo sm-chart" src="${card.src}" alt="${card.alt}">
+                    <figcaption>${card.title}</figcaption>
+                    <p class="sm-credit">Chart: original COSYgames illustration · illustrative data</p>
+                  </figure>
+                  <div class="sm-photo-panel">
+                    <div class="sm-photo-levels" role="group" aria-label="CEFR level">
+                      ${levels.map(level => `<button type="button" class="${level === this.activeLevel ? 'active' : ''}" aria-pressed="${level === this.activeLevel}" onclick="COSY_GAME.setPhotoLevel('${level}')">${level}</button>`).join('')}
+                    </div>
+                    <p class="sm-photo-mode-label">${this.photoTrack === 'exam' ? 'Exam task' : 'General practice'} · ${this.activeLevel}</p>
+                    <p class="sm-photo-prompt">${chartPrompt(this.activeLevel, this.photoTrack)}</p>
+                    <div class="sm-photo-followups">
+                      <strong>Follow-up questions</strong>
+                      <ul>${followUps.map(q => `<li>${q}</li>`).join('')}</ul>
+                    </div>
+                    <div class="sm-photo-actions">
+                      <button type="button" class="sm-photo-btn primary" onclick="COSY_GAME.chartNext()">New chart →</button>
+                      <button type="button" class="sm-photo-btn" id="sm-photo-timer" onclick="COSY_GAME.photoTimerToggle()">Start 1-minute timer</button>
+                      <button type="button" class="sm-photo-btn" onclick="COSY_GAME.chartListen()">🔊 Listen</button>
                     </div>
                   </div>
                 </div>

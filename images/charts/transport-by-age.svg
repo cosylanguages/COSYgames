@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">How people travel to work</title>
+<desc id="desc">Grouped bar chart comparing car use and public transport use by age group. Car use is 35, 55, 60 and 40 percent; public transport is 45, 30, 25 and 20 percent for ages 18 to 24, 25 to 44, 45 to 64 and 65 plus.</desc>
+<rect width="1200" height="675" fill="#FAF7F2"/>
+<text x="70" y="72" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#1C1917" text-anchor="start">How people travel to work</text>
+<text x="70" y="108" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#57534E" text-anchor="start">Main way of travelling to work by age group, 2024</text>
+<rect x="820" y="58" width="22" height="14" rx="3" fill="#0ABBB5"/>
+<text x="852" y="71" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1C1917" text-anchor="start">Car</text>
+<rect x="920" y="58" width="22" height="14" rx="3" fill="#D9A441"/>
+<text x="952" y="71" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1C1917" text-anchor="start">Public transport</text>
+<line x1="150" y1="160" x2="150" y2="560" stroke="#D8D2C8" stroke-width="2"/>
+<line x1="150" y1="560" x2="1120" y2="560" stroke="#D8D2C8" stroke-width="2"/>
+<line x1="150" y1="560.0" x2="1120" y2="560.0" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="566.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">0%</text>
+<line x1="150" y1="508.6" x2="1120" y2="508.6" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="514.5714285714286" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">10%</text>
+<line x1="150" y1="457.1" x2="1120" y2="457.1" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="463.14285714285717" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">20%</text>
+<line x1="150" y1="405.7" x2="1120" y2="405.7" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="411.7142857142857" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">30%</text>
+<line x1="150" y1="354.3" x2="1120" y2="354.3" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="360.28571428571433" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">40%</text>
+<line x1="150" y1="302.9" x2="1120" y2="302.9" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="308.85714285714283" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">50%</text>
+<line x1="150" y1="251.4" x2="1120" y2="251.4" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="257.42857142857144" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">60%</text>
+<line x1="150" y1="200.0" x2="1120" y2="200.0" stroke="#D8D2C8" stroke-width="1"/>
+<text x="130" y="206.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="end">70%</text>
+<rect x="220" y="380.0" width="60" height="180.0" rx="6" fill="#0ABBB5"/>
+<text x="250" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1C1917" text-anchor="middle">35%</text>
+<rect x="295" y="328.6" width="60" height="231.4" rx="6" fill="#D9A441"/>
+<text x="325" y="318.57142857142856" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1C1917" text-anchor="middle">45%</text>
+<text x="295" y="595" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="middle">18–24</text>
+<rect x="440" y="277.1" width="60" height="282.9" rx="6" fill="#0ABBB5"/>
+<text x="470" y="267.14285714285717" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1C1917" text-anchor="middle">55%</text>
+<rect x="515" y="405.7" width="60" height="154.3" rx="6" fill="#D9A441"/>
+<text x="545" y="395.7142857142857" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1C1917" text-anchor="middle">30%</text>
+<text x="515" y="595" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="middle">25–44</text>
+<rect x="660" y="251.4" width="60" height="308.6" rx="6" fill="#0ABBB5"/>
+<text x="690" y="241.42857142857144" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1C1917" text-anchor="middle">60%</text>
+<rect x="735" y="431.4" width="60" height="128.6" rx="6" fill="#D9A441"/>
+<text x="765" y="421.42857142857144" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1C1917" text-anchor="middle">25%</text>
+<text x="735" y="595" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="middle">45–64</text>
+<rect x="880" y="354.3" width="60" height="205.7" rx="6" fill="#0ABBB5"/>
+<text x="910" y="344.28571428571433" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1C1917" text-anchor="middle">40%</text>
+<rect x="955" y="457.1" width="60" height="102.9" rx="6" fill="#D9A441"/>
+<text x="985" y="447.14285714285717" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#1C1917" text-anchor="middle">20%</text>
+<text x="955" y="595" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="middle">65+</text>
+<text x="70" y="640" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57534E">Illustrative data created for COSYgames practice.</text>
+</svg>

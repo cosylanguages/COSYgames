@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Why people use the library</title>
+<desc id="desc">Horizontal bar chart of reasons for using a library: borrow books 70 percent, study space 45 percent, help from staff 25 percent, free Wi-Fi 30 percent, events 20 percent.</desc>
+<rect width="1200" height="675" fill="#FAF7F2"/>
+<text x="70" y="72" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#1C1917" text-anchor="start">Why people use the library</text>
+<text x="70" y="108" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#57534E" text-anchor="start">Share of visitors who named each reason, 2025</text>
+<line x1="330" y1="160" x2="330" y2="560" stroke="#D8D2C8" stroke-width="2"/>
+<line x1="330" y1="560" x2="1120" y2="560" stroke="#D8D2C8" stroke-width="2"/>
+<line x1="330.0" y1="160" x2="330.0" y2="560" stroke="#D8D2C8" stroke-width="1"/>
+<text x="330.0" y="595" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="middle">0%</text>
+<line x1="527.5" y1="160" x2="527.5" y2="560" stroke="#D8D2C8" stroke-width="1"/>
+<text x="527.5" y="595" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="middle">20%</text>
+<line x1="725.0" y1="160" x2="725.0" y2="560" stroke="#D8D2C8" stroke-width="1"/>
+<text x="725.0" y="595" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="middle">40%</text>
+<line x1="922.5" y1="160" x2="922.5" y2="560" stroke="#D8D2C8" stroke-width="1"/>
+<text x="922.5" y="595" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="middle">60%</text>
+<line x1="1120.0" y1="160" x2="1120.0" y2="560" stroke="#D8D2C8" stroke-width="1"/>
+<text x="1120.0" y="595" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="middle">80%</text>
+<text x="310" y="214" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="end">Borrow books</text>
+<rect x="330" y="190" width="691.2" height="38" rx="8" fill="#0ABBB5"/>
+<text x="1035.25" y="216" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1C1917" text-anchor="start">70%</text>
+<text x="310" y="284" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="end">Study space</text>
+<rect x="330" y="260" width="444.4" height="38" rx="8" fill="#D9A441"/>
+<text x="788.375" y="286" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1C1917" text-anchor="start">45%</text>
+<text x="310" y="354" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="end">Free Wi-Fi</text>
+<rect x="330" y="330" width="296.2" height="38" rx="8" fill="#0ABBB5"/>
+<text x="640.25" y="356" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1C1917" text-anchor="start">30%</text>
+<text x="310" y="424" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="end">Help from staff</text>
+<rect x="330" y="400" width="246.9" height="38" rx="8" fill="#D9A441"/>
+<text x="590.875" y="426" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1C1917" text-anchor="start">25%</text>
+<text x="310" y="494" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="end">Events</text>
+<rect x="330" y="470" width="197.5" height="38" rx="8" fill="#0ABBB5"/>
+<text x="541.5" y="496" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1C1917" text-anchor="start">20%</text>
+<text x="70" y="640" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57534E">Illustrative data created for COSYgames practice.</text>
+</svg>

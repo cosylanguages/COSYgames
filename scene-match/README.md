@@ -1,6 +1,6 @@
-# Photo Description & Scene Match 🖼️
+# Photo & Chart Description & Scene Match 🖼️
 
-Photo Description is the default mode: a real photograph appears with a general or exam speaking task at A1–C2, a timer and follow-up questions. Scene Match remains available as a second mode: an interactive visual vocabulary engine for 2D rooms, market stalls and navigation hubs.
+Photo description is the default mode: a real photograph appears with a general or exam speaking task at A1–C2, a timer and follow-up questions. Chart description uses original SVG data charts for IELTS Academic Task 1-style practice. Scene Match remains available as a third mode: an interactive visual vocabulary engine for 2D rooms, market stalls and navigation hubs.
 
 <!-- cosy:manifest:start -->
 **At a glance**
@@ -33,7 +33,8 @@ See [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) for the isolation contract
 
 ## Modes
 
-- **Photo description**: `?mode=photo&level=A2&track=exam` shows one of the photographs in `images/scenes/`, a general or exam task, follow-up questions and a one-minute timer.
+- **Photo description**: `?mode=photo&level=A2&track=exam` shows one of the photographs in `images/scenes/`, a general or exam task, follow-up questions and a one-minute timer. Open-licensed photos are credited under the image and in `images/scenes/CREDITS.md`.
+- **Chart description**: `?mode=chart&level=B2&track=exam` shows an original SVG chart from `images/charts/` with a general or exam task, level-specific follow-up questions and the same timer.
 - **Scene match**: `?mode=match&level=A1` keeps the original hotspot game over `data/scenes/*.js`.
 
 ## 🛠️ Internal Developer Tools

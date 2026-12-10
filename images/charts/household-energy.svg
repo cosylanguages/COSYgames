@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Household energy use</title>
+<desc id="desc">Donut chart of household energy use: heating 55 percent, appliances 20 percent, water heating 15 percent, lighting 10 percent.</desc>
+<rect width="1200" height="675" fill="#FAF7F2"/>
+<text x="70" y="72" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#1C1917" text-anchor="start">Household energy use</text>
+<text x="70" y="108" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#57534E" text-anchor="start">Where a typical household uses energy</text>
+<path d="M 390 370 L 390.0 190.0 A 180 180 0 1 1 334.4 541.2 Z" fill="#087A80"/>
+<path d="M 390 370 L 334.4 541.2 A 180 180 0 0 1 210.0 370.0 Z" fill="#0ABBB5"/>
+<path d="M 390 370 L 210.0 370.0 A 180 180 0 0 1 284.2 224.4 Z" fill="#D9A441"/>
+<path d="M 390 370 L 284.2 224.4 A 180 180 0 0 1 390.0 190.0 Z" fill="#C96A5A"/>
+<circle cx="390" cy="370" r="95" fill="#FAF7F2"/>
+<text x="390" y="364" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#1C1917" text-anchor="middle">100%</text>
+<text x="390" y="396" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#57534E" text-anchor="middle">of household energy</text>
+<rect x="700" y="232" width="24" height="18" rx="4" fill="#087A80"/>
+<text x="740" y="250" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="start">Heating</text>
+<text x="1030" y="250" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="end">55%</text>
+<rect x="700" y="302" width="24" height="18" rx="4" fill="#0ABBB5"/>
+<text x="740" y="320" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="start">Appliances</text>
+<text x="1030" y="320" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="end">20%</text>
+<rect x="700" y="372" width="24" height="18" rx="4" fill="#D9A441"/>
+<text x="740" y="390" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="start">Water heating</text>
+<text x="1030" y="390" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="end">15%</text>
+<rect x="700" y="442" width="24" height="18" rx="4" fill="#C96A5A"/>
+<text x="740" y="460" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="start">Lighting</text>
+<text x="1030" y="460" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1C1917" text-anchor="end">10%</text>
+<text x="70" y="640" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#57534E">Illustrative data created for COSYgames practice.</text>
+</svg>
