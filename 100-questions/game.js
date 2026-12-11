@@ -17,6 +17,8 @@
         interviewMode: 'exam', // 'exam' or 'general'
         currentLevelIdx: 0,
         currentQuestionIdx: 0,
+        dailyCardId: null,
+        dailyCard: null,
         passUsed: false,
         cardFlipped: false, // true if Adult-friendly back is revealed
         selectedAnswerIdx: null, // Tracks selected multiple-choice answer
@@ -309,6 +311,10 @@
             state.currentLevelIdx = parseInt(urlParams.get('lvl'), 10) || 0;
         }
         if (urlParams.get('mode') === 'general') state.interviewMode = 'general';
+        const requestedCard = urlParams.get('card');
+        if (requestedCard && /^[a-z]{2}:speaking:[A-Za-z0-9:_-]+$/.test(requestedCard)) {
+            state.dailyCardId = requestedCard;
+        }
         if (urlParams.has('level') && window.HUNDRED_QUESTIONS_DECKS) {
             const wanted = (urlParams.get('level') || '').toUpperCase();
             const deck = window.HUNDRED_QUESTIONS_DECKS[state.deckKey];
@@ -338,7 +344,51 @@
         return levels;
     }
 
-    function renderSetup() {
+    async function loadDailyCard() {
+        const body = document.getElementById('go-body');
+        body.innerHTML = '<p style="text-align:center;padding:3rem 1rem;color:var(--ink-muted);">Loading today’s card…</p>';
+        try {
+            const lang = ['en', 'fr', 'ru'].includes(state.lang) ? state.lang : 'en';
+            const response = await fetch(`https://cosylanguages.github.io/COSYpractice/data/daily/${lang}/speaking.json`, { cache: 'no-store' });
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+            const items = await response.json();
+            const item = items.find((entry) => entry && entry.id === state.dailyCardId);
+            if (!item) throw new Error('card not found');
+            state.lang = lang;
+            state.dailyCard = item;
+            renderDailyCard();
+        } catch (error) {
+            body.innerHTML = `<div style="max-width:640px;margin:0 auto;padding:3rem 1rem;text-align:center;">
+                <p style="color:var(--ink-muted);">This daily card could not load. <a href="?deck=interview">Open the interview deck</a> instead.</p>
+            </div>`;
+        }
+    }
+
+    function renderDailyCard() {
+        const item = state.dailyCard;
+        const body = document.getElementById('go-body');
+        const followUps = Array.isArray(item.follow_ups) ? item.follow_ups.filter(Boolean) : [];
+        body.innerHTML = `
+            <div class="daily-card-screen" style="max-width:720px;margin:0 auto;padding:2rem 1rem;">
+                <a href="?deck=interview" style="display:inline-block;margin-bottom:1.2rem;font-size:.85rem;font-weight:700;color:var(--ink-muted);text-decoration:none;">← 100 Questions</a>
+                <div style="background:var(--card-index-bg,#FFFDF9);border:2px solid var(--game-accent,#E05A47);border-radius:22px;padding:1.5rem;box-shadow:0 12px 30px rgba(0,0,0,.08);">
+                    <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem;">
+                        <span style="background:var(--game-accent,#E05A47);color:#fff;padding:4px 10px;border-radius:50px;font-size:.75rem;font-weight:800;">Today’s card</span>
+                        ${item.level ? `<span style="background:var(--card-bg,#fff);color:var(--ink);padding:4px 10px;border-radius:50px;font-size:.75rem;font-weight:800;border:1px solid var(--border);">${esc(item.level)}</span>` : ''}
+                        ${item.activity ? `<span style="background:var(--card-bg,#fff);color:var(--ink);padding:4px 10px;border-radius:50px;font-size:.75rem;font-weight:800;border:1px solid var(--border);">${esc(item.activity)}</span>` : ''}
+                    </div>
+                    <h2 style="font-family:Fraunces,serif;font-size:1.7rem;line-height:1.25;margin:0 0 .8rem;color:var(--ink);">${esc(item.task || 'Interview practice')}</h2>
+                    <p style="font-size:1.08rem;line-height:1.65;margin:0;color:var(--ink);">${esc(item.prompt || '')}</p>
+                    ${followUps.length ? `<div style="margin-top:1.4rem;padding-top:1rem;border-top:1px solid var(--border);">
+                        <h3 style="font-size:.9rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-muted);margin:0 0 .5rem;">Follow-up questions</h3>
+                        <ul style="margin:0;padding-left:1.2rem;line-height:1.7;color:var(--ink);">${followUps.map((q) => `<li>${esc(q)}</li>`).join('')}</ul>
+                    </div>` : ''}
+                </div>
+                <p style="text-align:center;color:var(--ink-muted);font-size:.82rem;margin-top:1rem;">This is the exact card from today’s COSYlanguages practice.</p>
+            </div>`;
+    }
+
+    async function renderSetup() {
         if (window.COSYLoader && window.COSYLoader.getHandoffParams) {
             const { lang, level, topic } = window.COSYLoader.getHandoffParams();
             if (lang && ['en', 'fr', 'ru'].includes(lang)) state.lang = lang;
@@ -356,6 +406,10 @@
         }
 
         const isDirectToQ = applyStateFromURL();
+        if (state.dailyCardId) {
+            await loadDailyCard();
+            return;
+        }
         if (isDirectToQ) {
             COSY_GAME.renderQuestion();
             return;

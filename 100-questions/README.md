@@ -34,3 +34,5 @@ See [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) for the isolation contract
 ## Development
 
 Run the game from a static server, or open `index.html` through the hub. The shared shell loads `shared/css/tokens.css` and `shared/css/brand.css`; this game owns its own CSS, JavaScript, and data.
+
+Daily handoff: `?deck=interview&lang=en&card=en:speaking:c1` opens the exact daily interview card, with its follow-up questions, instead of the deck chooser.

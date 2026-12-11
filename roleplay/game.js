@@ -12,7 +12,7 @@
             if (label && label.label) option.textContent = label.label;
         });
     }
-    const state = { lang: 'en', level: 'A2', mode: 'general', cards: [], current: null, timer: null, remaining: 0 };
+    const state = { lang: 'en', level: 'A2', mode: 'general', cards: [], current: null, cardId: null, timer: null, remaining: 0 };
 
     const el = (id) => document.getElementById(id);
     const escapeHtml = (value) => String(value)
@@ -33,6 +33,10 @@
         const exact = requested === 'B1-B2' ? 'B1' : requested === 'C1-C2' ? 'C1' : requested;
         if (/^(A1|A2|B1|B2|C1|C2)$/.test(exact)) state.level = exact;
         if (params.get('mode') === 'exam') state.mode = 'exam';
+        const requestedCard = params.get('card');
+        if (requestedCard && /^[a-z]{2}:speaking:[A-Za-z0-9:_-]+$/.test(requestedCard)) {
+            state.cardId = requestedCard;
+        }
         el('rp-lang').value = state.lang;
     }
 
@@ -62,6 +66,19 @@
                 if (state.mode === 'exam') return item.track === 'exam';
                 return item.track !== 'exam' && item.activity === 'role-play';
             });
+            if (state.cardId) {
+                const exact = state.cards.find((item) => item && item.id === state.cardId)
+                    || items.find((item) => item && item.id === state.cardId);
+                if (exact) {
+                    state.current = exact;
+                    state.cardId = null;
+                    state.level = exact.level || state.level;
+                    state.mode = exact.track === 'exam' ? 'exam' : 'general';
+                    syncLevelButtons();
+                    renderCard();
+                    return;
+                }
+            }
             if (!state.cards.length) {
                 card.innerHTML = `<p class="rp-status">No ${state.mode === 'exam' ? 'exam' : 'roleplay'} card is available at this level for this language yet. Try another level or mode.</p>`;
                 return;
@@ -145,11 +162,13 @@
     function bind() {
         el('rp-lang').addEventListener('change', (event) => {
             state.lang = event.target.value;
+            state.cardId = null;
             loadCards();
         });
         document.querySelectorAll('.rp-levels button').forEach((button) => {
             button.addEventListener('click', () => {
                 state.level = button.dataset.level;
+                state.cardId = null;
                 syncLevelButtons();
                 loadCards();
             });
@@ -157,6 +176,7 @@
         document.querySelectorAll('.rp-modes button').forEach((button) => {
             button.addEventListener('click', () => {
                 state.mode = button.dataset.mode;
+                state.cardId = null;
                 syncLevelButtons();
                 loadCards();
             });

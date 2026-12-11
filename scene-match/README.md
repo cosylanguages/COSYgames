@@ -113,3 +113,5 @@ Scenes are IIFE JavaScript files attached to `window.COSY_SCENE_DATA`:
     };
 })();
 ```
+
+Daily handoff: `?mode=photo&lang=en&card=en:speaking:c2` auto-starts Photo description with the exact daily prompt and follow-ups; `prompt=` is a fallback when the card cannot be fetched.

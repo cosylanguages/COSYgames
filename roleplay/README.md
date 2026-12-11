@@ -31,3 +31,4 @@ Take a real-life scene, speak your part, then answer the follow-up questions. Th
 
 **General** mode uses general `role-play` cards. **Exam** mode uses exam speaking cards and shows the exam and part labels. Deep links accept `?level=A2&mode=exam`.
 
+Daily handoff: `?level=B1&lang=en&card=en:speaking:gx3` opens that exact COSYpractice role-play card. The game falls back to another card at the same level when the player changes level or mode.

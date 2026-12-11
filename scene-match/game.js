@@ -289,6 +289,25 @@
         ];
     }
 
+    function escapeHtml(value) {
+        return String(value || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+    }
+
+    async function fetchDailyCard(id, lang) {
+        try {
+            const response = await fetch(`https://cosylanguages.github.io/COSYpractice/data/daily/${lang || 'en'}/speaking.json`, { cache: 'no-store' });
+            if (!response.ok) return null;
+            const items = await response.json();
+            return items.find((item) => item && item.id === id) || null;
+        } catch (error) {
+            return null;
+        }
+    }
+
     function chartPrompt(level, track) {
         if (track === 'exam') {
             if (level === 'A1' || level === 'A2') {
@@ -321,6 +340,8 @@
         activeLevel: 'ALL',
         activeMode: 'photo',
         photoTrack: 'general',
+        dailyCard: null,
+        dailyPrompt: '',
         photoIndex: 0,
         chartIndex: 0,
         photoTimer: null,
@@ -328,8 +349,13 @@
         sceneMatches: {},
 
         async start(sceneId, level) {
+            const urlParams = new URLSearchParams(window.location.search);
             const langSelect = document.getElementById('sm-s-lang');
-            if (langSelect && langSelect.value) {
+            const urlLang = (urlParams.get('lang') || '').toLowerCase();
+            if (['en', 'fr', 'it', 'ru', 'el'].includes(urlLang)) {
+                this.activeLang = urlLang;
+                if (window.setLanguage) await window.setLanguage(urlLang);
+            } else if (langSelect && langSelect.value) {
                 this.activeLang = langSelect.value;
                 if (window.setLanguage) {
                     await window.setLanguage(langSelect.value);
@@ -340,13 +366,24 @@
 
             const levelSelect = document.getElementById('sm-s-level');
             const modeSelect = document.getElementById('sm-s-mode');
-            const urlParams = new URLSearchParams(window.location.search);
             const urlLevel = (urlParams.get('level') || '').toUpperCase();
             const urlScene = urlParams.get('scene');
             const urlMode = urlParams.get('mode');
             this.activeMode = ['match', 'photo', 'chart'].includes(urlMode) ? urlMode : (modeSelect && modeSelect.value) || 'photo';
             this.photoTrack = urlParams.get('track') === 'exam' ? 'exam' : 'general';
             this.activeLevel = level || urlLevel || (levelSelect && levelSelect.value) || 'ALL';
+            this.dailyCard = null;
+            this.dailyPrompt = urlParams.get('prompt') || '';
+            const requestedCard = urlParams.get('card');
+            if (requestedCard) {
+                const daily = await fetchDailyCard(requestedCard, this.activeLang);
+                if (daily) {
+                    this.dailyCard = daily;
+                    this.activeLevel = daily.level || this.activeLevel;
+                    this.photoTrack = daily.track === 'exam' ? 'exam' : 'general';
+                    this.activeMode = 'photo';
+                }
+            }
 
             if (this.activeMode === 'photo' || this.activeMode === 'chart') {
                 if (!['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(this.activeLevel)) this.activeLevel = 'A2';
@@ -419,18 +456,24 @@
 
         setPhotoLevel(level) {
             this.activeLevel = level;
+            this.dailyCard = null;
+            this.dailyPrompt = '';
             if (this.activeMode === 'chart') this.renderChartGame();
             else this.renderPhotoGame();
         },
 
         setPhotoTrack(track) {
             this.photoTrack = track === 'exam' ? 'exam' : 'general';
+            this.dailyCard = null;
+            this.dailyPrompt = '';
             if (this.activeMode === 'chart') this.renderChartGame();
             else this.renderPhotoGame();
         },
 
         photoNext() {
             this.photoIndex = (this.photoIndex + 1) % PHOTO_CARDS.length;
+            this.dailyCard = null;
+            this.dailyPrompt = '';
             this.renderPhotoGame();
         },
 
@@ -463,7 +506,10 @@
             const card = PHOTO_CARDS[this.photoIndex % PHOTO_CARDS.length];
             if (!card || !window.speechSynthesis) return;
             window.speechSynthesis.cancel();
-            const utterance = new SpeechSynthesisUtterance(photoPrompt(this.activeLevel, this.activeMode));
+            const spokenPrompt = this.dailyCard
+                ? (this.dailyCard.prompt || this.dailyCard.task || this.dailyPrompt)
+                : (this.dailyPrompt || photoPrompt(this.activeLevel, this.activeMode));
+            const utterance = new SpeechSynthesisUtterance(spokenPrompt);
             utterance.lang = { en: 'en-GB', fr: 'fr-FR', it: 'it-IT', ru: 'ru-RU', el: 'el-GR' }[this.activeLang] || 'en-GB';
             window.speechSynthesis.speak(utterance);
         },
@@ -481,7 +527,12 @@
             body.classList.add('sm-photo-body');
             const card = PHOTO_CARDS[this.photoIndex % PHOTO_CARDS.length];
             const levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-            const followUps = photoFollowUps(this.activeLevel);
+            const prompt = this.dailyCard
+                ? (this.dailyCard.prompt || this.dailyCard.task || this.dailyPrompt)
+                : (this.dailyPrompt || photoPrompt(this.activeLevel, this.photoTrack));
+            const followUps = this.dailyCard && Array.isArray(this.dailyCard.follow_ups) && this.dailyCard.follow_ups.length
+                ? this.dailyCard.follow_ups.filter(Boolean)
+                : photoFollowUps(this.activeLevel);
             body.innerHTML = `
               <div class="sm-photo-shell">
                 <div class="sm-mode-tabs" role="group" aria-label="Game mode">
@@ -503,11 +554,12 @@
                     <div class="sm-photo-levels" role="group" aria-label="CEFR level">
                       ${levels.map(level => `<button type="button" class="${level === this.activeLevel ? 'active' : ''}" aria-pressed="${level === this.activeLevel}" onclick="COSY_GAME.setPhotoLevel('${level}')">${level}</button>`).join('')}
                     </div>
-                    <p class="sm-photo-mode-label">${this.photoTrack === 'exam' ? 'Exam task' : 'General practice'} · ${this.activeLevel}</p>
-                    <p class="sm-photo-prompt">${photoPrompt(this.activeLevel, this.photoTrack)}</p>
+                    <p class="sm-photo-mode-label">${this.dailyCard ? 'Today’s card · ' : ''}${this.photoTrack === 'exam' ? 'Exam task' : 'General practice'} · ${this.activeLevel}</p>
+                    ${this.dailyCard && this.dailyCard.task ? `<p class="sm-photo-mode-label">${escapeHtml(this.dailyCard.task)}</p>` : ''}
+                    <p class="sm-photo-prompt">${escapeHtml(prompt)}</p>
                     <div class="sm-photo-followups">
                       <strong>Follow-up questions</strong>
-                      <ul>${followUps.map(q => `<li>${q}</li>`).join('')}</ul>
+                      <ul>${followUps.map(q => `<li>${escapeHtml(q)}</li>`).join('')}</ul>
                     </div>
                     <div class="sm-photo-actions">
                       <button type="button" class="sm-photo-btn primary" onclick="COSY_GAME.photoNext()">New photo →</button>
@@ -1073,5 +1125,14 @@
         }
     };
 
-    document.addEventListener('DOMContentLoaded', renderSetup);
+    document.addEventListener('DOMContentLoaded', () => {
+        renderSetup();
+        const params = new URLSearchParams(window.location.search);
+        if (params.has('mode') || params.has('level') || params.has('card') || params.has('prompt')) {
+            const lang = (params.get('lang') || '').toLowerCase();
+            const langSelect = document.getElementById('sm-s-lang');
+            if (lang && langSelect) langSelect.value = lang;
+            COSY_GAME.start();
+        }
+    });
 })();
