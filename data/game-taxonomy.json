@@ -2671,6 +2671,62 @@
           "Interviews"
         ]
       }
+    },
+    {
+      "id": "loanwords",
+      "name": "Guess the Loanword",
+      "levels": [
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "levelAvailability": "language-dependent",
+      "categories": [
+        "words-grammar",
+        "learning-knowledge",
+        "society-culture"
+      ],
+      "subcategories": [
+        "Word origins",
+        "Borrowing paths",
+        "Source languages",
+        "Century of borrowing",
+        "Original spelling"
+      ],
+      "modes": [
+        "solo",
+        "pairs",
+        "mini-group",
+        "big-group"
+      ],
+      "formats": [
+        "online",
+        "in-person"
+      ],
+      "audienceNotes": "The game is built for native speakers of the headword language, not for learners of it. The Russian edition needs reading fluency in Russian and some historical background; difficulty is labelled Easy, Medium, Hard and Expert. Table mode is designed for a mixed group: one native Russian speaker hosts and the others guess. Only pairs with fully sourced, undisputed entries are playable.",
+      "modeNotes": "Solo practice includes multiple-choice, typing, language-guessing, matching, speed, survival, endless, daily, categories and linguist modes. Table mode is a facilitated social format: the host reads the Russian word aloud, the table guesses the donor language, the original spelling or the direct/indirect borrowing route, and the card reveals the documented etymology and sources.",
+      "subcategoryMappings": {
+        "Word origins": [
+          "Etymology"
+        ],
+        "Borrowing paths": [
+          "Etymology",
+          "Languages"
+        ],
+        "Source languages": [
+          "Languages",
+          "Countries & cultures"
+        ],
+        "Century of borrowing": [
+          "History",
+          "Etymology"
+        ],
+        "Original spelling": [
+          "Spelling",
+          "Etymology"
+        ]
+      }
     }
   ],
   "playFormats": [

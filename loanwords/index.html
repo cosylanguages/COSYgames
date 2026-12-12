@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>if(!location.pathname.endsWith('/')&&!location.pathname.endsWith('.html')){location.replace(location.pathname+'/'+location.search+location.hash);}</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0abbb5">
+    <title>Guess the Loanword - COSYgames</title>
+    <meta name="description" content="Play solo or pass the device: a native host reads the Russian word, the table guesses its source, and every card opens the documented etymology and its scholarly sources.">
+    <meta name="keywords" content="loanwords, Russian etymology, borrowings, Vasmer, language history, etymology game">
+
+    <link rel="icon" href="/COSYgames/shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="../shared/images/cosylanguages-192.png">
+
+    <link rel="stylesheet" href="../shared/css/tokens.css">
+    <link rel="stylesheet" href="../shared/css/motion.css">
+    <link rel="stylesheet" href="../_engine/components.css">
+    <link rel="stylesheet" href="../shared/css/games.css">
+    <link rel="stylesheet" href="../shared/css/cosy-icons.css">
+    <link rel="stylesheet" href="../shared/css/nav.css">
+    <link rel="stylesheet" href="../shared/styles/game-styles.css">
+    <link rel="stylesheet" href="loanwords.css?v=5">
+    <link rel="stylesheet" href="../shared/css/brand.css">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYgames/loanwords/">
+    <meta property="og:title" content="Guess the Loanword - COSYgames">
+    <meta property="og:description" content="Play solo or pass the device: a native host reads the Russian word, the table guesses its source, and every card opens the documented etymology and its sources.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYgames/loanwords/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://cosylanguages.github.io/COSYlanguages/images/logos/cosylanguages.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Guess the Loanword - COSYgames">
+    <meta name="twitter:description" content="Play solo or pass the device: a native host reads the Russian word, the table guesses its source, and every card opens the documented etymology and its sources.">
+    <meta name="twitter:url" content="https://cosylanguages.github.io/COSYgames/loanwords/">
+    <meta name="twitter:image" content="https://cosylanguages.github.io/COSYlanguages/images/logos/cosylanguages.png">
+    <meta property="og:locale" content="en_US">
+</head>
+<body class="game-standalone cosy-game-theme lw-body" data-product="playful">
+    <a class="lw-skip" href="#lw-main" data-gs="skip_link">Skip to content</a>
+
+    <!-- cosy:chrome:nav-game -->
+    <nav class="cg-nav">
+        <a href="../index.html" class="cg-nav-brand">
+            <img src="../shared/images/cosygames-logo.png" alt="COSYgames logo" class="cg-nav-logo">
+            <span class="cg-nav-brand-text">COSYgames</span>
+        </a>
+        <div class="cg-nav-right">
+            <a href="https://cosylanguages.github.io/COSYlanguages/" class="cg-nav-hub-link cg-nav-eco" target="_blank" rel="noopener" data-i18n="nav_home">Home 🏠</a>
+            <a href="../index.html" class="cg-nav-hub-link cg-nav-eco" data-i18n="nav_all_games">All Games 🎮</a>
+            <a href="https://cosylanguages.github.io/COSYdata/" class="cg-nav-hub-link cg-nav-eco" target="_blank" rel="noopener" data-i18n="nav_data">Dictionary 📊</a>
+            <a href="https://cosylanguages.github.io/COSYtools/" class="cg-nav-hub-link cg-nav-eco" target="_blank" rel="noopener" data-i18n="nav_tools">Tools 🔎</a>
+            <a href="https://cosylanguages.github.io/COSYevents/" class="cg-nav-hub-link cg-nav-eco" target="_blank" rel="noopener" data-i18n="nav_events">Events 🎉</a>
+            <select id="cosy-ui-lang-switcher" class="cosy-lang-select" onchange="if(window.setLanguage)window.setLanguage(this.value)" aria-label="Interface language" title="Interface language">
+                <option value="en">🇬🇧 EN</option>
+                <option value="fr">🇫🇷 FR</option>
+                <option value="es">🇪🇸 ES</option>
+                <option value="de">🇩🇪 DE</option>
+                <option value="it">🇮🇹 IT</option>
+                <option value="ru">🇷🇺 RU</option>
+                <option value="el">🇬🇷 EL</option>
+            </select>
+            <button class="cg-theme-btn" onclick="toggleCosyGamesTheme()" aria-label="Toggle dark mode">🌓</button>
+        </div>
+    </nav>
+    <!-- /cosy:chrome:nav-game -->
+
+    <div class="game-overlay open game-overlay-standalone" id="game-overlay">
+        <div class="go-topbar">
+            <button class="go-back cg-btn cg-btn-secondary" type="button" data-lw-back data-gs="back">← Back</button>
+            <div class="go-title-wrapper">
+                <h1 class="go-title" id="go-title">Guess the Loanword</h1>
+                <div class="go-meta" id="go-meta">Vocab & Puzzles · Solo or Group · CEFR B1–C2</div>
+            </div>
+            <div id="go-topbar-right">
+                <a aria-label="Report an issue" href="https://github.com/cosylanguages/COSYgames/issues" target="_blank" rel="noopener" class="report-issue-link">🚩 <span class="report-issue-text" data-gs="report_issue">Report Issue</span></a>
+            </div>
+        </div>
+
+        <div class="game-header-info">
+            <p class="game-description" data-gs="game_description">A Russian word. Which language did it come from? Play solo or pass the device: one native host reads the word, the table guesses its source, and every card opens the documented etymology and its scholarly sources.</p>
+        </div>
+
+        <div class="go-body" id="go-body">
+            <main id="lw-main" class="lw-main" tabindex="-1">
+                <div class="lw-loading" id="lw-loading" role="status" data-gs="loading">Loading the verified database…</div>
+                <noscript>
+                    <p class="lw-noscript">This game needs JavaScript. The full dataset is readable as JSON in <a href="languages/index.json">languages/</a>.</p>
+                </noscript>
+            </main>
+        </div>
+
+        <div class="score-tracking-section" aria-live="polite">
+            <div class="score-display">
+                <div><strong data-gs="current_score">Current score:</strong> <span class="score-value" id="current-score" aria-live="polite">0</span></div>
+                <div><strong data-gs="high_score">Best score:</strong> <span class="high-score-value" id="high-score" aria-live="polite">0</span></div>
+                <div><strong data-gs="offline_state">Storage:</strong> <span id="lw-storage-state" class="lw-storage-state" data-gs="storage_local">on this device</span></div>
+            </div>
+            <div class="related-tools-links">
+                <strong data-gs="keep_learning">Keep learning:</strong>
+                <a href="https://cosylanguages.github.io/COSYdata/" target="_blank" rel="noopener" data-gs="keep_dictionary">Vocabulary dictionary</a> ·
+                <a href="https://cosylanguages.github.io/COSYtools/" target="_blank" rel="noopener" data-gs="keep_reference">Grammar &amp; verb reference</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- cosy:chrome:footer-game -->
+    <footer class="cg-footer">
+        <div class="cg-footer-inner">
+            <div class="cg-footer-brand">
+                <img src="https://cosylanguages.github.io/COSYlanguages/images/logos/cosylanguages.png" alt="COSYlanguages logo" class="cg-footer-logo" onerror="this.style.display='none'">
+                <span>COSYlanguages</span>
+            </div>
+            <p class="cg-footer-tagline" data-i18n="footer_tagline">Your friendly corner to master new languages and connect with the world. 🌍</p>
+            <div class="cg-footer-links">
+                <a href="https://cosylanguages.github.io/COSYlanguages/" target="_blank" rel="noopener" class="cg-footer-link">COSYlanguages</a>
+                <a href="../index.html" class="cg-footer-link" data-i18n="footer_games_hub">Games Hub</a>
+                <a href="https://cosylanguages.github.io/COSYdata/" target="_blank" rel="noopener" class="cg-footer-link">COSYdata</a>
+                <a href="https://cosylanguages.github.io/COSYtools/" target="_blank" rel="noopener" class="cg-footer-link">COSYtools</a>
+                <a href="https://cosylanguages.github.io/COSYevents/" target="_blank" rel="noopener" class="cg-footer-link">COSYevents</a>
+                <a href="https://github.com/cosylanguages/COSYgames" target="_blank" rel="noopener" class="cg-footer-link" data-i18n="footer_github">GitHub Repository</a>
+            </div>
+            <div class="cg-footer-copy" data-i18n="footer_rights">© 2022-2026 COSY Languages. All rights reserved.</div>
+        </div>
+    </footer>
+    <!-- /cosy:chrome:footer-game -->
+
+    <script src="../shared/utils/game-utils.js"></script>
+    <script src="../_engine/scores.js"></script>
+    <script src="../shared/js/i18n.js"></script>
+    <script src="../shared/js/game-strings.js"></script>
+    <script src="../shared/js/nav.js"></script>
+    <script src="../i18n/games/_common.js"></script>
+    <script src="../i18n/games/loanwords.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { if (window.COSYScores) window.COSYScores.renderSetupScores('loanwords'); });</script>
+    <script type="module" src="game.js"></script>
+    <script defer src="../shared/js/auth-sso.js"></script>
+    <script defer src="../shared/js/cms-editor.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "pair": "russian-chuvash",
+  "source_language": "Chuvash",
+  "source_language_code": "cv",
+  "last_reviewed": "2026-12-12",
+  "entries": [
+    {
+      "id": "ru-cv-3ea63ba4",
+      "russian": "чакан",
+      "source_language": "Chuvash",
+      "source_language_code": "cv",
+      "original_word": "čakan",
+      "original_script": "чакан",
+      "transliteration": "čakan",
+      "ipa": "",
+      "meaning_original": "рогоз (Typha)",
+      "meaning_in_russian": "рогоз, болотное травянистое растение",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Вероятно, заимствовано из чувашского чакан «рогоз»; ср. татарское чикән «рогоз».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "medium",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "чакан",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%87%D0%B0%D0%BA%D0%B0%D0%BD"
+        },
+        {
+          "title": "Словарь чувашского языка",
+          "author": "Н. И. Ашмарин",
+          "year": "1928–1950",
+          "publisher": "Чебоксары",
+          "url": "",
+          "entry": "",
+          "volume": "",
+          "page": ""
+        },
+        {
+          "title": "Этимологический словарь чувашского языка",
+          "author": "В. Г. Егоров",
+          "year": "1964",
+          "publisher": "Чебоксары",
+          "url": "",
+          "entry": "",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-cv-chuvash",
+      "russian": "чуваш",
+      "source_language": "Chuvash",
+      "source_language_code": "cv",
+      "original_word": "čăvaš",
+      "original_script": "чӑваш",
+      "transliteration": "čăvaš",
+      "ipa": "",
+      "meaning_original": "чуваш, человек чувашской национальности",
+      "meaning_in_russian": "представитель чувашского народа",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "16th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из чувашского чӑваш (čăvaš) «чуваш»; в русских источниках с XVI в. Этноним связан с потомками волжских булгар.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "чуваш",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%87%D1%83%D0%B2%D0%B0%D1%88"
+        },
+        {
+          "title": "Этимологический словарь чувашского языка",
+          "author": "В. Г. Егоров",
+          "year": "1964",
+          "publisher": "Чувашское книжное издательство, Чебоксары",
+          "volume": "",
+          "entry": "чӑваш",
+          "page": "",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}

@@ -360,5 +360,19 @@
     "externalDeps": [
       "COSYpractice / data/daily/<lang>/speaking.json"
     ]
+  },
+  {
+    "game": "loanwords",
+    "languages": [
+      "ru"
+    ],
+    "dataFiles": [
+      "loanwords/languages/index.json",
+      "loanwords/languages/*/index.json",
+      "loanwords/languages/*/entries.json"
+    ],
+    "externalDeps": [
+      "i18n/games/loanwords.js"
+    ]
   }
 ]

@@ -53,9 +53,9 @@ function realCards() {
   return cards;
 }
 
-test('hub has the 19 real cards and each maps to a game in games/index.json', () => {
+test('hub has the 20 real cards and each maps to a game in games/index.json', () => {
   const cards = realCards();
-  assert.equal(cards.length, 19);
+  assert.equal(cards.length, 20);
   const ids = new Set(games.map((g) => g.id));
   for (const c of cards) assert.ok(ids.has(c.id), c.id);
 });

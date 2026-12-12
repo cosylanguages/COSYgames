@@ -1,0 +1,734 @@
+{
+  "schema_version": 1,
+  "pair": "russian-tatar",
+  "source_language": "Tatar",
+  "source_language_code": "tt",
+  "last_reviewed": "2026-12-12",
+  "entries": [
+    {
+      "id": "ru-tt-e5c6bfe4",
+      "russian": "бешбармак",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "bäşbarmaq",
+      "original_script": "бәшбармак",
+      "transliteration": "bäşbarmaq",
+      "ipa": "",
+      "meaning_original": "блюдо из мяса с тестом; буквально «пять пальцев»",
+      "meaning_in_russian": "кушанье из варёной баранины с кусочками пресного теста, которое едят руками",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из татарского бәшбармак (bäşbarmaq), сложения бәш «пять» и бармак «пальцы»; кушанье названо так потому, что его едят без вилки.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "бешбармак",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B1%D0%B5%D1%88%D0%B1%D0%B0%D1%80%D0%BC%D0%B0%D0%BA"
+        },
+        {
+          "title": "Этимологический словарь тюркских языков",
+          "author": "Э. В. Севортян и др.",
+          "year": "1974–",
+          "publisher": "Наука, Москва",
+          "url": "",
+          "entry": "",
+          "volume": "",
+          "page": ""
+        },
+        {
+          "title": "Татар теленең аңлатмалы сүзлеге",
+          "author": "Институт языка, литературы и искусства АН РТ",
+          "year": "2015",
+          "publisher": "Казань",
+          "url": "",
+          "entry": "",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-tt-63ff9a44",
+      "russian": "деньга",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "täŋkä",
+      "original_script": "тәңкә",
+      "transliteration": "täŋkä",
+      "ipa": "",
+      "meaning_original": "серебряная монета",
+      "meaning_in_russian": "старинная монета; деньги",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "14th century (1361)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Заимствовано из татарского и чагатайского täŋkä «деньги; серебряная монета»; ср. чувашское täŋgǝ. В древнерусском деньга известна с 1361 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "деньга",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B4%D0%B5%D0%BD%D1%8C%D0%B3%D0%B0"
+        },
+        {
+          "title": "Этимологический словарь тюркских языков",
+          "author": "Э. В. Севортян и др.",
+          "year": "1974–",
+          "publisher": "Наука",
+          "url": "",
+          "entry": "täŋkä",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-tt-9f43f10a",
+      "russian": "кумыс",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "kumyz",
+      "original_script": "кымыз",
+      "transliteration": "kumyz",
+      "ipa": "",
+      "meaning_original": "перебродившее кобылье молоко",
+      "meaning_in_russian": "кисломолочный напиток из кобыльего молока",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "12th century (1185)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из татарского и казахского kumyz; в древнерусском комузъ известен по Ипатьевской летописи под 1185 г. как напиток половцев.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "кумыс",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D1%83%D0%BC%D1%8B%D1%81"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "кумыс",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BA%D1%83%D0%BC%D1%8B%D1%81"
+        },
+        {
+          "title": "Этимологический словарь тюркских языков",
+          "author": "Э. В. Севортян и др.",
+          "year": "1974–",
+          "publisher": "Наука",
+          "url": "",
+          "entry": "kumyz",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-tt-330ba573",
+      "russian": "сабантуй",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "sabantuy",
+      "original_script": "сабантуй",
+      "transliteration": "sabantuy",
+      "ipa": "",
+      "meaning_original": "праздник весенней пахоты (сабан «плуг» + туй «праздник»)",
+      "meaning_in_russian": "татарский народный праздник",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art",
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Заимствовано из татарского; сабантуй — сращение сабан «плуг» и туй «праздник», буквально «праздник весенней пахоты».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "сабантуй",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D0%B0%D0%B1%D0%B0%D0%BD%D1%82%D1%83%D0%B9"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "сабантуй",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%81%D0%B0%D0%B1%D0%B0%D0%BD%D1%82%D1%83%D0%B9"
+        },
+        {
+          "title": "Этимологический словарь тюркских языков",
+          "author": "Э. В. Севортян и др.",
+          "year": "1974–",
+          "publisher": "Наука",
+          "url": "",
+          "entry": "sabantuy",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-tt-ayda",
+      "russian": "айда",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "äydä",
+      "original_script": "әйдә",
+      "transliteration": "äydä",
+      "ipa": "",
+      "meaning_original": "понукание, побуждение: давай, пошли",
+      "meaning_in_russian": "прост. пошли, пойдём; ну!",
+      "part_of_speech": "interjection",
+      "theme": "Education",
+      "categories": [
+        "Education"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из татарского әйдә (äydä) — понукание, побуждение; ср. турецкое haydi. В русском просторечии и сибирских говорах.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "айда",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B0%D0%B9%D0%B4%D0%B0"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "айда",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B0%D0%B9%D0%B4%D0%B0"
+        },
+        {
+          "title": "Татар теленең аңлатмалы сүзлеге",
+          "author": "Институт языка, литературы и искусства АН РТ",
+          "year": "2015",
+          "publisher": "Казань",
+          "volume": "",
+          "entry": "әйдә",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-tt-archa",
+      "russian": "арча",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "arça",
+      "original_script": "арча",
+      "transliteration": "arça",
+      "ipa": "",
+      "meaning_original": "можжевельник",
+      "meaning_in_russian": "древовидный можжевельник, растущий в Сибири и Средней Азии",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из татарского арча (arça) «можжевельник»; в русском — название древовидного можжевельника. Фасмер приводит также чагатайское соответствие.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "арча",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B0%D1%80%D1%87%D0%B0"
+        },
+        {
+          "title": "Татар теленең аңлатмалы сүзлеге",
+          "author": "Институт языка, литературы и искусства АН РТ",
+          "year": "2015",
+          "publisher": "Казань",
+          "volume": "",
+          "entry": "арча",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Этимологический словарь тюркских языков",
+          "author": "Э. В. Севортян и др.",
+          "year": "1974–",
+          "publisher": "Наука, Москва",
+          "volume": "",
+          "entry": "arča",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-tt-beshmet",
+      "russian": "бешмет",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "bişmät",
+      "original_script": "бишмәт",
+      "transliteration": "bişmät",
+      "ipa": "",
+      "meaning_original": "стеганый полукафтан",
+      "meaning_in_russian": "стеганая верхняя одежда тюркских и кавказских народов",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из татарского бишмәт (bişmät) «стеганый полукафтан»; ср. более раннее написание бешметь.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "бешмет",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D0%B5%D1%88%D0%BC%D0%B5%D1%82"
+        },
+        {
+          "title": "Татар теленең аңлатмалы сүзлеге",
+          "author": "Институт языка, литературы и искусства АН РТ",
+          "year": "2015",
+          "publisher": "Казань",
+          "volume": "",
+          "entry": "бишмәт",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Этимологический словарь тюркских языков",
+          "author": "Э. В. Севортян и др.",
+          "year": "1974–",
+          "publisher": "Наука, Москва",
+          "volume": "",
+          "entry": "bišmät",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-tt-kalym",
+      "russian": "калым",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "qalım",
+      "original_script": "калым",
+      "transliteration": "qalım",
+      "ipa": "",
+      "meaning_original": "выкуп за невесту",
+      "meaning_in_russian": "выкуп, который жених платил родителям невесты",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из татарского калым (qalım) «выкуп за невесту»; слово известно в русских говорах Поволжья и Оренбуржья.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "калым",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D0%BB%D1%8B%D0%BC"
+        },
+        {
+          "title": "Татар теленең аңлатмалы сүзлеге",
+          "author": "Институт языка, литературы и искусства АН РТ",
+          "year": "2015",
+          "publisher": "Казань",
+          "volume": "",
+          "entry": "калым",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Этимологический словарь тюркских языков",
+          "author": "Э. В. Севортян и др.",
+          "year": "1974–",
+          "publisher": "Наука, Москва",
+          "volume": "",
+          "entry": "qalın",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-tt-kolchan",
+      "russian": "колчан",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "qolçan",
+      "original_script": "колчан",
+      "transliteration": "qolçan",
+      "ipa": "",
+      "meaning_original": "футляр для стрел",
+      "meaning_in_russian": "футляр или сумка для хранения и ношения стрел",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "16th century (attested 1589)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из татарского колчан (qolçan) «футляр для стрел»; в русском памятнике 1589 г. колчанъ.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "колчан",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%BE%D0%BB%D1%87%D0%B0%D0%BD"
+        },
+        {
+          "title": "Татар теленең аңлатмалы сүзлеге",
+          "author": "Институт языка, литературы и искусства АН РТ",
+          "year": "2015",
+          "publisher": "Казань",
+          "volume": "",
+          "entry": "колчан",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Этимологический словарь тюркских языков",
+          "author": "Э. В. Севортян и др.",
+          "year": "1974–",
+          "publisher": "Наука, Москва",
+          "volume": "",
+          "entry": "qolčan",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-tt-sarana",
+      "russian": "сарана",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "sarana",
+      "original_script": "сарана",
+      "transliteration": "sarana",
+      "ipa": "",
+      "meaning_original": "лилия",
+      "meaning_in_russian": "сибирское название красной лилии (Lilium tenuifolium, L. martagon)",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из татарского сарана (sarana) «лилия»; в русском — восточносибирское название красной лилии.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "сарана",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D0%B0%D1%80%D0%B0%D0%BD%D0%B0"
+        },
+        {
+          "title": "Татар теленең аңлатмалы сүзлеге",
+          "author": "Институт языка, литературы и искусства АН РТ",
+          "year": "2015",
+          "publisher": "Казань",
+          "volume": "",
+          "entry": "сарана",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Этимологический словарь тюркских языков",
+          "author": "Э. В. Севортян и др.",
+          "year": "1974–",
+          "publisher": "Наука, Москва",
+          "volume": "",
+          "entry": "sarana",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-tt-tagan",
+      "russian": "таган",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "tağan",
+      "original_script": "таган",
+      "transliteration": "tağan",
+      "ipa": "",
+      "meaning_original": "подставка, треножник для котла",
+      "meaning_in_russian": "железный обруч на ножках, подставка для котла или чугуна",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "16th century (Domostroy)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из татарского таган (tağan) «станина, подставка»; восходит к греческому τήγανον «сковорода, тигель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "таган",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D0%B0%D0%B3%D0%B0%D0%BD"
+        },
+        {
+          "title": "Татар теленең аңлатмалы сүзлеге",
+          "author": "Институт языка, литературы и искусства АН РТ",
+          "year": "2015",
+          "publisher": "Казань",
+          "volume": "",
+          "entry": "таган",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Этимологический словарь тюркских языков",
+          "author": "Э. В. Севортян и др.",
+          "year": "1974–",
+          "publisher": "Наука, Москва",
+          "volume": "",
+          "entry": "tağan",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-tt-tyubeteyka",
+      "russian": "тюбетейка",
+      "source_language": "Tatar",
+      "source_language_code": "tt",
+      "original_word": "tübätäy",
+      "original_script": "түбәтәй",
+      "transliteration": "tübätäy",
+      "ipa": "",
+      "meaning_original": "шапочка",
+      "meaning_in_russian": "круглая или островерхая национальная шапочка",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из татарского түбәтәй (tübätäy) «шапочка», от түбә «верх, макушка».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "тюбетейка",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D1%8E%D0%B1%D0%B5%D1%82%D0%B5%D0%B9%D0%BA%D0%B0"
+        },
+        {
+          "title": "Татар теленең аңлатмалы сүзлеге",
+          "author": "Институт языка, литературы и искусства АН РТ",
+          "year": "2015",
+          "publisher": "Казань",
+          "volume": "",
+          "entry": "түбәтәй",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Этимологический словарь тюркских языков",
+          "author": "Э. В. Севортян и др.",
+          "year": "1974–",
+          "publisher": "Наука, Москва",
+          "volume": "",
+          "entry": "tübätäy",
+          "page": "",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}

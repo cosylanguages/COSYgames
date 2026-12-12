@@ -1,0 +1,11 @@
+{
+  "id": "russian-english",
+  "title": "Russian ← English",
+  "native_code": "ru",
+  "native_language": "Russian",
+  "source_code": "en",
+  "source_language": "English",
+  "status": "available",
+  "entry_count": 104,
+  "last_reviewed": "2026-12-12"
+}

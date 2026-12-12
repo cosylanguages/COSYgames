@@ -602,5 +602,32 @@
     "aliases": [
       "role-play"
     ]
+  },
+  {
+    "id": "loanwords",
+    "folder_path": "loanwords/",
+    "display_name": "Guess the Loanword",
+    "icon": "📜",
+    "description_key": "desc_loanwords",
+    "category": "Vocab & Puzzles",
+    "cefr_levels": [
+      "B1",
+      "B2",
+      "C1",
+      "C2"
+    ],
+    "learning_languages": [
+      "ru"
+    ],
+    "skill_focus": "vocab",
+    "mode": [
+      "solo",
+      "group"
+    ],
+    "aliases": [
+      "guess-the-loanword",
+      "loanword",
+      "borrowing"
+    ]
   }
 ]

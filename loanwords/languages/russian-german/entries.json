@@ -1,0 +1,6123 @@
+{
+  "schema_version": 1,
+  "pair": "russian-german",
+  "source_language": "German",
+  "source_language_code": "de",
+  "last_reviewed": "2026-12-12",
+  "entries": [
+    {
+      "id": "ru-de-d8666c26",
+      "russian": "аптека",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Apotheke",
+      "original_script": "Apotheke",
+      "transliteration": "Apotheke",
+      "ipa": "",
+      "meaning_original": "склад лекарств; аптека",
+      "meaning_in_russian": "учреждение, где готовят и продают лекарства",
+      "part_of_speech": "noun",
+      "theme": "Medicine",
+      "categories": [
+        "Medicine"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "17th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Apotheke (также прибалтийско-немецкого aptheke), восходящего через латинское apotheca к греческому ἀποθήκη «склад».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "аптека",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B0%D0%BF%D1%82%D0%B5%D0%BA%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Duden",
+          "url": "https://www.duden.de/",
+          "entry": "",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-34c3de1e",
+      "russian": "бинт",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Binde",
+      "original_script": "Binde",
+      "transliteration": "Binde",
+      "ipa": "/ˈbɪndə/",
+      "meaning_original": "бинт, повязка",
+      "meaning_in_russian": "полоса ткани для перевязки",
+      "part_of_speech": "noun",
+      "theme": "Medicine",
+      "categories": [
+        "Medicine"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Binde «бинт, повязка».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "бинт",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D0%B8%D0%BD%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Binde",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-788e5651",
+      "russian": "бутерброд",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Butterbrot",
+      "original_script": "Butterbrot",
+      "transliteration": "Butterbrot",
+      "ipa": "/ˈbʊtɐbʁoːt/",
+      "meaning_original": "хлеб с маслом",
+      "meaning_in_russian": "ломоть хлеба с маслом и добавками",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Butterbrot «хлеб с маслом»; конечное ударение объясняется долготой немецкого гласного.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "бутерброд",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D1%83%D1%82%D0%B5%D1%80%D0%B1%D1%80%D0%BE%D0%B4"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Butterbrot",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-d3d7bf2f",
+      "russian": "бухгалтер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Buchhalter",
+      "original_script": "Buchhalter",
+      "transliteration": "Buchhalter",
+      "ipa": "/ˈbuːxhaltɐ/",
+      "meaning_original": "счетовод, держатель книг",
+      "meaning_in_russian": "специалист по бухгалтерскому учёту",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (since Peter I)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Buchhalter; в русском со времён Петра I.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "бухгалтер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Buchhalter",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-67034fbe",
+      "russian": "верстак",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Werkstatt",
+      "original_script": "Werkstatt",
+      "transliteration": "Werkstatt",
+      "ipa": "/ˈvɛʁkʃtat/",
+      "meaning_original": "мастерская",
+      "meaning_in_russian": "стол для ручной работы",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Werkstatt «мастерская» с заменой конечного элемента на суффикс -ак.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "верстак",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%B0%D0%BA"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Werkstatt",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-5058cd2c",
+      "russian": "галстук",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Halstuch",
+      "original_script": "Halstuch",
+      "transliteration": "Halstuch",
+      "ipa": "/ˈhalstuːx/",
+      "meaning_original": "шейный платок",
+      "meaning_in_russian": "деталь одежды, повязываемая на шее",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "18th century (1705 as галздуки)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Halstuch «шейный платок»; в русском впервые галздуки (1705). Ранее в русский было заимствовано голландское halsdoek, но современная форма восходит к немецкому слову.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "галстук",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%B0%D0%BB%D1%81%D1%82%D1%83%D0%BA"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Halstuch",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-7e3660a9",
+      "russian": "гипс",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Gips",
+      "original_script": "Gips",
+      "transliteration": "Gips",
+      "ipa": "/ɡɪps/",
+      "meaning_original": "гипс",
+      "meaning_in_russian": "строительный и медицинский материал",
+      "part_of_speech": "noun",
+      "theme": "Medicine",
+      "categories": [
+        "Medicine",
+        "Architecture"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Вероятно, из немецкого Gips, от латинского gipsum и греческого γύψος.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "medium",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "гипс",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%B8%D0%BF%D1%81"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Gips",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-a48c3ae8",
+      "russian": "ландшафт",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Landschaft",
+      "original_script": "Landschaft",
+      "transliteration": "Landschaft",
+      "ipa": "/ˈlantʃaft/",
+      "meaning_original": "местность, ландшафт",
+      "meaning_in_russian": "общий вид местности",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature",
+        "Art"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (1707 as леншафт)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Landschaft «местность»; впервые леншафт, 1707 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "ландшафт",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BB%D0%B0%D0%BD%D0%B4%D1%88%D0%B0%D1%84%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Landschaft",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-9aadfae1",
+      "russian": "маляр",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Maler",
+      "original_script": "Maler",
+      "transliteration": "Maler",
+      "ipa": "",
+      "meaning_original": "художник, живописец",
+      "meaning_in_russian": "рабочий, занимающийся окраской зданий и помещений",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (Petrine era)",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Polish",
+      "etymology_summary": "Из немецкого Maler «художник, живописец», производного от malen «рисовать»; в русский язык пришло через польское malarz.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "маляр",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BC%D0%B0%D0%BB%D1%8F%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Duden",
+          "url": "https://www.duden.de/",
+          "entry": "",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-925cfa16",
+      "russian": "парикмахер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Perückenmacher",
+      "original_script": "Perückenmacher",
+      "transliteration": "Perückenmacher",
+      "ipa": "/peˈʁʏkn̩maxɐ/",
+      "meaning_original": "мастер париков",
+      "meaning_in_russian": "специалист по стрижке и укладке волос",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion",
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Perückenmacher «мастер париков», изменённого под влиянием слова парик; старшая форма перукмахер.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "парикмахер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BF%D0%B0%D1%80%D0%B8%D0%BA%D0%BC%D0%B0%D1%85%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Perückenmacher",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-a9525a6f",
+      "russian": "слесарь",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Schlosser",
+      "original_script": "Schlosser",
+      "transliteration": "Schlosser",
+      "ipa": "/ˈʃlɔsɐ/",
+      "meaning_original": "замочник, слесарь",
+      "meaning_in_russian": "рабочий по обработке металла",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "18th century (since Peter I)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Schlosser; в русском с эпохи Петра I, с ассимиляцией начального шипящего.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "слесарь",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Schlosser",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-3ef31a9c",
+      "russian": "фейерверк",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Feuerwerk",
+      "original_script": "Feuerwerk",
+      "transliteration": "Feuerwerk",
+      "ipa": "/ˈfɔɪɐvɛʁk/",
+      "meaning_original": "огненное дело, фейерверк",
+      "meaning_in_russian": "пиротехническое представление",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "17th–18th century (1697)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Feuerwerk; в русском уже в 1697 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "фейерверк",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%84%D0%B5%D0%B9%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%BA"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Feuerwerk",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-f0f014ab",
+      "russian": "фельдшер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Feldscher",
+      "original_script": "Feldscher",
+      "transliteration": "Feldscher",
+      "ipa": "/ˈfɛltʃɐ/",
+      "meaning_original": "полевой цирюльник, хирург",
+      "meaning_in_russian": "средний медицинский работник",
+      "part_of_speech": "noun",
+      "theme": "Medicine",
+      "categories": [
+        "Medicine",
+        "Military"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "18th century (since Peter I)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Feldscher, от Feldscherer, первоначально «полевой цирюльник, хирург».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "фельдшер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%84%D0%B5%D0%BB%D1%8C%D0%B4%D1%88%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Feldscher",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-2cc56af3",
+      "russian": "шахта",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Schacht",
+      "original_script": "Schacht",
+      "transliteration": "Schacht",
+      "ipa": "/ʃaxt/",
+      "meaning_original": "шахта, ствол; первоначально «голенище, труба»",
+      "meaning_in_russian": "вертикальная горная выработка",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "16th–18th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Через польское szacht или непосредственно из немецкого Schacht; нижненемецкая форма Schaft «голенище» осмыслялась как «труба».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "шахта",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D0%B0%D1%85%D1%82%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Schacht",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-8eccc0f0",
+      "russian": "шлагбаум",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Schlagbaum",
+      "original_script": "Schlagbaum",
+      "transliteration": "Schlagbaum",
+      "ipa": "/ˈʃlaːkbaʊm/",
+      "meaning_original": "шлагбаум, заградительная перекладина",
+      "meaning_in_russian": "подъёмная перекладина на дороге",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (since Peter I)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Schlagbaum; в русском с эпохи Петра I.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "шлагбаум",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D0%BB%D0%B0%D0%B3%D0%B1%D0%B0%D1%83%D0%BC"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Schlagbaum",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-f8bacb2a",
+      "russian": "шприц",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Spritze",
+      "original_script": "Spritze",
+      "transliteration": "Spritze",
+      "ipa": "/ˈʃpʁɪtsə/",
+      "meaning_original": "шприц, от spritzen «брызгать»",
+      "meaning_in_russian": "медицинский инструмент для инъекций",
+      "part_of_speech": "noun",
+      "theme": "Medicine",
+      "categories": [
+        "Medicine"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (1720)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Spritze; уже в Уставе морском 1720 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "шприц",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D0%BF%D1%80%D0%B8%D1%86"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "url": "https://www.duden.de/",
+          "entry": "Spritze",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-abzats",
+      "russian": "абзац",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Absatz",
+      "original_script": "Absatz",
+      "transliteration": "Absatz",
+      "ipa": "",
+      "meaning_original": "отступ, абзац",
+      "meaning_in_russian": "красная строка; часть текста",
+      "part_of_speech": "noun",
+      "theme": "Literature",
+      "categories": [
+        "Literature",
+        "Education"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Absatz «отступ, абзац».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "абзац",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B0%D0%B1%D0%B7%D0%B0%D1%86"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Absatz",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-bankir",
+      "russian": "банкир",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Bankier",
+      "original_script": "Bankier",
+      "transliteration": "Bankier",
+      "ipa": "",
+      "meaning_original": "банкир",
+      "meaning_in_russian": "владелец банка или крупный банковский служащий",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (1713)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Bankier; в русском с 1713 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "банкир",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D0%B0%D0%BD%D0%BA%D0%B8%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Bankier",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-bankrot",
+      "russian": "банкрот",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Bankrott",
+      "original_script": "Bankrott",
+      "transliteration": "Bankrott",
+      "ipa": "",
+      "meaning_original": "банкротство",
+      "meaning_in_russian": "несостоятельный должник",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Bankrott.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "банкрот",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B1%D0%B0%D0%BD%D0%BA%D1%80%D0%BE%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Bankrott",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-blokada",
+      "russian": "блокада",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Blockade",
+      "original_script": "Blockade",
+      "transliteration": "Blockade",
+      "ipa": "",
+      "meaning_original": "блокада",
+      "meaning_in_russian": "военная изоляция города или страны",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military",
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (Petrine era)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Blockade; в русском с Петровской эпохи.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "блокада",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D0%BB%D0%BE%D0%BA%D0%B0%D0%B4%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Blockade",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-brigada",
+      "russian": "бригада",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Brigade",
+      "original_script": "Brigade",
+      "transliteration": "Brigade",
+      "ipa": "",
+      "meaning_original": "бригада",
+      "meaning_in_russian": "войсковое подразделение; группа работников",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (1704)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Brigade; в русском с 1704 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "бригада",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D1%80%D0%B8%D0%B3%D0%B0%D0%B4%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Brigade",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-brigadir",
+      "russian": "бригадир",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Brigadier",
+      "original_script": "Brigadier",
+      "transliteration": "Brigadier",
+      "ipa": "",
+      "meaning_original": "бригадир",
+      "meaning_in_russian": "военный чин; руководитель бригады",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (Petrine era)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Brigadier.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "бригадир",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D1%80%D0%B8%D0%B3%D0%B0%D0%B4%D0%B8%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Brigadier",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-gastrol",
+      "russian": "гастроль",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Gastrolle",
+      "original_script": "Gastrolle",
+      "transliteration": "Gastrolle",
+      "ipa": "",
+      "meaning_original": "гастроль",
+      "meaning_in_russian": "выступление артиста на чужой сцене",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Gastrolle «гастроль».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "гастроль",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Gastrolle",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-gilza",
+      "russian": "гильза",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Hülse",
+      "original_script": "Hülse",
+      "transliteration": "Hülse",
+      "ipa": "",
+      "meaning_original": "оболочка, гильза",
+      "meaning_in_russian": "патронная или снарядная оболочка",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Hülse «оболочка, гильза».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "гильза",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%B8%D0%BB%D1%8C%D0%B7%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Hülse",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-grunt",
+      "russian": "грунт",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Grund",
+      "original_script": "Grund",
+      "transliteration": "Grund",
+      "ipa": "",
+      "meaning_original": "основание, земля",
+      "meaning_in_russian": "почва; основание для краски",
+      "part_of_speech": "noun",
+      "theme": "Science",
+      "categories": [
+        "Science",
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "17th century (1645)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Grund; в русском с 1645 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "грунт",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D1%80%D1%83%D0%BD%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Grund",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-direktor",
+      "russian": "директор",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Direktor",
+      "original_script": "Direktor",
+      "transliteration": "Direktor",
+      "ipa": "",
+      "meaning_original": "директор",
+      "meaning_in_russian": "руководитель организации",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business",
+        "Education"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "18th century (1720)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Direktor; в русском с 1720 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "директор",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Direktor",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-doktor",
+      "russian": "доктор",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Doktor",
+      "original_script": "Doktor",
+      "transliteration": "Doktor",
+      "ipa": "",
+      "meaning_original": "доктор",
+      "meaning_in_russian": "врач; учёная степень",
+      "part_of_speech": "noun",
+      "theme": "Medicine",
+      "categories": [
+        "Medicine",
+        "Education"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "16th–17th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Doktor.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "доктор",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Doktor",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-zal",
+      "russian": "зал",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Saal",
+      "original_script": "Saal",
+      "transliteration": "Saal",
+      "ipa": "",
+      "meaning_original": "зал",
+      "meaning_in_russian": "большое помещение",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Saal «зал».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "зал",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B7%D0%B0%D0%BB"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Saal",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-inzhener",
+      "russian": "инженер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Ingenieur",
+      "original_script": "Ingenieur",
+      "transliteration": "Ingenieur",
+      "ipa": "",
+      "meaning_original": "инженер",
+      "meaning_in_russian": "специалист с техническим образованием",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Ingenieur «инженер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "инженер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Ingenieur",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kamerton",
+      "russian": "камертон",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kammerton",
+      "original_script": "Kammerton",
+      "transliteration": "Kammerton",
+      "ipa": "",
+      "meaning_original": "камертон",
+      "meaning_in_russian": "эталонный источник звука",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "late 17th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kammerton.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "камертон",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BA%D0%B0%D0%BC%D0%B5%D1%80%D1%82%D0%BE%D0%BD"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kammerton",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kantsler",
+      "russian": "канцлер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kanzler",
+      "original_script": "Kanzler",
+      "transliteration": "Kanzler",
+      "ipa": "",
+      "meaning_original": "канцлер",
+      "meaning_in_russian": "высшая государственная должность",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "17th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kanzler.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "канцлер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D0%BD%D1%86%D0%BB%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kanzler",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kvarts",
+      "russian": "кварц",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Quarz",
+      "original_script": "Quarz",
+      "transliteration": "Quarz",
+      "ipa": "",
+      "meaning_original": "кварц",
+      "meaning_in_russian": "минерал, оксид кремния",
+      "part_of_speech": "noun",
+      "theme": "Science",
+      "categories": [
+        "Science",
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (Petrine era)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Quarz.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "кварц",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BA%D0%B2%D0%B0%D1%80%D1%86"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Quarz",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kitel",
+      "russian": "китель",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kittel",
+      "original_script": "Kittel",
+      "transliteration": "Kittel",
+      "ipa": "",
+      "meaning_original": "китель",
+      "meaning_in_russian": "форменная куртка",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion",
+        "Military"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kittel «китель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "китель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B8%D1%82%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kittel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-klapan",
+      "russian": "клапан",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Klappen",
+      "original_script": "Klappen",
+      "transliteration": "Klappen",
+      "ipa": "",
+      "meaning_original": "клапан",
+      "meaning_in_russian": "деталь, закрывающая отверстие",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "early 18th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Klappen.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "клапан",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BA%D0%BB%D0%B0%D0%BF%D0%B0%D0%BD"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Klappen",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-knopka",
+      "russian": "кнопка",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Knopf",
+      "original_script": "Knopf",
+      "transliteration": "Knopf",
+      "ipa": "",
+      "meaning_original": "пуговица, кнопка",
+      "meaning_in_russian": "застёжка; переключатель",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology",
+        "Fashion"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "early 19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Knopf.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "кнопка",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Knopf",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-komendant",
+      "russian": "комендант",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kommendant",
+      "original_script": "Kommendant",
+      "transliteration": "Kommendant",
+      "ipa": "",
+      "meaning_original": "комендант",
+      "meaning_in_russian": "начальник гарнизона или здания",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "17th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kommendant.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "комендант",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D0%BD%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kommendant",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-konditer",
+      "russian": "кондитер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Konditor",
+      "original_script": "Konditor",
+      "transliteration": "Konditor",
+      "ipa": "",
+      "meaning_original": "кондитер",
+      "meaning_in_russian": "специалист по изготовлению сладостей",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Konditor «кондитер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "кондитер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%82%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Konditor",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kontora",
+      "russian": "контора",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kontor",
+      "original_script": "Kontor",
+      "transliteration": "Kontor",
+      "ipa": "",
+      "meaning_original": "контора",
+      "meaning_in_russian": "учреждение, офис",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kontor «контора».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "контора",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%BE%D0%BD%D1%82%D0%BE%D1%80%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kontor",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-koridor",
+      "russian": "коридор",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Korridor",
+      "original_script": "Korridor",
+      "transliteration": "Korridor",
+      "ipa": "",
+      "meaning_original": "коридор",
+      "meaning_in_russian": "проход внутри здания",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "18th century (1710)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Korridor; в русском с 1710 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "коридор",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%BE%D1%80%D0%B8%D0%B4%D0%BE%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Korridor",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-krendel",
+      "russian": "крендель",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kringel",
+      "original_script": "Kringel",
+      "transliteration": "Kringel",
+      "ipa": "",
+      "meaning_original": "крендель",
+      "meaning_in_russian": "витое хлебное изделие",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (1724)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kringel.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "крендель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D1%80%D0%B5%D0%BD%D0%B4%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kringel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kurort",
+      "russian": "курорт",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kurort",
+      "original_script": "Kurort",
+      "transliteration": "Kurort",
+      "ipa": "",
+      "meaning_original": "курорт",
+      "meaning_in_russian": "место лечения и отдыха",
+      "part_of_speech": "noun",
+      "theme": "Medicine",
+      "categories": [
+        "Medicine"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kurort.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "курорт",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BA%D1%83%D1%80%D0%BE%D1%80%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kurort",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kucher",
+      "russian": "кучер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kutscher",
+      "original_script": "Kutscher",
+      "transliteration": "Kutscher",
+      "ipa": "",
+      "meaning_original": "кучер",
+      "meaning_in_russian": "возница, управляющий лошадьми",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (Petrine era)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kutscher.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "кучер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D1%83%D1%87%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kutscher",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-lager",
+      "russian": "лагерь",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Lager",
+      "original_script": "Lager",
+      "transliteration": "Lager",
+      "ipa": "",
+      "meaning_original": "лагерь, лагерь",
+      "meaning_in_russian": "стоянка войск; воспитательное учреждение",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military",
+        "Politics"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "18th century (Petrine era)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Lager.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "лагерь",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BB%D0%B0%D0%B3%D0%B5%D1%80%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Lager",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-linza",
+      "russian": "линза",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Linse",
+      "original_script": "Linse",
+      "transliteration": "Linse",
+      "ipa": "",
+      "meaning_original": "чечевица; линза",
+      "meaning_in_russian": "оптическое стекло с криволинейными поверхностями",
+      "part_of_speech": "noun",
+      "theme": "Science",
+      "categories": [
+        "Science",
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "early 20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Linse.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "линза",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BB%D0%B8%D0%BD%D0%B7%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Linse",
+          "page": "",
+          "url": "https://www.duden.de/"
+        }
+      ]
+    },
+    {
+      "id": "ru-de-advokat",
+      "russian": "адвокат",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Advokat",
+      "original_script": "Advokat",
+      "transliteration": "Advokat",
+      "ipa": "",
+      "meaning_original": "адвокат",
+      "meaning_in_russian": "защитник в суде",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Advokat «адвокат».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "адвокат",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B0%D0%B4%D0%B2%D0%BE%D0%BA%D0%B0%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Advokat",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Advokat",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-aktsiya",
+      "russian": "акция",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Aktie",
+      "original_script": "Aktie",
+      "transliteration": "Aktie",
+      "ipa": "",
+      "meaning_original": "акция",
+      "meaning_in_russian": "ценная бумага",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Aktie «акция».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "акция",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B0%D0%BA%D1%86%D0%B8%D1%8F"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Aktie",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Aktie",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-anshlag",
+      "russian": "аншлаг",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Anschlag",
+      "original_script": "Anschlag",
+      "transliteration": "Anschlag",
+      "ipa": "",
+      "meaning_original": "афиша, объявление",
+      "meaning_in_russian": "объявление о спектакле; полный сбор",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Anschlag «афиша, объявление».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "аншлаг",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B0%D0%BD%D1%88%D0%BB%D0%B0%D0%B3"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Anschlag",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Anschlag",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-arkhiv",
+      "russian": "архив",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Archiv",
+      "original_script": "Archiv",
+      "transliteration": "Archiv",
+      "ipa": "",
+      "meaning_original": "архив",
+      "meaning_in_russian": "учреждение для хранения документов",
+      "part_of_speech": "noun",
+      "theme": "Education",
+      "categories": [
+        "Education",
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Archiv «архив».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "архив",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B0%D1%80%D1%85%D0%B8%D0%B2"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Archiv",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Archiv",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-aspirin",
+      "russian": "аспирин",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Aspirin",
+      "original_script": "Aspirin",
+      "transliteration": "Aspirin",
+      "ipa": "",
+      "meaning_original": "аспирин",
+      "meaning_in_russian": "лекарственное средство",
+      "part_of_speech": "noun",
+      "theme": "Medicine",
+      "categories": [
+        "Medicine"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Aspirin «аспирин».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "аспирин",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B0%D1%81%D0%BF%D0%B8%D1%80%D0%B8%D0%BD"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Aspirin",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Aspirin",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-bakenbardy",
+      "russian": "бакенбарды",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Backenbart",
+      "original_script": "Backenbart",
+      "transliteration": "Backenbart",
+      "ipa": "",
+      "meaning_original": "бакенбарды",
+      "meaning_in_russian": "волосы на щеках",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Backenbart «бакенбарды».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "бакенбарды",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B1%D0%B0%D0%BA%D0%B5%D0%BD%D0%B1%D0%B0%D1%80%D0%B4%D1%8B"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Backenbart",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Backenbart",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-birzha",
+      "russian": "биржа",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Börse",
+      "original_script": "Börse",
+      "transliteration": "Börse",
+      "ipa": "",
+      "meaning_original": "биржа",
+      "meaning_in_russian": "место торговли ценными бумагами",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Börse «биржа».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "биржа",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D0%B8%D1%80%D0%B6%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Börse",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Börse",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-buksir",
+      "russian": "буксир",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Bugsierer",
+      "original_script": "Bugsierer",
+      "transliteration": "Bugsierer",
+      "ipa": "",
+      "meaning_original": "буксир",
+      "meaning_in_russian": "судно для тяги других судов",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Bugsierer «буксир».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "буксир",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D1%83%D0%BA%D1%81%D0%B8%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Bugsierer",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Bugsierer",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-veksel",
+      "russian": "вексель",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Wechsel",
+      "original_script": "Wechsel",
+      "transliteration": "Wechsel",
+      "ipa": "",
+      "meaning_original": "вексель",
+      "meaning_in_russian": "долговой документ",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Wechsel «вексель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "вексель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B2%D0%B5%D0%BA%D1%81%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Wechsel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Wechsel",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-general",
+      "russian": "генерал",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "General",
+      "original_script": "General",
+      "transliteration": "General",
+      "ipa": "",
+      "meaning_original": "генерал",
+      "meaning_in_russian": "высший военный чин",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого General «генерал».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "генерал",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "General",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "General",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-gertsog",
+      "russian": "герцог",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Herzog",
+      "original_script": "Herzog",
+      "transliteration": "Herzog",
+      "ipa": "",
+      "meaning_original": "герцог",
+      "meaning_in_russian": "дворянский титул",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Herzog «герцог».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "герцог",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%B5%D1%80%D1%86%D0%BE%D0%B3"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Herzog",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Herzog",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-gildiya",
+      "russian": "гильдия",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Gilde",
+      "original_script": "Gilde",
+      "transliteration": "Gilde",
+      "ipa": "",
+      "meaning_original": "гильдия",
+      "meaning_in_russian": "объединение купцов или ремесленников",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Gilde «гильдия».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "гильдия",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%B8%D0%BB%D1%8C%D0%B4%D0%B8%D1%8F"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Gilde",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Gilde",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-dizel",
+      "russian": "дизель",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Diesel",
+      "original_script": "Diesel",
+      "transliteration": "Diesel",
+      "ipa": "",
+      "meaning_original": "дизель",
+      "meaning_in_russian": "двигатель внутреннего сгорания",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Diesel «дизель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "дизель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B4%D0%B8%D0%B7%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Diesel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Diesel",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-eger",
+      "russian": "егерь",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Jäger",
+      "original_script": "Jäger",
+      "transliteration": "Jäger",
+      "ipa": "",
+      "meaning_original": "егерь",
+      "meaning_in_russian": "охотник; лесной стражник",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature",
+        "Military"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Jäger «егерь».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "егерь",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B5%D0%B3%D0%B5%D1%80%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Jäger",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Jäger",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-interes",
+      "russian": "интерес",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Interesse",
+      "original_script": "Interesse",
+      "transliteration": "Interesse",
+      "ipa": "",
+      "meaning_original": "интерес",
+      "meaning_in_russian": "внимание, заинтересованность",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Interesse «интерес».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "интерес",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Interesse",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Interesse",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kabel",
+      "russian": "кабель",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kabel",
+      "original_script": "Kabel",
+      "transliteration": "Kabel",
+      "ipa": "",
+      "meaning_original": "кабель",
+      "meaning_in_russian": "провод в оболочке",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kabel «кабель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "кабель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kabel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Kabel",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kartofel",
+      "russian": "картофель",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kartoffel",
+      "original_script": "Kartoffel",
+      "transliteration": "Kartoffel",
+      "ipa": "",
+      "meaning_original": "картофель",
+      "meaning_in_russian": "клубневое растение",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Nature"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kartoffel «картофель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "картофель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%84%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kartoffel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Kartoffel",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kastryulya",
+      "russian": "кастрюля",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kasserolle",
+      "original_script": "Kasserolle",
+      "transliteration": "Kasserolle",
+      "ipa": "",
+      "meaning_original": "кастрюля",
+      "meaning_in_russian": "посуда для варки",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kasserolle «кастрюля».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "кастрюля",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D1%81%D1%82%D1%80%D1%8E%D0%BB%D1%8F"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kasserolle",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Kasserolle",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kafel",
+      "russian": "кафель",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kachel",
+      "original_script": "Kachel",
+      "transliteration": "Kachel",
+      "ipa": "",
+      "meaning_original": "кафель",
+      "meaning_in_russian": "облицовочная плитка",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kachel «кафель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "кафель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D1%84%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kachel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Очерки по исторической лексикологии русского языка XVIII века: Языковые контакты и заимствования",
+          "author": "Е. Э. Биржакова, Л. А. Войнова, Л. Л. Кутина",
+          "year": "1972",
+          "publisher": "Наука, Ленинград",
+          "volume": "",
+          "entry": "Kachel",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-avtoban",
+      "russian": "автобан",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Autobahn",
+      "original_script": "Autobahn",
+      "transliteration": "Autobahn",
+      "ipa": "",
+      "meaning_original": "автобан",
+      "meaning_in_russian": "скоростная автомобильная дорога",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Autobahn «автобан».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "автобан",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Autobahn",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "автобан",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-brandmauer",
+      "russian": "брандмауэр",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Brandmauer",
+      "original_script": "Brandmauer",
+      "transliteration": "Brandmauer",
+      "ipa": "",
+      "meaning_original": "брандмауэр",
+      "meaning_in_russian": "противопожарная стена",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Brandmauer «брандмауэр».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "брандмауэр",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D1%80%D0%B0%D0%BD%D0%B4%D0%BC%D0%B0%D1%83%D1%8D%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Brandmauer",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "брандмауэр",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-brudershaft",
+      "russian": "брудершафт",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Bruderschaft",
+      "original_script": "Bruderschaft",
+      "transliteration": "Bruderschaft",
+      "ipa": "",
+      "meaning_original": "брудершафт",
+      "meaning_in_russian": "пить на брудершафт",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Bruderschaft «брудершафт».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "брудершафт",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D1%80%D1%83%D0%B4%D0%B5%D1%80%D1%88%D0%B0%D1%84%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Bruderschaft",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "брудершафт",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-gauptvakhta",
+      "russian": "гауптвахта",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Hauptwache",
+      "original_script": "Hauptwache",
+      "transliteration": "Hauptwache",
+      "ipa": "",
+      "meaning_original": "гауптвахта",
+      "meaning_in_russian": "военная тюрьма; караульное помещение",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Hauptwache «гауптвахта».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "гауптвахта",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%B0%D1%83%D0%BF%D1%82%D0%B2%D0%B0%D1%85%D1%82%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Hauptwache",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "гауптвахта",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-gorn",
+      "russian": "горн",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Horn",
+      "original_script": "Horn",
+      "transliteration": "Horn",
+      "ipa": "",
+      "meaning_original": "горн",
+      "meaning_in_russian": "духовой инструмент; кузнечный горн",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Horn «горн».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "горн",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%BE%D1%80%D0%BD"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Horn",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "горн",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-grossmeyster",
+      "russian": "гроссмейстер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Großmeister",
+      "original_script": "Großmeister",
+      "transliteration": "Großmeister",
+      "ipa": "",
+      "meaning_original": "гроссмейстер",
+      "meaning_in_russian": "высшее шахматное звание",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Großmeister «гроссмейстер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "гроссмейстер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Großmeister",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "гроссмейстер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-zalp",
+      "russian": "залп",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Salve",
+      "original_script": "Salve",
+      "transliteration": "Salve",
+      "ipa": "",
+      "meaning_original": "залп",
+      "meaning_in_russian": "одновременный выстрел",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Salve «залп».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "залп",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B7%D0%B0%D0%BB%D0%BF"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Salve",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "залп",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-kelner",
+      "russian": "кельнер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Kellner",
+      "original_script": "Kellner",
+      "transliteration": "Kellner",
+      "ipa": "",
+      "meaning_original": "кельнер",
+      "meaning_in_russian": "официант",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Kellner «кельнер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "кельнер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B5%D0%BB%D1%8C%D0%BD%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Kellner",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "кельнер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-klinker",
+      "russian": "клинкер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Klinker",
+      "original_script": "Klinker",
+      "transliteration": "Klinker",
+      "ipa": "",
+      "meaning_original": "клинкер",
+      "meaning_in_russian": "прочный обожжённый кирпич",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Klinker «клинкер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "клинкер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%BB%D0%B8%D0%BD%D0%BA%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Klinker",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "клинкер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-lejtmotiv",
+      "russian": "лейтмотив",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Leitmotiv",
+      "original_script": "Leitmotiv",
+      "transliteration": "Leitmotiv",
+      "ipa": "",
+      "meaning_original": "лейтмотив",
+      "meaning_in_russian": "ведущий мотив произведения",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Literature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Leitmotiv «лейтмотив».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "лейтмотив",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BB%D0%B5%D0%B9%D1%82%D0%BC%D0%BE%D1%82%D0%B8%D0%B2"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Leitmotiv",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "лейтмотив",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-lobzik",
+      "russian": "лобзик",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Laubsäge",
+      "original_script": "Laubsäge",
+      "transliteration": "Laubsäge",
+      "ipa": "",
+      "meaning_original": "лобзик",
+      "meaning_in_russian": "пила для фигурного выпиливания",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Laubsäge «лобзик».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "лобзик",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BB%D0%BE%D0%B1%D0%B7%D0%B8%D0%BA"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Laubsäge",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "лобзик",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-lozung",
+      "russian": "лозунг",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Losung",
+      "original_script": "Losung",
+      "transliteration": "Losung",
+      "ipa": "",
+      "meaning_original": "лозунг",
+      "meaning_in_russian": "призыв, краткое изречение",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Losung «лозунг».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "лозунг",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BB%D0%BE%D0%B7%D1%83%D0%BD%D0%B3"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Losung",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "лозунг",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-makler",
+      "russian": "маклер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Makler",
+      "original_script": "Makler",
+      "transliteration": "Makler",
+      "ipa": "",
+      "meaning_original": "маклер",
+      "meaning_in_russian": "посредник при сделках",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Makler «маклер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "маклер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BC%D0%B0%D0%BA%D0%BB%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Makler",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "маклер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-marka",
+      "russian": "марка",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Marke",
+      "original_script": "Marke",
+      "transliteration": "Marke",
+      "ipa": "",
+      "meaning_original": "марка",
+      "meaning_in_russian": "знак, товарный знак",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Marke «марка».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "марка",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BC%D0%B0%D1%80%D0%BA%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Marke",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "марка",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-masshtab",
+      "russian": "масштаб",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Maßstab",
+      "original_script": "Maßstab",
+      "transliteration": "Maßstab",
+      "ipa": "",
+      "meaning_original": "масштаб",
+      "meaning_in_russian": "отношение размеров; размах",
+      "part_of_speech": "noun",
+      "theme": "Science",
+      "categories": [
+        "Science",
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Maßstab «масштаб».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "масштаб",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BC%D0%B0%D1%81%D1%88%D1%82%D0%B0%D0%B1"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Maßstab",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "масштаб",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-molbert",
+      "russian": "мольберт",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Malbrett",
+      "original_script": "Malbrett",
+      "transliteration": "Malbrett",
+      "ipa": "",
+      "meaning_original": "мольберт",
+      "meaning_in_russian": "подставка для картины",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Malbrett «мольберт».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "мольберт",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BC%D0%BE%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Malbrett",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "мольберт",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-mundshtuk",
+      "russian": "мундштук",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Mundstück",
+      "original_script": "Mundstück",
+      "transliteration": "Mundstück",
+      "ipa": "",
+      "meaning_original": "мундштук",
+      "meaning_in_russian": "наконечник папиросы; часть инструмента",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion",
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Mundstück «мундштук».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "мундштук",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BC%D1%83%D0%BD%D0%B4%D1%88%D1%82%D1%83%D0%BA"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Mundstück",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "мундштук",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-penal",
+      "russian": "пенал",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Pennal",
+      "original_script": "Pennal",
+      "transliteration": "Pennal",
+      "ipa": "",
+      "meaning_original": "пенал",
+      "meaning_in_russian": "футляр для письменных принадлежностей",
+      "part_of_speech": "noun",
+      "theme": "Education",
+      "categories": [
+        "Education"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Pennal «пенал».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "пенал",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BF%D0%B5%D0%BD%D0%B0%D0%BB"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Pennal",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "пенал",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-plomba",
+      "russian": "пломба",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Plombe",
+      "original_script": "Plombe",
+      "transliteration": "Plombe",
+      "ipa": "",
+      "meaning_original": "пломба",
+      "meaning_in_russian": "запечатывающий знак; зубная пломба",
+      "part_of_speech": "noun",
+      "theme": "Medicine",
+      "categories": [
+        "Medicine",
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Plombe «пломба».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "пломба",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BF%D0%BB%D0%BE%D0%BC%D0%B1%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Plombe",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "пломба",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-ranets",
+      "russian": "ранец",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Ranzen",
+      "original_script": "Ranzen",
+      "transliteration": "Ranzen",
+      "ipa": "",
+      "meaning_original": "ранец",
+      "meaning_in_russian": "жёсткая сумка для переноски",
+      "part_of_speech": "noun",
+      "theme": "Education",
+      "categories": [
+        "Education",
+        "Fashion"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Ranzen «ранец».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "ранец",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%80%D0%B0%D0%BD%D0%B5%D1%86"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Ranzen",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "ранец",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-abver",
+      "russian": "абвер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Abwehr",
+      "original_script": "Abwehr",
+      "transliteration": "Abwehr",
+      "ipa": "",
+      "meaning_original": "абвер",
+      "meaning_in_russian": "военная разведка Германии",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Abwehr «абвер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "абвер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Abwehr",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "абвер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-inventar",
+      "russian": "инвентарь",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Inventar",
+      "original_script": "Inventar",
+      "transliteration": "Inventar",
+      "ipa": "",
+      "meaning_original": "инвентарь",
+      "meaning_in_russian": "совокупность предметов хозяйства",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Inventar «инвентарь».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "инвентарь",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B8%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Inventar",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "инвентарь",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-pochtamt",
+      "russian": "почтамт",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Postamt",
+      "original_script": "Postamt",
+      "transliteration": "Postamt",
+      "ipa": "",
+      "meaning_original": "почтамт",
+      "meaning_in_russian": "главное почтовое учреждение",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport",
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Postamt «почтамт».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "почтамт",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BF%D0%BE%D1%87%D1%82%D0%B0%D0%BC%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Postamt",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "почтамт",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-stameska",
+      "russian": "стамеска",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Stemmeisen",
+      "original_script": "Stemmeisen",
+      "transliteration": "Stemmeisen",
+      "ipa": "",
+      "meaning_original": "стамеска",
+      "meaning_in_russian": "столярный инструмент",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Stemmeisen «стамеска».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "стамеска",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D1%82%D0%B0%D0%BC%D0%B5%D1%81%D0%BA%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Stemmeisen",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "стамеска",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-traur",
+      "russian": "траур",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Trauer",
+      "original_script": "Trauer",
+      "transliteration": "Trauer",
+      "ipa": "",
+      "meaning_original": "траур",
+      "meaning_in_russian": "скорбь; одежда скорби",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Trauer «траур».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "траур",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D1%80%D0%B0%D1%83%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Trauer",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "траур",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-tufla",
+      "russian": "туфля",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Tuffel",
+      "original_script": "Tuffel",
+      "transliteration": "Tuffel",
+      "ipa": "",
+      "meaning_original": "туфля",
+      "meaning_in_russian": "вид обуви",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Tuffel «туфля».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "туфля",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D1%83%D1%84%D0%BB%D1%8F"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Tuffel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "туфля",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-futlyar",
+      "russian": "футляр",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Futteral",
+      "original_script": "Futteral",
+      "transliteration": "Futteral",
+      "ipa": "",
+      "meaning_original": "футляр",
+      "meaning_in_russian": "коробка для хранения предмета",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology",
+        "Fashion"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Futteral «футляр».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "футляр",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%84%D1%83%D1%82%D0%BB%D1%8F%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Futteral",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "футляр",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-tsiferblat",
+      "russian": "циферблат",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Zifferblatt",
+      "original_script": "Zifferblatt",
+      "transliteration": "Zifferblatt",
+      "ipa": "",
+      "meaning_original": "циферблат",
+      "meaning_in_russian": "щиток с цифрами часов",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Zifferblatt «циферблат».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "циферблат",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%86%D0%B8%D1%84%D0%B5%D1%80%D0%B1%D0%BB%D0%B0%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Zifferblatt",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "циферблат",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-shtab",
+      "russian": "штаб",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Stab",
+      "original_script": "Stab",
+      "transliteration": "Stab",
+      "ipa": "",
+      "meaning_original": "штаб",
+      "meaning_in_russian": "орган управления войсками",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Stab «штаб».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "штаб",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D1%82%D0%B0%D0%B1"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Stab",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "штаб",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-shtempel",
+      "russian": "штемпель",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Stempel",
+      "original_script": "Stempel",
+      "transliteration": "Stempel",
+      "ipa": "",
+      "meaning_original": "штемпель",
+      "meaning_in_russian": "печать с надписью",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business",
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Stempel «штемпель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "штемпель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D1%82%D0%B5%D0%BC%D0%BF%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Stempel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "штемпель",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-shtraf",
+      "russian": "штраф",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Strafe",
+      "original_script": "Strafe",
+      "transliteration": "Strafe",
+      "ipa": "",
+      "meaning_original": "штраф",
+      "meaning_in_russian": "денежное взыскание",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Strafe «штраф».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "штраф",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D1%82%D1%80%D0%B0%D1%84"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Strafe",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "штраф",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-shtrikh",
+      "russian": "штрих",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Strich",
+      "original_script": "Strich",
+      "transliteration": "Strich",
+      "ipa": "",
+      "meaning_original": "штрих",
+      "meaning_in_russian": "тонкая линия",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Strich «штрих».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "штрих",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D1%82%D1%80%D0%B8%D1%85"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Strich",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "штрих",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-yurist",
+      "russian": "юрист",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Jurist",
+      "original_script": "Jurist",
+      "transliteration": "Jurist",
+      "ipa": "",
+      "meaning_original": "юрист",
+      "meaning_in_russian": "специалист по праву",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Education"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Jurist «юрист».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "юрист",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%8E%D1%80%D0%B8%D1%81%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Jurist",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "юрист",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-fokus",
+      "russian": "фокус",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Fokus",
+      "original_script": "Fokus",
+      "transliteration": "Fokus",
+      "ipa": "",
+      "meaning_original": "фокус",
+      "meaning_in_russian": "точка пересечения лучей; трюк",
+      "part_of_speech": "noun",
+      "theme": "Science",
+      "categories": [
+        "Science",
+        "Art"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Fokus «фокус».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "фокус",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%84%D0%BE%D0%BA%D1%83%D1%81"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Fokus",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "фокус",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-shajba",
+      "russian": "шайба",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Scheibe",
+      "original_script": "Scheibe",
+      "transliteration": "Scheibe",
+      "ipa": "",
+      "meaning_original": "шайба",
+      "meaning_in_russian": "плоское кольцо; спортивный диск",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports",
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Scheibe «шайба».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "шайба",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D0%B0%D0%B9%D0%B1%D0%B0"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Scheibe",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "шайба",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-shtativ",
+      "russian": "штатив",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Stativ",
+      "original_script": "Stativ",
+      "transliteration": "Stativ",
+      "ipa": "",
+      "meaning_original": "штатив",
+      "meaning_in_russian": "подставка для аппарата",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology",
+        "Science"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Stativ «штатив».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "штатив",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D1%82%D0%B0%D1%82%D0%B8%D0%B2"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Stativ",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "штатив",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-yuner",
+      "russian": "юнкер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Junker",
+      "original_script": "Junker",
+      "transliteration": "Junker",
+      "ipa": "",
+      "meaning_original": "юнкер",
+      "meaning_in_russian": "дворянин-землевладелец; курсант",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Military"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Junker «юнкер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "юнкер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%8E%D0%BD%D0%BA%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Junker",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "юнкер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-grifel",
+      "russian": "грифель",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Griffel",
+      "original_script": "Griffel",
+      "transliteration": "Griffel",
+      "ipa": "",
+      "meaning_original": "грифель",
+      "meaning_in_russian": "стержень для письма",
+      "part_of_speech": "noun",
+      "theme": "Education",
+      "categories": [
+        "Education",
+        "Art"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Griffel «грифель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "грифель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D1%80%D0%B8%D1%84%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Griffel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "грифель",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-shtepsel",
+      "russian": "штепсель",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Stöpsel",
+      "original_script": "Stöpsel",
+      "transliteration": "Stöpsel",
+      "ipa": "",
+      "meaning_original": "штепсель",
+      "meaning_in_russian": "вилка для электрической розетки",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Stöpsel «штепсель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "штепсель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D1%82%D0%B5%D0%BF%D1%81%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Stöpsel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Etymologisches Wörterbuch der deutschen Sprache",
+          "author": "Friedrich Kluge",
+          "year": "2002",
+          "publisher": "Walter de Gruyter, Berlin",
+          "volume": "",
+          "entry": "Stöpsel",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "штепсель",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-shtrek",
+      "russian": "штрек",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Strecke",
+      "original_script": "Strecke",
+      "transliteration": "Strecke",
+      "ipa": "",
+      "meaning_original": "штрек",
+      "meaning_in_russian": "горизонтальная выработка",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology",
+        "Nature"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Strecke «штрек».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "штрек",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D1%82%D1%80%D0%B5%D0%BA"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Strecke",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Etymologisches Wörterbuch der deutschen Sprache",
+          "author": "Friedrich Kluge",
+          "year": "2002",
+          "publisher": "Walter de Gruyter, Berlin",
+          "volume": "",
+          "entry": "Strecke",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "штрек",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-rashpil",
+      "russian": "рашпиль",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Raspel",
+      "original_script": "Raspel",
+      "transliteration": "Raspel",
+      "ipa": "",
+      "meaning_original": "рашпиль",
+      "meaning_in_russian": "напильник с крупной насечкой",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Raspel «рашпиль».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "рашпиль",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%80%D0%B0%D1%88%D0%BF%D0%B8%D0%BB%D1%8C"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Raspel",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Etymologisches Wörterbuch der deutschen Sprache",
+          "author": "Friedrich Kluge",
+          "year": "2002",
+          "publisher": "Walter de Gruyter, Berlin",
+          "volume": "",
+          "entry": "Raspel",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "рашпиль",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-shifer",
+      "russian": "шифер",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Schiefer",
+      "original_script": "Schiefer",
+      "transliteration": "Schiefer",
+      "ipa": "",
+      "meaning_original": "шифер",
+      "meaning_in_russian": "кровельный сланец",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture",
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Schiefer «шифер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "шифер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D0%B8%D1%84%D0%B5%D1%80"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Schiefer",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Etymologisches Wörterbuch der deutschen Sprache",
+          "author": "Friedrich Kluge",
+          "year": "2002",
+          "publisher": "Walter de Gruyter, Berlin",
+          "volume": "",
+          "entry": "Schiefer",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "шифер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-de-shpinat",
+      "russian": "шпинат",
+      "source_language": "German",
+      "source_language_code": "de",
+      "original_word": "Spinat",
+      "original_script": "Spinat",
+      "transliteration": "Spinat",
+      "ipa": "",
+      "meaning_original": "шпинат",
+      "meaning_in_russian": "овощное растение",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Nature"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из немецкого Spinat «шпинат».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "шпинат",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D0%BF%D0%B8%D0%BD%D0%B0%D1%82"
+        },
+        {
+          "title": "Duden — Das Herkunftswörterbuch",
+          "author": "Dudenredaktion",
+          "year": "online edition",
+          "publisher": "Bibliographisches Institut",
+          "volume": "",
+          "entry": "Spinat",
+          "page": "",
+          "url": "https://www.duden.de/"
+        },
+        {
+          "title": "Etymologisches Wörterbuch der deutschen Sprache",
+          "author": "Friedrich Kluge",
+          "year": "2002",
+          "publisher": "Walter de Gruyter, Berlin",
+          "volume": "",
+          "entry": "Spinat",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "шпинат",
+          "page": "",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}

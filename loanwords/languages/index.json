@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "last_reviewed": "2026-12-12",
+  "pairs": [
+    {
+      "id": "russian-english",
+      "title": "Russian ← English",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "en",
+      "source_language": "English",
+      "status": "available",
+      "entry_count": 104,
+      "last_reviewed": "2026-12-12"
+    },
+    {
+      "id": "russian-french",
+      "title": "Russian ← French",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "fr",
+      "source_language": "French",
+      "status": "available",
+      "entry_count": 133,
+      "last_reviewed": "2026-12-12"
+    },
+    {
+      "id": "russian-italian",
+      "title": "Russian ← Italian",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "it",
+      "source_language": "Italian",
+      "status": "available",
+      "entry_count": 108,
+      "last_reviewed": "2026-12-12"
+    },
+    {
+      "id": "russian-greek",
+      "title": "Russian ← Greek",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "el",
+      "source_language": "Greek",
+      "status": "available",
+      "entry_count": 110,
+      "last_reviewed": "2026-12-12"
+    },
+    {
+      "id": "russian-german",
+      "title": "Russian ← German",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "de",
+      "source_language": "German",
+      "status": "available",
+      "entry_count": 106,
+      "last_reviewed": "2026-12-12"
+    },
+    {
+      "id": "russian-spanish",
+      "title": "Russian ← Spanish",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "es",
+      "source_language": "Spanish",
+      "status": "available",
+      "entry_count": 99,
+      "last_reviewed": "2026-12-12"
+    },
+    {
+      "id": "russian-portuguese",
+      "title": "Russian ← Portuguese",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "pt",
+      "source_language": "Portuguese",
+      "status": "available",
+      "entry_count": 5,
+      "last_reviewed": "2026-12-12"
+    },
+    {
+      "id": "russian-armenian",
+      "title": "Russian ← Armenian",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "hy",
+      "source_language": "Armenian",
+      "status": "available",
+      "entry_count": 2,
+      "last_reviewed": "2026-12-12"
+    },
+    {
+      "id": "russian-georgian",
+      "title": "Russian ← Georgian",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "ka",
+      "source_language": "Georgian",
+      "status": "available",
+      "entry_count": 13,
+      "last_reviewed": "2026-12-12"
+    },
+    {
+      "id": "russian-tatar",
+      "title": "Russian ← Tatar",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "tt",
+      "source_language": "Tatar",
+      "status": "available",
+      "entry_count": 12,
+      "last_reviewed": "2026-12-12"
+    },
+    {
+      "id": "russian-bashkir",
+      "title": "Russian ← Bashkir",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "ba",
+      "source_language": "Bashkir",
+      "status": "awaiting-verification",
+      "entry_count": 0,
+      "last_reviewed": "2026-12-12",
+      "note": "Bashkir forms are cited in Turkic comparanda, but no Russian word has yet been shown to be borrowed specifically from Bashkir rather than from another Turkic variety. The pair stays closed until that is documented."
+    },
+    {
+      "id": "russian-chuvash",
+      "title": "Russian ← Chuvash",
+      "native_code": "ru",
+      "native_language": "Russian",
+      "source_code": "cv",
+      "source_language": "Chuvash",
+      "status": "available",
+      "entry_count": 2,
+      "last_reviewed": "2026-12-12"
+    }
+  ]
+}

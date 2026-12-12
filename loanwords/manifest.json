@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "loanwords",
+  "displayName": "Guess the Loanword",
+  "description": "Play a word card at the table: one native speaker reads the Russian word, the table guesses its source, and every card opens the documented etymology and sources.",
+  "category": "Vocab & Puzzles",
+  "skillFocus": "vocab",
+  "cefrLevels": [
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "learningLanguages": [
+    "ru"
+  ],
+  "modes": [
+    "solo",
+    "group"
+  ],
+  "aliases": [
+    "guess-the-loanword",
+    "loanword",
+    "borrowing"
+  ],
+  "entry": "index.html",
+  "duration": "varies-by-round-settings",
+  "dataFiles": [
+    {
+      "path": "languages/index.json",
+      "scope": "game"
+    },
+    {
+      "path": "languages/*/index.json",
+      "scope": "game"
+    },
+    {
+      "path": "languages/*/entries.json",
+      "scope": "game"
+    }
+  ],
+  "externalDependencies": [
+    "i18n/games/loanwords.js"
+  ],
+  "discovery": {
+    "topics": [
+      "words-grammar",
+      "learning-knowledge",
+      "society-culture"
+    ],
+    "formats": [
+      "online",
+      "in-person"
+    ],
+    "levelAvailability": "language-dependent",
+    "contentSetCount": 0
+  },
+  "generatedBy": "scripts/sync-game-manifests.js"
+}
