@@ -17,7 +17,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v3
         with:
-          node-version: '18'
+          node-version: '22'
 
       - name: Run COSYdata Alignment Audit Check
         run: node scripts/sync-from-cosydata.js --check
