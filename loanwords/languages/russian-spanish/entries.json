@@ -1,0 +1,5740 @@
+{
+  "schema_version": 1,
+  "pair": "russian-spanish",
+  "source_language": "Spanish",
+  "source_language_code": "es",
+  "last_reviewed": "2026-12-12",
+  "entries": [
+    {
+      "id": "ru-es-a744d447",
+      "russian": "какао",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "cacao",
+      "original_script": "cacao",
+      "transliteration": "cacao",
+      "ipa": "/kaˈkao/",
+      "meaning_original": "какао, бобы какао",
+      "meaning_in_russian": "порошок и напиток из бобов какао",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "17th century (1670)",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German or French",
+      "etymology_summary": "Через немецкое Kakao или французское cacao из испанского cacao, от ацтекского cacahuatl «бобы какао»; в русском с 1670 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "какао",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D0%BA%D0%B0%D0%BE"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª edición (online)",
+          "publisher": "RAE",
+          "url": "https://dle.rae.es/",
+          "entry": "cacao",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-1c450670",
+      "russian": "шоколад",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "chocolate",
+      "original_script": "chocolate",
+      "transliteration": "chocolate",
+      "ipa": "/tʃokoˈlate/",
+      "meaning_original": "шоколад, напиток из какао",
+      "meaning_in_russian": "кондитерское изделие из какао",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "17th–18th century (since Peter I)",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German",
+      "etymology_summary": "Формы на ш- заимствованы через немецкое Schokolade; первоисточник — испанское chocolate из языка науатль chocolatl. Старшие формы на ч- — из итальянского cioccolata.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "шоколад",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%88%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%D0%B4"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª edición (online)",
+          "publisher": "RAE",
+          "url": "https://dle.rae.es/",
+          "entry": "chocolate",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-5bad73f6",
+      "russian": "томат",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "tomate",
+      "original_script": "tomate",
+      "transliteration": "tomate",
+      "ipa": "/toˈmate/",
+      "meaning_original": "томат, помидор",
+      "meaning_in_russian": "плод и приправа из помидоров",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "French",
+      "etymology_summary": "Заимствовано через французское tomate и испанское tomate из языка науатль tomatl.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "томат",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D0%BE%D0%BC%D0%B0%D1%82"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª edición (online)",
+          "publisher": "RAE",
+          "url": "https://dle.rae.es/",
+          "entry": "tomate",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-ecc98702",
+      "russian": "сигара",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "cigarro",
+      "original_script": "cigarro",
+      "transliteration": "cigarro",
+      "ipa": "/siˈɣaro/",
+      "meaning_original": "сигара, скрученный табак",
+      "meaning_in_russian": "плотно скрученный табачный лист для курения",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business",
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "French",
+      "etymology_summary": "Из французского cigare (XVIII в.) от испанского cigarro.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "сигара",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D0%B8%D0%B3%D0%B0%D1%80%D0%B0"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª edición (online)",
+          "publisher": "RAE",
+          "url": "https://dle.rae.es/",
+          "entry": "cigarro",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-9776d6cf",
+      "russian": "гамак",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "hamaca",
+      "original_script": "hamaca",
+      "transliteration": "hamaca",
+      "ipa": "/aˈmaka/",
+      "meaning_original": "гамак, подвесная постель",
+      "meaning_in_russian": "подвесная сетка для сна",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature",
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "French",
+      "etymology_summary": "Заимствовано из французского hamac, которое вместе с испанским hamaca восходит к языку таино (Венесуэла).",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "гамак",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%B0%D0%BC%D0%B0%D0%BA"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª edición (online)",
+          "publisher": "RAE",
+          "url": "https://dle.rae.es/",
+          "entry": "hamaca",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-67607d1c",
+      "russian": "табак",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "tabaco",
+      "original_script": "tabaco",
+      "transliteration": "tabaco",
+      "ipa": "/taˈβako/",
+      "meaning_original": "табак",
+      "meaning_in_russian": "растение и продукт для курения",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature",
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "17th century (1634)",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German or French",
+      "etymology_summary": "Форма мужского рода заимствована через немецкое Tabak или французское tabac, которые через испанское tabaco восходят к аравакскому tobako (Гаити); в русском с 1634 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "табак",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D0%B0%D0%B1%D0%B0%D0%BA"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª edición (online)",
+          "publisher": "RAE",
+          "url": "https://dle.rae.es/",
+          "entry": "tabaco",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-e5c9c1f7",
+      "russian": "ураган",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "huracán",
+      "original_script": "huracán",
+      "transliteration": "huracán",
+      "ipa": "/uɾaˈkan/",
+      "meaning_original": "ураган, тропический циклон",
+      "meaning_in_russian": "ветер разрушительной силы",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "French",
+      "etymology_summary": "Через французское ouragan из испанского huracán, от слова языка таино (карибского) huracan.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "ураган",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%83%D1%80%D0%B0%D0%B3%D0%B0%D0%BD"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª edición (online)",
+          "publisher": "RAE",
+          "url": "https://dle.rae.es/",
+          "entry": "huracán",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-castaneta",
+      "russian": "кастаньета",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "castañeta",
+      "original_script": "castañeta",
+      "transliteration": "castañeta",
+      "ipa": "",
+      "meaning_original": "каштанчик",
+      "meaning_in_russian": "ударный музыкальный инструмент из двух деревянных пластинок",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German or French",
+      "etymology_summary": "Из испанского castañeta, уменьшительного от castaña «каштан»; через немецкий или французский.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "кастаньета",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D1%81%D1%82%D0%B0%D0%BD%D1%8C%D0%B5%D1%82%D0%B0"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "castañeta",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-matador",
+      "russian": "матадор",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "matador",
+      "original_script": "matador",
+      "transliteration": "matador",
+      "ipa": "",
+      "meaning_original": "убивающий",
+      "meaning_in_russian": "главный боец в бое быков, наносящий смертельный удар",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "French",
+      "etymology_summary": "Из испанского matador «убивающий», от matar «убивать»; в русский пришло через французский.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "матадор",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BC%D0%B0%D1%82%D0%B0%D0%B4%D0%BE%D1%80"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "matador",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-merinos",
+      "russian": "меринос",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "merino",
+      "original_script": "merino",
+      "transliteration": "merino",
+      "ipa": "",
+      "meaning_original": "меринос (порода овец)",
+      "meaning_in_russian": "порода тонкорунных овец и шерсть от них",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature",
+        "Fashion"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "French",
+      "etymology_summary": "Из испанского merino; в русский пришло через французский mérinos.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "меринос",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BC%D0%B5%D1%80%D0%B8%D0%BD%D0%BE%D1%81"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "merino",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-silos",
+      "russian": "силос",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "silo",
+      "original_script": "silo",
+      "transliteration": "silo",
+      "ipa": "",
+      "meaning_original": "яма для хранения зерна",
+      "meaning_in_russian": "сочный корм, законсервированный без доступа воздуха",
+      "part_of_speech": "noun",
+      "theme": "Science",
+      "categories": [
+        "Science",
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "late 19th – early 20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского silo «яма для хранения зерна», восходящего к греческому σιρός; в русской печати с 1876 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "силос",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D0%B8%D0%BB%D0%BE%D1%81"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "silo",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-kanon",
+      "russian": "каньон",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "cañón",
+      "original_script": "cañón",
+      "transliteration": "cañón",
+      "ipa": "",
+      "meaning_original": "труба; ущелье",
+      "meaning_in_russian": "глубокое речное ущелье с крутыми склонами",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "late 19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского cañón «ущелье», от caño «трубка»; в русском с конца XIX в.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "каньон",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "cañón",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-khunta",
+      "russian": "хунта",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "junta",
+      "original_script": "junta",
+      "transliteration": "junta",
+      "ipa": "",
+      "meaning_original": "союз, объединение",
+      "meaning_in_russian": "группа военных, захватившая власть в стране",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "early 20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского junta «союз, объединение», восходящего к латинскому junctum; в русском с начала XX в.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "хунта",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%85%D1%83%D0%BD%D1%82%D0%B0"
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "junta",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-sombrero",
+      "russian": "сомбреро",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "sombrero",
+      "original_script": "sombrero",
+      "transliteration": "sombrero",
+      "ipa": "",
+      "meaning_original": "шляпа",
+      "meaning_in_russian": "широкополая шляпа",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского sombrero «шляпа».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сомбреро",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "sombrero",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-rancho",
+      "russian": "ранчо",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "rancho",
+      "original_script": "rancho",
+      "transliteration": "rancho",
+      "ipa": "",
+      "meaning_original": "стоянка, хутор",
+      "meaning_in_russian": "усадьба или ферма в Латинской Америке",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского rancho «стоянка, хутор».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "ранчо",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "rancho",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-corrida",
+      "russian": "коррида",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "corrida",
+      "original_script": "corrida",
+      "transliteration": "corrida",
+      "ipa": "",
+      "meaning_original": "бег; бой быков",
+      "meaning_in_russian": "испанский бой быков",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского corrida «бег; бой быков».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "коррида",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "corrida",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-macho",
+      "russian": "мачо",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "macho",
+      "original_script": "macho",
+      "transliteration": "macho",
+      "ipa": "",
+      "meaning_original": "самец; мужественный мужчина",
+      "meaning_in_russian": "подчёркнуто мужественный мужчина",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского macho «самец; мужественный мужчина».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мачо",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "macho",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-machismo",
+      "russian": "мачизм",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "machismo",
+      "original_script": "machismo",
+      "transliteration": "machismo",
+      "ipa": "",
+      "meaning_original": "мачизм",
+      "meaning_in_russian": "подчёркнутая маскулинность",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского machismo «мачизм».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мачизм",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "machismo",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-tango",
+      "russian": "танго",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "tango",
+      "original_script": "tango",
+      "transliteration": "tango",
+      "ipa": "",
+      "meaning_original": "танго",
+      "meaning_in_russian": "аргентинский парный танец",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского tango «танго».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "танго",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "tango",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-tequila",
+      "russian": "текила",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "tequila",
+      "original_script": "tequila",
+      "transliteration": "tequila",
+      "ipa": "",
+      "meaning_original": "текила",
+      "meaning_in_russian": "мексиканская водка из голубой агавы",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского tequila «текила».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "текила",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "tequila",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-salsa",
+      "russian": "сальса",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "salsa",
+      "original_script": "salsa",
+      "transliteration": "salsa",
+      "ipa": "",
+      "meaning_original": "соус; сальса",
+      "meaning_in_russian": "латиноамериканский танец; соус",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского salsa «соус; сальса».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сальса",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "salsa",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-peso",
+      "russian": "песо",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "peso",
+      "original_script": "peso",
+      "transliteration": "peso",
+      "ipa": "",
+      "meaning_original": "вес; песо",
+      "meaning_in_russian": "денежная единица ряда стран",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского peso «вес; песо».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "песо",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "peso",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-sangria",
+      "russian": "сангрия",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "sangría",
+      "original_script": "sangría",
+      "transliteration": "sangría",
+      "ipa": "",
+      "meaning_original": "сангрия",
+      "meaning_in_russian": "испанский напиток из вина с фруктами",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского sangría «сангрия».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сангрия",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "sangría",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-selva",
+      "russian": "сельва",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "selva",
+      "original_script": "selva",
+      "transliteration": "selva",
+      "ipa": "",
+      "meaning_original": "лес",
+      "meaning_in_russian": "влажный тропический лес",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского selva «лес».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сельва",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "selva",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-embargo",
+      "russian": "эмбарго",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "embargo",
+      "original_script": "embargo",
+      "transliteration": "embargo",
+      "ipa": "",
+      "meaning_original": "запрет, эмбарго",
+      "meaning_in_russian": "государственный запрет на торговлю",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского embargo «запрет, эмбарго».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "эмбарго",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "embargo",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-tortilla",
+      "russian": "тортилья",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "tortilla",
+      "original_script": "tortilla",
+      "transliteration": "tortilla",
+      "ipa": "",
+      "meaning_original": "маленькая лепёшка",
+      "meaning_in_russian": "мексиканская кукурузная лепёшка",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского tortilla «маленькая лепёшка».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "тортилья",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "tortilla",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-jamon",
+      "russian": "хамон",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "jamón",
+      "original_script": "jamón",
+      "transliteration": "jamón",
+      "ipa": "",
+      "meaning_original": "окорок",
+      "meaning_in_russian": "испанский сыровяленый окорок",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского jamón «окорок».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "хамон",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "jamón",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-jerez",
+      "russian": "херес",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "jerez",
+      "original_script": "jerez",
+      "transliteration": "jerez",
+      "ipa": "",
+      "meaning_original": "херес",
+      "meaning_in_russian": "креплёное вино из Хереса",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского jerez «херес».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "херес",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "jerez",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-asiento",
+      "russian": "асьенто",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "asiento",
+      "original_script": "asiento",
+      "transliteration": "asiento",
+      "ipa": "",
+      "meaning_original": "место; договор",
+      "meaning_in_russian": "договор на поставку рабов в колонии",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского asiento «место; договор».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "асьенто",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "asiento",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-bombilla",
+      "russian": "бомбилья",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "bombilla",
+      "original_script": "bombilla",
+      "transliteration": "bombilla",
+      "ipa": "",
+      "meaning_original": "трубочка для мате",
+      "meaning_in_russian": "металлическая трубочка для питья мате",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского bombilla «трубочка для мате».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "бомбилья",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "bombilla",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-burrito",
+      "russian": "буррито",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "burrito",
+      "original_script": "burrito",
+      "transliteration": "burrito",
+      "ipa": "",
+      "meaning_original": "ослик; буррито",
+      "meaning_in_russian": "мексиканская лепёшка с начинкой",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского burrito «ослик; буррито».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "буррито",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "burrito",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-gaucho",
+      "russian": "гаучо",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "gaucho",
+      "original_script": "gaucho",
+      "transliteration": "gaucho",
+      "ipa": "",
+      "meaning_original": "пастух, гаучо",
+      "meaning_in_russian": "южноамериканский пастух",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского gaucho «пастух, гаучо».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "гаучо",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "gaucho",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-caudillo",
+      "russian": "каудильо",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "caudillo",
+      "original_script": "caudillo",
+      "transliteration": "caudillo",
+      "ipa": "",
+      "meaning_original": "вождь",
+      "meaning_in_russian": "политический лидер, диктатор",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского caudillo «вождь».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "каудильо",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "caudillo",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-quesadilla",
+      "russian": "кесадилья",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "quesadilla",
+      "original_script": "quesadilla",
+      "transliteration": "quesadilla",
+      "ipa": "",
+      "meaning_original": "сырная лепёшка",
+      "meaning_in_russian": "мексиканская лепёшка с сыром",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского quesadilla «сырная лепёшка».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "кесадилья",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "quesadilla",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-mojito",
+      "russian": "мохито",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "mojito",
+      "original_script": "mojito",
+      "transliteration": "mojito",
+      "ipa": "",
+      "meaning_original": "мохито",
+      "meaning_in_russian": "кубинский коктейль с мятой",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского mojito «мохито».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мохито",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "mojito",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-nandu",
+      "russian": "нанду",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "ñandú",
+      "original_script": "ñandú",
+      "transliteration": "ñandú",
+      "ipa": "",
+      "meaning_original": "нанду",
+      "meaning_in_russian": "южноамериканская страусоподобная птица",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского ñandú «нанду».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "нанду",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "ñandú",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-nachos",
+      "russian": "начос",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "nachos",
+      "original_script": "nachos",
+      "transliteration": "nachos",
+      "ipa": "",
+      "meaning_original": "начос",
+      "meaning_in_russian": "мексиканская закуска из чипсов",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского nachos «начос».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "начос",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "nachos",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-papaya",
+      "russian": "папайя",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "papaya",
+      "original_script": "papaya",
+      "transliteration": "papaya",
+      "ipa": "",
+      "meaning_original": "папайя",
+      "meaning_in_russian": "тропический плод",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского papaya «папайя».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "папайя",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "papaya",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-taco",
+      "russian": "тако",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "taco",
+      "original_script": "taco",
+      "transliteration": "taco",
+      "ipa": "",
+      "meaning_original": "тако",
+      "meaning_in_russian": "мексиканская лепёшка с начинкой",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского taco «тако».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "тако",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "taco",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-tilde",
+      "russian": "тильда",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "tilde",
+      "original_script": "tilde",
+      "transliteration": "tilde",
+      "ipa": "",
+      "meaning_original": "тильда",
+      "meaning_in_russian": "знак над буквой",
+      "part_of_speech": "noun",
+      "theme": "Education",
+      "categories": [
+        "Education"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского tilde «тильда».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "тильда",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "tilde",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-tucan",
+      "russian": "тукан",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "tucán",
+      "original_script": "tucán",
+      "transliteration": "tucán",
+      "ipa": "",
+      "meaning_original": "тукан",
+      "meaning_in_russian": "тропическая птица с большим клювом",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского tucán «тукан».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "тукан",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "tucán",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-jalapeno",
+      "russian": "халапеньо",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "jalapeño",
+      "original_script": "jalapeño",
+      "transliteration": "jalapeño",
+      "ipa": "",
+      "meaning_original": "халапеньо",
+      "meaning_in_russian": "острый перец",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского jalapeño «халапеньо».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "халапеньо",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "jalapeño",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        }
+      ]
+    },
+    {
+      "id": "ru-es-alkald",
+      "russian": "алькальд",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "alcalde",
+      "original_script": "alcalde",
+      "transliteration": "alcalde",
+      "ipa": "",
+      "meaning_original": "судья, староста",
+      "meaning_in_russian": "городской судья или глава в Испании",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Arabic",
+      "etymology_summary": "Из испанского alcalde, восходящего к арабскому al-qāḍī.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "алькальд",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "alcalde",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "алькальд",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-alpalgata",
+      "russian": "альпаргата",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "alpargata",
+      "original_script": "alpargata",
+      "transliteration": "alpargata",
+      "ipa": "",
+      "meaning_original": "альпаргата",
+      "meaning_in_russian": "плетёная обувь",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Arabic",
+      "etymology_summary": "Из испанского alpargata, восходящего к арабскому al-parġa.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "альпаргата",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "alpargata",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "альпаргата",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-bodega",
+      "russian": "бодега",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "bodega",
+      "original_script": "bodega",
+      "transliteration": "bodega",
+      "ipa": "",
+      "meaning_original": "винный погреб; лавка",
+      "meaning_in_russian": "винный склад или винная лавка",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского bodega «винный погреб; лавка».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "бодега",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "bodega",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "бодега",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-bolivar",
+      "russian": "боливар",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "bolívar",
+      "original_script": "bolívar",
+      "transliteration": "bolívar",
+      "ipa": "",
+      "meaning_original": "боливар",
+      "meaning_in_russian": "денежная единица Венесуэлы",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business",
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского bolívar «боливар».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "боливар",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "bolívar",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "боливар",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-galeon",
+      "russian": "галеон",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "galeón",
+      "original_script": "galeón",
+      "transliteration": "galeón",
+      "ipa": "",
+      "meaning_original": "галеон",
+      "meaning_in_russian": "старинное парусное судно",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского galeón «галеон».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "галеон",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "galeón",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "галеон",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-idalgo",
+      "russian": "идальго",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "hidalgo",
+      "original_script": "hidalgo",
+      "transliteration": "hidalgo",
+      "ipa": "",
+      "meaning_original": "идальго",
+      "meaning_in_russian": "испанский мелкий дворянин",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского hidalgo «идальго».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "идальго",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "hidalgo",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "идальго",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-inka",
+      "russian": "инка",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "inca",
+      "original_script": "inca",
+      "transliteration": "inca",
+      "ipa": "",
+      "meaning_original": "инка",
+      "meaning_in_russian": "правитель или представитель народа кечуа",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Nature"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Quechua",
+      "etymology_summary": "Из испанского inca, восходящего к кечуа inka.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "инка",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "inca",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "инка",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-kabiledo",
+      "russian": "кабильдо",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "cabildo",
+      "original_script": "cabildo",
+      "transliteration": "cabildo",
+      "ipa": "",
+      "meaning_original": "кабильдо",
+      "meaning_in_russian": "городской совет",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского cabildo «кабильдо».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "кабильдо",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "cabildo",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "кабильдо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-kasik",
+      "russian": "касик",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "cacique",
+      "original_script": "cacique",
+      "transliteration": "cacique",
+      "ipa": "",
+      "meaning_original": "касик",
+      "meaning_in_russian": "вождь индейского племени",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Arawak",
+      "etymology_summary": "Из испанского cacique, восходящего к аравакскому языку.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "касик",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "cacique",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "касик",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-konkista",
+      "russian": "конкиста",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "conquista",
+      "original_script": "conquista",
+      "transliteration": "conquista",
+      "ipa": "",
+      "meaning_original": "завоевание",
+      "meaning_in_russian": "завоевание испанцами Америки",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского conquista «завоевание».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "конкиста",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "conquista",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "конкиста",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-konkistador",
+      "russian": "конкистадор",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "conquistador",
+      "original_script": "conquistador",
+      "transliteration": "conquistador",
+      "ipa": "",
+      "meaning_original": "завоеватель",
+      "meaning_in_russian": "испанский завоеватель Америки",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского conquistador «завоеватель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "конкистадор",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "conquistador",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "конкистадор",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-kriollo",
+      "russian": "криолло",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "criollo",
+      "original_script": "criollo",
+      "transliteration": "criollo",
+      "ipa": "",
+      "meaning_original": "креол",
+      "meaning_in_russian": "потомок испанцев в Латинской Америке",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского criollo «креол».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "криолло",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "criollo",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "криолло",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-latifundiya",
+      "russian": "латифундия",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "latifundio",
+      "original_script": "latifundio",
+      "transliteration": "latifundio",
+      "ipa": "",
+      "meaning_original": "латифундия",
+      "meaning_in_russian": "крупное земельное владение",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business",
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского latifundio «латифундия».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "латифундия",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "latifundio",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "латифундия",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-machete",
+      "russian": "мачете",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "machete",
+      "original_script": "machete",
+      "transliteration": "machete",
+      "ipa": "",
+      "meaning_original": "мачете",
+      "meaning_in_russian": "большой нож для рубки",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского machete «мачете».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мачете",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "machete",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "мачете",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-pampa",
+      "russian": "пампа",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "pampa",
+      "original_script": "pampa",
+      "transliteration": "pampa",
+      "ipa": "",
+      "meaning_original": "пампа",
+      "meaning_in_russian": "южноамериканская степь",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Quechua",
+      "etymology_summary": "Из испанского pampa, восходящего к кечуа pampa.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пампа",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "pampa",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "пампа",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-paelya",
+      "russian": "паэлья",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "paella",
+      "original_script": "paella",
+      "transliteration": "paella",
+      "ipa": "",
+      "meaning_original": "паэлья",
+      "meaning_in_russian": "испанское блюдо из риса",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского paella «паэлья».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "паэлья",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "paella",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "паэлья",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-pikador",
+      "russian": "пикадор",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "picador",
+      "original_script": "picador",
+      "transliteration": "picador",
+      "ipa": "",
+      "meaning_original": "пикадор",
+      "meaning_in_russian": "всадник на бое быков",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского picador «пикадор».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пикадор",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "picador",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "пикадор",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-pueblo",
+      "russian": "пуэбло",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "pueblo",
+      "original_script": "pueblo",
+      "transliteration": "pueblo",
+      "ipa": "",
+      "meaning_original": "поселение; народ",
+      "meaning_in_russian": "индейское поселение",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture",
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского pueblo «поселение; народ».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пуэбло",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "pueblo",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "пуэбло",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-real",
+      "russian": "реал",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "real",
+      "original_script": "real",
+      "transliteration": "real",
+      "ipa": "",
+      "meaning_original": "королевский; реальный",
+      "meaning_in_russian": "старинная испанская монета",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского real «королевский; реальный».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "реал",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "real",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "реал",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-rekonkista",
+      "russian": "реконкиста",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "reconquista",
+      "original_script": "reconquista",
+      "transliteration": "reconquista",
+      "ipa": "",
+      "meaning_original": "отвоёвывание",
+      "meaning_in_russian": "отвоевание Пиренейского полуострова",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского reconquista «отвоёвывание».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "реконкиста",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "reconquista",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "реконкиста",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-adelantado",
+      "russian": "аделантадо",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "adelantado",
+      "original_script": "adelantado",
+      "transliteration": "adelantado",
+      "ipa": "",
+      "meaning_original": "губернатор, наместник",
+      "meaning_in_russian": "испанский колониальный чиновник",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского adelantado «губернатор, наместник».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "аделантадо",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "adelantado",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "аделантадо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-grand",
+      "russian": "гранд",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "grande",
+      "original_script": "grande",
+      "transliteration": "grande",
+      "ipa": "",
+      "meaning_original": "большой, знатный",
+      "meaning_in_russian": "испанский дворянин высшего ранга",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского grande «большой, знатный».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "гранд",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "grande",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "гранд",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-mariachi",
+      "russian": "мариачи",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "mariachi",
+      "original_script": "mariachi",
+      "transliteration": "mariachi",
+      "ipa": "",
+      "meaning_original": "мариачи",
+      "meaning_in_russian": "мексиканский музыкальный ансамбль",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского mariachi «мариачи».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мариачи",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "mariachi",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "мариачи",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-morisk",
+      "russian": "мориск",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "morisque",
+      "original_script": "morisque",
+      "transliteration": "morisque",
+      "ipa": "",
+      "meaning_original": "мориск",
+      "meaning_in_russian": "испанец-мусульманин, принявший христианство",
+      "part_of_speech": "noun",
+      "theme": "Religion",
+      "categories": [
+        "Religion",
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского morisque «мориск».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мориск",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "morisque",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "мориск",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-mulatka",
+      "russian": "мулатка",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "mulata",
+      "original_script": "mulata",
+      "transliteration": "mulata",
+      "ipa": "",
+      "meaning_original": "мулатка",
+      "meaning_in_russian": "женщина смешанного происхождения",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского mulata «мулатка».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мулатка",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "mulata",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "мулатка",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-navakha",
+      "russian": "наваха",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "navaja",
+      "original_script": "navaja",
+      "transliteration": "navaja",
+      "ipa": "",
+      "meaning_original": "наваха",
+      "meaning_in_russian": "складной испанский нож",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского navaja «наваха».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "наваха",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "navaja",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "наваха",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-sarsuela",
+      "russian": "сарсуэла",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "zarzuela",
+      "original_script": "zarzuela",
+      "transliteration": "zarzuela",
+      "ipa": "",
+      "meaning_original": "сарсуэла",
+      "meaning_in_russian": "испанская музыкальная комедия",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Art"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского zarzuela «сарсуэла».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сарсуэла",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "zarzuela",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "сарсуэла",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-sefarad",
+      "russian": "сефард",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "sefardí",
+      "original_script": "sefardí",
+      "transliteration": "sefardí",
+      "ipa": "",
+      "meaning_original": "сефард",
+      "meaning_in_russian": "испанский еврей",
+      "part_of_speech": "noun",
+      "theme": "Religion",
+      "categories": [
+        "Religion",
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского sefardí «сефард».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сефард",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "sefardí",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "сефард",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-fandango",
+      "russian": "фанданго",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "fandango",
+      "original_script": "fandango",
+      "transliteration": "fandango",
+      "ipa": "",
+      "meaning_original": "фанданго",
+      "meaning_in_russian": "испанский народный танец",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского fandango «фанданго».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "фанданго",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "fandango",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "фанданго",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-flamenko",
+      "russian": "фламенко",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "flamenco",
+      "original_script": "flamenco",
+      "transliteration": "flamenco",
+      "ipa": "",
+      "meaning_original": "фламенко",
+      "meaning_in_russian": "андалузский стиль музыки и танца",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Art"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского flamenco «фламенко».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "фламенко",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "flamenco",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "фламенко",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-khitano",
+      "russian": "хитано",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "gitano",
+      "original_script": "gitano",
+      "transliteration": "gitano",
+      "ipa": "",
+      "meaning_original": "хитано",
+      "meaning_in_russian": "испанский цыган",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Nature"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского gitano «хитано».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "хитано",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "gitano",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "хитано",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-charro",
+      "russian": "чарро",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "charro",
+      "original_script": "charro",
+      "transliteration": "charro",
+      "ipa": "",
+      "meaning_original": "чарро",
+      "meaning_in_russian": "мексиканский всадник в национальном костюме",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion",
+        "Nature"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского charro «чарро».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "чарро",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "charro",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "чарро",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-el-dorado",
+      "russian": "эльдорадо",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "El Dorado",
+      "original_script": "El Dorado",
+      "transliteration": "El Dorado",
+      "ipa": "",
+      "meaning_original": "золотая страна",
+      "meaning_in_russian": "сказочная страна золота",
+      "part_of_speech": "noun",
+      "theme": "Literature",
+      "categories": [
+        "Literature",
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского El Dorado «золотая страна».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "эльдорадо",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "El Dorado",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "эльдорадо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-enkomenda",
+      "russian": "энкомьенда",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "encomienda",
+      "original_script": "encomienda",
+      "transliteration": "encomienda",
+      "ipa": "",
+      "meaning_original": "поручение, опека",
+      "meaning_in_russian": "испанская колониальная система труда",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Business"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского encomienda «поручение, опека».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "энкомьенда",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "encomienda",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "энкомьенда",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-estansiya",
+      "russian": "эстансия",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "estancia",
+      "original_script": "estancia",
+      "transliteration": "estancia",
+      "ipa": "",
+      "meaning_original": "пребывание; имение",
+      "meaning_in_russian": "скотоводческая усадьба в Латинской Америке",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture",
+        "Business"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского estancia «пребывание; имение».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "эстансия",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "estancia",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "эстансия",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-yaguar",
+      "russian": "ягуар",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "jaguar",
+      "original_script": "jaguar",
+      "transliteration": "jaguar",
+      "ipa": "",
+      "meaning_original": "ягуар",
+      "meaning_in_russian": "крупная хищная кошка",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Tupi",
+      "etymology_summary": "Из испанского jaguar, восходящего к тупи-гуарани.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "ягуар",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "jaguar",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "ягуар",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-alkasar",
+      "russian": "алькасар",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "alcázar",
+      "original_script": "alcázar",
+      "transliteration": "alcázar",
+      "ipa": "",
+      "meaning_original": "крепость, дворец",
+      "meaning_in_russian": "испанская крепость-дворец",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Arabic",
+      "etymology_summary": "Из испанского alcázar, восходящего к арабскому al-qaṣr.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "алькасар",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "alcázar",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "алькасар",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-alguasil",
+      "russian": "альгуасил",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "alguacil",
+      "original_script": "alguacil",
+      "transliteration": "alguacil",
+      "ipa": "",
+      "meaning_original": "судебный пристав",
+      "meaning_in_russian": "испанский судебный чиновник",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Arabic",
+      "etymology_summary": "Из испанского alguacil, восходящего к арабскому al-wazīr.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "альгуасил",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "alguacil",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "альгуасил",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-alferez",
+      "russian": "альферес",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "alférez",
+      "original_script": "alférez",
+      "transliteration": "alférez",
+      "ipa": "",
+      "meaning_original": "знаменосец",
+      "meaning_in_russian": "младший офицер в Испании",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Arabic",
+      "etymology_summary": "Из испанского alférez, восходящего к арабскому al-fāris.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "альферес",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "alférez",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "альферес",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-alkajd",
+      "russian": "алькайд",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "alcaide",
+      "original_script": "alcaide",
+      "transliteration": "alcaide",
+      "ipa": "",
+      "meaning_original": "комендант крепости",
+      "meaning_in_russian": "начальник крепости или тюрьмы",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Arabic",
+      "etymology_summary": "Из испанского alcaide, восходящего к арабскому al-qāʾid.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "алькайд",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "alcaide",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "алькайд",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-barrio",
+      "russian": "баррио",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "barrio",
+      "original_script": "barrio",
+      "transliteration": "barrio",
+      "ipa": "",
+      "meaning_original": "квартал",
+      "meaning_in_russian": "городской квартал",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского barrio «квартал».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "баррио",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "barrio",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "баррио",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-gachupin",
+      "russian": "гачупин",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "gachupín",
+      "original_script": "gachupín",
+      "transliteration": "gachupín",
+      "ipa": "",
+      "meaning_original": "испанец в Мексике",
+      "meaning_in_russian": "презрительное название испанца в Латинской Америке",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского gachupín «испанец в Мексике».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "гачупин",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "gachupín",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "гачупин",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-kapitalniya",
+      "russian": "капитания",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "capitanía",
+      "original_script": "capitanía",
+      "transliteration": "capitanía",
+      "ipa": "",
+      "meaning_original": "капитанство",
+      "meaning_in_russian": "административный округ",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского capitanía «капитанство».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "капитания",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "capitanía",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "капитания",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-kueva",
+      "russian": "куэва",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "cueva",
+      "original_script": "cueva",
+      "transliteration": "cueva",
+      "ipa": "",
+      "meaning_original": "пещера",
+      "meaning_in_russian": "пещера",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского cueva «пещера».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "куэва",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "cueva",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "куэва",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-marimba",
+      "russian": "маримба",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "marimba",
+      "original_script": "marimba",
+      "transliteration": "marimba",
+      "ipa": "",
+      "meaning_original": "маримба",
+      "meaning_in_russian": "ударный музыкальный инструмент",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского marimba «маримба».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "маримба",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "marimba",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "маримба",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-mestiso",
+      "russian": "местисо",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "mestizo",
+      "original_script": "mestizo",
+      "transliteration": "mestizo",
+      "ipa": "",
+      "meaning_original": "смешанный",
+      "meaning_in_russian": "потомок испанца и индианки",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского mestizo «смешанный».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "местисо",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "mestizo",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "местисо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-mulato",
+      "russian": "мулато",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "mulato",
+      "original_script": "mulato",
+      "transliteration": "mulato",
+      "ipa": "",
+      "meaning_original": "мулат",
+      "meaning_in_russian": "потомок европейца и африканки",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского mulato «мулат».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мулато",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "mulato",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "мулато",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-pulke",
+      "russian": "пульке",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "pulque",
+      "original_script": "pulque",
+      "transliteration": "pulque",
+      "ipa": "",
+      "meaning_original": "пульке",
+      "meaning_in_russian": "мексиканский алкогольный напиток",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Nahuatl",
+      "etymology_summary": "Из испанского pulque, восходящего к науатль.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пульке",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "pulque",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "пульке",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-ekhido",
+      "russian": "эхидо",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "ejido",
+      "original_script": "ejido",
+      "transliteration": "ejido",
+      "ipa": "",
+      "meaning_original": "общинное поле",
+      "meaning_in_russian": "общинное землевладение в Мексике",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Business"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского ejido «общинное поле».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "эхидо",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "ejido",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "эхидо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-alborada",
+      "russian": "альборада",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "alborada",
+      "original_script": "alborada",
+      "transliteration": "alborada",
+      "ipa": "",
+      "meaning_original": "рассветная песня",
+      "meaning_in_russian": "утренняя песня; рассвет",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Nature"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского alborada «рассветная песня».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "альборада",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "alborada",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Diccionario crítico etimológico castellano e hispánico",
+          "author": "Joan Corominas, José A. Pascual",
+          "year": "1980–1991",
+          "publisher": "Gredos, Madrid",
+          "volume": "",
+          "entry": "alborada",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "альборада",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-almoravid",
+      "russian": "альморавид",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "almorávide",
+      "original_script": "almorávide",
+      "transliteration": "almorávide",
+      "ipa": "",
+      "meaning_original": "берберская династия",
+      "meaning_in_russian": "представитель берберской династии",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Religion"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Arabic",
+      "etymology_summary": "Из испанского almorávide, восходящего к арабскому al-murābiṭ.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "альморавид",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "almorávide",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Diccionario crítico etimológico castellano e hispánico",
+          "author": "Joan Corominas, José A. Pascual",
+          "year": "1980–1991",
+          "publisher": "Gredos, Madrid",
+          "volume": "",
+          "entry": "almorávide",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "альморавид",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-almohad",
+      "russian": "альмохад",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "almohade",
+      "original_script": "almohade",
+      "transliteration": "almohade",
+      "ipa": "",
+      "meaning_original": "берберская династия",
+      "meaning_in_russian": "представитель берберской династии",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Religion"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Arabic",
+      "etymology_summary": "Из испанского almohade, восходящего к арабскому al-muwaḥḥid.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "альмохад",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "almohade",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Diccionario crítico etimológico castellano e hispánico",
+          "author": "Joan Corominas, José A. Pascual",
+          "year": "1980–1991",
+          "publisher": "Gredos, Madrid",
+          "volume": "",
+          "entry": "almohade",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "альмохад",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-barrakuda",
+      "russian": "барракуда",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "barracuda",
+      "original_script": "barracuda",
+      "transliteration": "barracuda",
+      "ipa": "",
+      "meaning_original": "барракуда",
+      "meaning_in_russian": "хищная морская рыба",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского barracuda «барракуда».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "барракуда",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "barracuda",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Diccionario crítico etimológico castellano e hispánico",
+          "author": "Joan Corominas, José A. Pascual",
+          "year": "1980–1991",
+          "publisher": "Gredos, Madrid",
+          "volume": "",
+          "entry": "barracuda",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "барракуда",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-peon",
+      "russian": "пеон",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "peón",
+      "original_script": "peón",
+      "transliteration": "peón",
+      "ipa": "",
+      "meaning_original": "пеон",
+      "meaning_in_russian": "батрак в Латинской Америке",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business",
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского peón «пеон».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пеон",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "peón",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Diccionario crítico etimológico castellano e hispánico",
+          "author": "Joan Corominas, José A. Pascual",
+          "year": "1980–1991",
+          "publisher": "Gredos, Madrid",
+          "volume": "",
+          "entry": "peón",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "пеон",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-pikaro",
+      "russian": "пикаро",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "pícaro",
+      "original_script": "pícaro",
+      "transliteration": "pícaro",
+      "ipa": "",
+      "meaning_original": "плут",
+      "meaning_in_russian": "бродяга-плут в испанском романе",
+      "part_of_speech": "noun",
+      "theme": "Literature",
+      "categories": [
+        "Literature"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского pícaro «плут».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пикаро",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "pícaro",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Diccionario crítico etimológico castellano e hispánico",
+          "author": "Joan Corominas, José A. Pascual",
+          "year": "1980–1991",
+          "publisher": "Gredos, Madrid",
+          "volume": "",
+          "entry": "pícaro",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "пикаро",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-siyesta",
+      "russian": "сиеста",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "siesta",
+      "original_script": "siesta",
+      "transliteration": "siesta",
+      "ipa": "",
+      "meaning_original": "послеполуденный отдых",
+      "meaning_in_russian": "послеобеденный сон",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature",
+        "Medicine"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из испанского siesta «послеполуденный отдых».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сиеста",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "siesta",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Diccionario crítico etimológico castellano e hispánico",
+          "author": "Joan Corominas, José A. Pascual",
+          "year": "1980–1991",
+          "publisher": "Gredos, Madrid",
+          "volume": "",
+          "entry": "siesta",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "сиеста",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-es-mate-tea",
+      "russian": "мате",
+      "source_language": "Spanish",
+      "source_language_code": "es",
+      "original_word": "mate",
+      "original_script": "mate",
+      "transliteration": "mate",
+      "ipa": "",
+      "meaning_original": "мате",
+      "meaning_in_russian": "напиток из падуба",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Quechua",
+      "etymology_summary": "Из испанского mate, восходящего к кечуа mati.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мате",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Diccionario de la lengua española",
+          "author": "Real Academia Española",
+          "year": "23.ª ed., 2014",
+          "publisher": "Espasa, Madrid",
+          "volume": "",
+          "entry": "mate",
+          "page": "",
+          "url": "https://dle.rae.es/"
+        },
+        {
+          "title": "Diccionario crítico etimológico castellano e hispánico",
+          "author": "Joan Corominas, José A. Pascual",
+          "year": "1980–1991",
+          "publisher": "Gredos, Madrid",
+          "volume": "",
+          "entry": "mate",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Историко-этимологический словарь современного русского языка",
+          "author": "П. Я. Черных",
+          "year": "1993",
+          "publisher": "Русский язык, Москва",
+          "volume": "",
+          "entry": "мате",
+          "page": "",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}

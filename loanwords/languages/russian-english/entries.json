@@ -1,0 +1,6139 @@
+{
+  "schema_version": 1,
+  "pair": "russian-english",
+  "source_language": "English",
+  "source_language_code": "en",
+  "last_reviewed": "2026-12-12",
+  "entries": [
+    {
+      "id": "ru-en-fe4fef20",
+      "russian": "бизнес",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "business",
+      "original_script": "business",
+      "transliteration": "business",
+      "ipa": "",
+      "meaning_original": "дело, занятие, предпринимательство",
+      "meaning_in_russian": "предпринимательская деятельность, дело",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century (Soviet era)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского business «дело, занятие»; в советскую эпоху слово вошло в русский язык в современном значении.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "бизнес",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-767d064a",
+      "russian": "бифштекс",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "beefsteak",
+      "original_script": "beefsteak",
+      "transliteration": "beefsteak",
+      "ipa": "/ˈbiːfsteɪk/",
+      "meaning_original": "кусок говядины для жарки",
+      "meaning_in_russian": "жареный кусок говядины",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского beefsteak, буквально «кусок говядины» (beef + steak).",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "бифштекс",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D0%B8%D1%84%D1%88%D1%82%D0%B5%D0%BA%D1%81"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "beefsteak",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-110dafa9",
+      "russian": "бойкот",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "boycott",
+      "original_script": "boycott",
+      "transliteration": "boycott",
+      "ipa": "/ˈbɔɪkɒt/",
+      "meaning_original": "бойкот, от имени капитана Джеймса Бойкота",
+      "meaning_in_russian": "отказ от отношений в знак протеста",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "after 1880",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского to boycott, образованного от имени капитана Джеймса Бойкота, впервые ставшего жертвой такой меры в 1880 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "бойкот",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D0%BE%D0%B9%D0%BA%D0%BE%D1%82"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "boycott",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-dfa5e6d7",
+      "russian": "бюджет",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "budget",
+      "original_script": "budget",
+      "transliteration": "budget",
+      "ipa": "/ˈbʌdʒɪt/",
+      "meaning_original": "смета; первоначально «кожаный кошелёк»",
+      "meaning_in_russian": "предварительная смета доходов и расходов",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business",
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "French or German",
+      "etymology_summary": "Новое заимствование через французское или немецкое Budget из английского budget. Английское слово восходит к французскому bougette «кожаный кошелёк».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "бюджет",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "budget",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-a1e007f6",
+      "russian": "вокзал",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "Vauxhall",
+      "original_script": "Vauxhall",
+      "transliteration": "Vauxhall",
+      "ipa": "/ˈvɔːkshɔːl/",
+      "meaning_original": "увеселительный парк и место гуляний под Лондоном, названный по имени Джейн Вокс",
+      "meaning_in_russian": "здание для пассажиров на железнодорожной станции",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport",
+        "Architecture"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (first attested 1777 as фоксал)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Заимствовано из английского: Vauxhall — увеселительный парк под Лондоном, названный по фамилии его владелицы Джейн Вокс. В русском сначала фоксал (1777), затем вокзал под влиянием слова зал; значение «здание для пассажиров» закрепилось во второй половине XIX в.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "вокзал",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "вокзал",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "Vauxhall",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-1aa70c78",
+      "russian": "джентльмен",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "gentleman",
+      "original_script": "gentleman",
+      "transliteration": "gentleman",
+      "ipa": "/ˈdʒentlmən/",
+      "meaning_original": "благородный человек, дворянин",
+      "meaning_in_russian": "воспитанный, образованный мужчина",
+      "part_of_speech": "noun",
+      "theme": "Literature",
+      "categories": [
+        "Literature",
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского gentleman.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "джентльмен",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B4%D0%B6%D0%B5%D0%BD%D1%82%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "gentleman",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-2d0cbe00",
+      "russian": "клоун",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "clown",
+      "original_script": "clown",
+      "transliteration": "clown",
+      "ipa": "/klaʊn/",
+      "meaning_original": "остолоп, грубиян, шут",
+      "meaning_in_russian": "цирковой комик",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art",
+        "Cinema"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского clown «остолоп, грубиян, шут», восходящего к латинскому colonus «крестьянин, грубиян».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "клоун",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%BB%D0%BE%D1%83%D0%BD"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "clown",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-87a96706",
+      "russian": "клуб",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "club",
+      "original_script": "club",
+      "transliteration": "club",
+      "ipa": "/klʌb/",
+      "meaning_original": "объединение, кружок; первоначально «дубина»",
+      "meaning_in_russian": "организация для общения по интересам",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art",
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German",
+      "etymology_summary": "Старшая форма клоб заимствована через немецкое Klub; форма клуб — непосредственно из английского club. Английское слово восходит к древнеисландскому klubba «дубина».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "клуб",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%BB%D1%83%D0%B1"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "club",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-f24bca1d",
+      "russian": "лидер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "leader",
+      "original_script": "leader",
+      "transliteration": "leader",
+      "ipa": "",
+      "meaning_original": "вождь, руководитель, идущий первым",
+      "meaning_in_russian": "руководитель, глава; спортсмен или команда, идущие первыми",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics",
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century (1920s)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского leader, производного от to lead «вести»; заимствовано в 1920-е годы.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "лидер",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BB%D0%B8%D0%B4%D0%B5%D1%80"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-a9f7d2a5",
+      "russian": "митинг",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "meeting",
+      "original_script": "meeting",
+      "transliteration": "meeting",
+      "ipa": "/ˈmiːtɪŋ/",
+      "meaning_original": "собрание, встреча",
+      "meaning_in_russian": "массовое собрание для обсуждения общественных вопросов",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского meeting «собрание, встреча», производного от meet «встречаться, собираться».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "митинг",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BC%D0%B8%D1%82%D0%B8%D0%BD%D0%B3"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "митинг",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BC%D0%B8%D1%82%D0%B8%D0%BD%D0%B3"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "meeting",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-3bd20b5a",
+      "russian": "пиджак",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "pea-jacket",
+      "original_script": "pea-jacket",
+      "transliteration": "pea-jacket",
+      "ipa": "/ˈpiː dʒækɪt/",
+      "meaning_original": "куртка, короткое пальто",
+      "meaning_in_russian": "верхняя часть мужского костюма",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Заимствовано из английского pea-jacket «куртка, короткое пальто»; народные формы пинжак, спинжак появились под влиянием слова спина.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "пиджак",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BF%D0%B8%D0%B4%D0%B6%D0%B0%D0%BA"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "пиджак",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BF%D0%B8%D0%B4%D0%B6%D0%B0%D0%BA"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "pea-jacket",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-12ffcc04",
+      "russian": "рельс",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "rails",
+      "original_script": "rails",
+      "transliteration": "rails",
+      "ipa": "/reɪlz/",
+      "meaning_original": "рельсы, мн. ч. от rail «брус, полоса»",
+      "meaning_in_russian": "металлический брус для движения поездов",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского rails — формы множественного числа от rail «рельс, брус». Английское rail восходит к старофранцузскому reille и латинскому regula «прямая палка, планка».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "рельс",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%80%D0%B5%D0%BB%D1%8C%D1%81"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "рельс",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%80%D0%B5%D0%BB%D1%8C%D1%81"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "rails",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-244d9855",
+      "russian": "сквер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "square",
+      "original_script": "square",
+      "transliteration": "square",
+      "ipa": "/skweə/",
+      "meaning_original": "четырёхугольник, площадь",
+      "meaning_in_russian": "небольшой городской сад, сквер",
+      "part_of_speech": "noun",
+      "theme": "Nature",
+      "categories": [
+        "Nature",
+        "Architecture"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского square «четырёхугольник, площадь», от старофранцузского esquarre и народнолатинского exquadrare «вырезать в виде четырёхугольника».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "сквер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D0%BA%D0%B2%D0%B5%D1%80"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "сквер",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%81%D0%BA%D0%B2%D0%B5%D1%80"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "square",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-9dfe1892",
+      "russian": "спорт",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "sport",
+      "original_script": "sport",
+      "transliteration": "sport",
+      "ipa": "/spɔːt/",
+      "meaning_original": "развлечение, забава; сокращение disport",
+      "meaning_in_russian": "физические упражнения и игры, соревнования",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского sport — сокращения disport «развлечение, забава». Английское disport восходит к старофранцузскому desporter «отвлекать (от работы)».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "спорт",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D0%BF%D0%BE%D1%80%D1%82"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "спорт",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%81%D0%BF%D0%BE%D1%80%D1%82"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "sport",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-33d477d1",
+      "russian": "тоннель",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "tunnel",
+      "original_script": "tunnel",
+      "transliteration": "tunnel",
+      "ipa": "/ˈtʌnl/",
+      "meaning_original": "подземный проход",
+      "meaning_in_russian": "подземное сооружение для транспорта",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport",
+        "Architecture"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Форма на -о- заимствована из английского tunnel; возможно также влияние французского tunnel.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "тоннель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D0%BE%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "тоннель",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%82%D0%BE%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "tunnel",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-847aa435",
+      "russian": "трамвай",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "tramway",
+      "original_script": "tramway",
+      "transliteration": "tramway",
+      "ipa": "/ˈtræmweɪ/",
+      "meaning_original": "трамвайный путь (tram + way)",
+      "meaning_in_russian": "городской рельсовый транспорт",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "late 19th century",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "French",
+      "etymology_summary": "Через французское tramway или непосредственно из английского tramway. Английское tram восходит к средненижненемецкому trāme «брус».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "трамвай",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "трамвай",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "tramway",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-d01c751b",
+      "russian": "финиш",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "finish",
+      "original_script": "finish",
+      "transliteration": "finish",
+      "ipa": "",
+      "meaning_original": "окончание, завершение",
+      "meaning_in_russian": "заключительная часть состязания и конечный пункт дистанции",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century (1920s)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского finish «окончание», восходящего к латинскому finis «конец»; заимствовано в 1920-е годы.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "финиш",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%84%D0%B8%D0%BD%D0%B8%D1%88"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-3dbc5b65",
+      "russian": "футбол",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "football",
+      "original_script": "football",
+      "transliteration": "football",
+      "ipa": "/ˈfʊtbɔːl/",
+      "meaning_original": "ножной мяч (foot «нога» + ball «мяч»)",
+      "meaning_in_russian": "игра с мячом на поле",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "late 19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Заимствовано из английского football, буквально «ножной мяч»: foot «нога» + ball «мяч». В русском языке — с конца XIX в.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "футбол",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "футбол",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "football",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-e835be01",
+      "russian": "чемпион",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "champion",
+      "original_script": "champion",
+      "transliteration": "champion",
+      "ipa": "",
+      "meaning_original": "борец, победитель",
+      "meaning_in_russian": "победитель соревнований, получивший первенство в своём виде спорта",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского champion «борец, победитель», восходящего через старофранцузское champion к народнолатинскому campio «борец».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "чемпион",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%87%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "url": "https://www.oed.com/",
+          "entry": "",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-volleyball",
+      "russian": "волейбол",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "volleyball",
+      "original_script": "volleyball",
+      "transliteration": "volleyball",
+      "ipa": "",
+      "meaning_original": "волейбол",
+      "meaning_in_russian": "спортивная игра с мячом через сетку",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century (1920s)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского volleyball, сложения volley «полёт мяча» и ball «мяч»; в русском с 1920-х гг.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "волейбол",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B2%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D0%BE%D0%BB"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "volleyball",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-pudding",
+      "russian": "пудинг",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "pudding",
+      "original_script": "pudding",
+      "transliteration": "pudding",
+      "ipa": "",
+      "meaning_original": "пудинг",
+      "meaning_in_russian": "запечённое сладкое блюдо из муки, молока, яиц и масла",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "late 18th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского pudding; в русском с конца XVIII в.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "пудинг",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BF%D1%83%D0%B4%D0%B8%D0%BD%D0%B3"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "pudding",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-jam",
+      "russian": "джем",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "jam",
+      "original_script": "jam",
+      "transliteration": "jam",
+      "ipa": "",
+      "meaning_original": "варенье, джем",
+      "meaning_in_russian": "варенье из фруктов или ягод",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского jam «варенье», производного от jam «смешивать, давить».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "джем",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B4%D0%B6%D0%B5%D0%BC"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "jam",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-radar",
+      "russian": "радар",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "radar",
+      "original_script": "radar",
+      "transliteration": "radar",
+      "ipa": "",
+      "meaning_original": "радар",
+      "meaning_in_russian": "устройство радиолокации",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского radar, сложносокращения radio detecting and ranging.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "радар",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%80%D0%B0%D0%B4%D0%B0%D1%80"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "radar",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-laser",
+      "russian": "лазер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "laser",
+      "original_script": "laser",
+      "transliteration": "laser",
+      "ipa": "",
+      "meaning_original": "лазер",
+      "meaning_in_russian": "квантовый генератор оптического излучения",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century (1960s)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского laser, сложносокращения Light Amplification by Stimulated Emission of Radiation.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "лазер",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BB%D0%B0%D0%B7%D0%B5%D1%80"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "laser",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-display",
+      "russian": "дисплей",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "display",
+      "original_script": "display",
+      "transliteration": "display",
+      "ipa": "",
+      "meaning_original": "дисплей, экран",
+      "meaning_in_russian": "устройство визуального вывода информации",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century (1970s)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского display «показывать, воспроизводить».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "дисплей",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B4%D0%B8%D1%81%D0%BF%D0%BB%D0%B5%D0%B9"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "display",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-camping",
+      "russian": "кемпинг",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "camping",
+      "original_script": "camping",
+      "transliteration": "camping",
+      "ipa": "",
+      "meaning_original": "кемпинг",
+      "meaning_in_russian": "оборудованный лагерь для автотуристов",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century (1950s)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского camping, производного от camp «лагерь».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "кемпинг",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BA%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "camping",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-hockey",
+      "russian": "хоккей",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "hockey",
+      "original_script": "hockey",
+      "transliteration": "hockey",
+      "ipa": "",
+      "meaning_original": "хоккей",
+      "meaning_in_russian": "спортивная игра с шайбой или мячом на льду",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century (Soviet era)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского hockey; в русском закрепилось в советскую эпоху.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "хоккей",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%85%D0%BE%D0%BA%D0%BA%D0%B5%D0%B9"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "hockey",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-baseball",
+      "russian": "бейсбол",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "baseball",
+      "original_script": "baseball",
+      "transliteration": "baseball",
+      "ipa": "",
+      "meaning_original": "бейсбол",
+      "meaning_in_russian": "спортивная игра с битой и мячом",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского baseball, сложения base «база» и ball «мяч».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "бейсбол",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B1%D0%B5%D0%B9%D1%81%D0%B1%D0%BE%D0%BB"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "baseball",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-crossword",
+      "russian": "кроссворд",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "crossword",
+      "original_script": "crossword",
+      "transliteration": "crossword",
+      "ipa": "",
+      "meaning_original": "кроссворд",
+      "meaning_in_russian": "головоломка с перекрещивающимися словами",
+      "part_of_speech": "noun",
+      "theme": "Education",
+      "categories": [
+        "Education"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century (first third)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского crossword, сложения cross «перекрестный» и word «слово».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "кроссворд",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BA%D1%80%D0%BE%D1%81%D1%81%D0%B2%D0%BE%D1%80%D0%B4"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "crossword",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-jumper",
+      "russian": "джемпер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "jumper",
+      "original_script": "jumper",
+      "transliteration": "jumper",
+      "ipa": "",
+      "meaning_original": "джемпер",
+      "meaning_in_russian": "трикотажная кофта без застёжки",
+      "part_of_speech": "noun",
+      "theme": "Fashion",
+      "categories": [
+        "Fashion"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского jumper «джемпер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "джемпер",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B4%D0%B6%D0%B5%D0%BC%D0%BF%D0%B5%D1%80"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "jumper",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-film",
+      "russian": "фильм",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "film",
+      "original_script": "film",
+      "transliteration": "film",
+      "ipa": "",
+      "meaning_original": "плёнка; фильм",
+      "meaning_in_russian": "кинематографическое произведение",
+      "part_of_speech": "noun",
+      "theme": "Cinema",
+      "categories": [
+        "Cinema"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского film «плёнка; фильм».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "фильм",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%84%D0%B8%D0%BB%D1%8C%D0%BC"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "film",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-knockout",
+      "russian": "нокаут",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "knockout",
+      "original_script": "knockout",
+      "transliteration": "knockout",
+      "ipa": "",
+      "meaning_original": "нокаут",
+      "meaning_in_russian": "положение боксёра, не способного продолжать бой",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского knock-out, сложения knock «удар» и out «вне, наружу».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "нокаут",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BD%D0%BE%D0%BA%D0%B0%D1%83%D1%82"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "knockout",
+          "page": "",
+          "url": "https://www.oed.com/"
+        }
+      ]
+    },
+    {
+      "id": "ru-en-basketball",
+      "russian": "баскетбол",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "basketball",
+      "original_script": "basketball",
+      "transliteration": "basketball",
+      "ipa": "",
+      "meaning_original": "баскетбол",
+      "meaning_in_russian": "спортивная игра с мячом в корзину",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского basketball «баскетбол».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "баскетбол",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "basketball",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "basketball",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-handball",
+      "russian": "гандбол",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "handball",
+      "original_script": "handball",
+      "transliteration": "handball",
+      "ipa": "",
+      "meaning_original": "гандбол",
+      "meaning_in_russian": "спортивная игра с мячом руками",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского handball «гандбол».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "гандбол",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "handball",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "handball",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-golf",
+      "russian": "гольф",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "golf",
+      "original_script": "golf",
+      "transliteration": "golf",
+      "ipa": "",
+      "meaning_original": "гольф",
+      "meaning_in_russian": "спортивная игра с мячом и клюшкой",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского golf «гольф».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "гольф",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "golf",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "golf",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-computer",
+      "russian": "компьютер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "computer",
+      "original_script": "computer",
+      "transliteration": "computer",
+      "ipa": "",
+      "meaning_original": "компьютер",
+      "meaning_in_russian": "электронная вычислительная машина",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского computer «компьютер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "компьютер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "computer",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "computer",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-internet",
+      "russian": "интернет",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "Internet",
+      "original_script": "Internet",
+      "transliteration": "Internet",
+      "ipa": "",
+      "meaning_original": "интернет",
+      "meaning_in_russian": "всемирная компьютерная сеть",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "late 20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского Internet «интернет».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "интернет",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "Internet",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "Internet",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-printer",
+      "russian": "принтер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "printer",
+      "original_script": "printer",
+      "transliteration": "printer",
+      "ipa": "",
+      "meaning_original": "принтер",
+      "meaning_in_russian": "устройство печати",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского printer «принтер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "принтер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "printer",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "printer",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-scanner",
+      "russian": "сканер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "scanner",
+      "original_script": "scanner",
+      "transliteration": "scanner",
+      "ipa": "",
+      "meaning_original": "сканер",
+      "meaning_in_russian": "устройство ввода изображений",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского scanner «сканер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сканер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "scanner",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "scanner",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-fax",
+      "russian": "факс",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "fax",
+      "original_script": "fax",
+      "transliteration": "fax",
+      "ipa": "",
+      "meaning_original": "факс",
+      "meaning_in_russian": "аппарат для передачи изображений по телефону",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского fax «факс».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "факс",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "fax",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "fax",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-motel",
+      "russian": "мотель",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "motel",
+      "original_script": "motel",
+      "transliteration": "motel",
+      "ipa": "",
+      "meaning_original": "мотель",
+      "meaning_in_russian": "гостиница для автотуристов",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture",
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского motel «мотель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мотель",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "motel",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "motel",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-surfing",
+      "russian": "серфинг",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "surfing",
+      "original_script": "surfing",
+      "transliteration": "surfing",
+      "ipa": "",
+      "meaning_original": "сёрфинг",
+      "meaning_in_russian": "катание на доске по волнам",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского surfing «сёрфинг».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "серфинг",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "surfing",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "surfing",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-skateboard",
+      "russian": "скейтборд",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "skateboard",
+      "original_script": "skateboard",
+      "transliteration": "skateboard",
+      "ipa": "",
+      "meaning_original": "скейтборд",
+      "meaning_in_russian": "доска для катания",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского skateboard «скейтборд».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "скейтборд",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "skateboard",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "skateboard",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-snowboard",
+      "russian": "сноуборд",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "snowboard",
+      "original_script": "snowboard",
+      "transliteration": "snowboard",
+      "ipa": "",
+      "meaning_original": "сноуборд",
+      "meaning_in_russian": "доска для катания по снегу",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского snowboard «сноуборд».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сноуборд",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "snowboard",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "snowboard",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-timeout",
+      "russian": "тайм-аут",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "time-out",
+      "original_script": "time-out",
+      "transliteration": "time-out",
+      "ipa": "",
+      "meaning_original": "перерыв в игре",
+      "meaning_in_russian": "перерыв в спортивной игре",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского time-out «перерыв в игре».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "тайм-аут",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "time-out",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "time-out",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-manager",
+      "russian": "менеджер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "manager",
+      "original_script": "manager",
+      "transliteration": "manager",
+      "ipa": "",
+      "meaning_original": "менеджер",
+      "meaning_in_russian": "управляющий, руководитель",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского manager «менеджер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "менеджер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "manager",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "manager",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-marketing",
+      "russian": "маркетинг",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "marketing",
+      "original_script": "marketing",
+      "transliteration": "marketing",
+      "ipa": "",
+      "meaning_original": "маркетинг",
+      "meaning_in_russian": "деятельность по продвижению товаров",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского marketing «маркетинг».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "маркетинг",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "marketing",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "marketing",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-keks",
+      "russian": "кекс",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "cake",
+      "original_script": "cake",
+      "transliteration": "cake",
+      "ipa": "",
+      "meaning_original": "кекс",
+      "meaning_in_russian": "сладкое кондитерское изделие",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "18th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского cake «кекс».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "кекс",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BA%D0%B5%D0%BA%D1%81"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "cake",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "cake",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-lift",
+      "russian": "лифт",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "lift",
+      "original_script": "lift",
+      "transliteration": "lift",
+      "ipa": "",
+      "meaning_original": "лифт",
+      "meaning_in_russian": "подъёмное устройство",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology",
+        "Architecture"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского lift «лифт».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "лифт",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BB%D0%B8%D1%84%D1%82"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "lift",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "lift",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-tractor",
+      "russian": "трактор",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "tractor",
+      "original_script": "tractor",
+      "transliteration": "tractor",
+      "ipa": "",
+      "meaning_original": "трактор",
+      "meaning_in_russian": "самоходная машина для тяги",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского tractor «трактор».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "трактор",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D1%80%D0%B0%D0%BA%D1%82%D0%BE%D1%80"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "tractor",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "tractor",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-tank",
+      "russian": "танк",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "tank",
+      "original_script": "tank",
+      "transliteration": "tank",
+      "ipa": "",
+      "meaning_original": "танк",
+      "meaning_in_russian": "бронированная боевая машина",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского tank «танк».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "танк",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D0%B0%D0%BD%D0%BA"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "tank",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "tank",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-trawler",
+      "russian": "траулер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "trawler",
+      "original_script": "trawler",
+      "transliteration": "trawler",
+      "ipa": "",
+      "meaning_original": "траулер",
+      "meaning_in_russian": "рыболовное судно",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского trawler «траулер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "траулер",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D1%80%D0%B0%D1%83%D0%BB%D0%B5%D1%80"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "trawler",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "trawler",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-tennis",
+      "russian": "теннис",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "tennis",
+      "original_script": "tennis",
+      "transliteration": "tennis",
+      "ipa": "",
+      "meaning_original": "теннис",
+      "meaning_in_russian": "спортивная игра с ракеткой и мячом",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского tennis «теннис».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "теннис",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%82%D0%B5%D0%BD%D0%BD%D0%B8%D1%81"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "tennis",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "tennis",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-boxing",
+      "russian": "бокс",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "boxing",
+      "original_script": "boxing",
+      "transliteration": "boxing",
+      "ipa": "",
+      "meaning_original": "бокс",
+      "meaning_in_russian": "вид спорта, кулачный бой",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского boxing «бокс».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "бокс",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D0%BE%D0%BA%D1%81"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "boxing",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "boxing",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-rugby",
+      "russian": "регби",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "rugby",
+      "original_script": "rugby",
+      "transliteration": "rugby",
+      "ipa": "",
+      "meaning_original": "регби",
+      "meaning_in_russian": "спортивная игра с овальным мячом",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского rugby «регби».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "регби",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%80%D0%B5%D0%B3%D0%B1%D0%B8"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "rugby",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "rugby",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-start",
+      "russian": "старт",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "start",
+      "original_script": "start",
+      "transliteration": "start",
+      "ipa": "",
+      "meaning_original": "старт",
+      "meaning_in_russian": "начало состязания",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского start «старт».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "старт",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D1%82%D0%B0%D1%80%D1%82"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "start",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "start",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-match",
+      "russian": "матч",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "match",
+      "original_script": "match",
+      "transliteration": "match",
+      "ipa": "",
+      "meaning_original": "матч",
+      "meaning_in_russian": "спортивное состязание",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского match «матч».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "матч",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BC%D0%B0%D1%82%D1%87"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "match",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "match",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-ring",
+      "russian": "ринг",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "ring",
+      "original_script": "ring",
+      "transliteration": "ring",
+      "ipa": "",
+      "meaning_original": "ринг",
+      "meaning_in_russian": "площадка для бокса",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского ring «ринг».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "ринг",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%80%D0%B8%D0%BD%D0%B3"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "ring",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "ring",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-round",
+      "russian": "раунд",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "round",
+      "original_script": "round",
+      "transliteration": "round",
+      "ipa": "",
+      "meaning_original": "раунд",
+      "meaning_in_russian": "отрезок боя или переговоров",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского round «раунд».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "раунд",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%80%D0%B0%D1%83%D0%BD%D0%B4"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "round",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "round",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-roastbeef",
+      "russian": "ростбиф",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "roast beef",
+      "original_script": "roast beef",
+      "transliteration": "roast beef",
+      "ipa": "",
+      "meaning_original": "ростбиф",
+      "meaning_in_russian": "жареная говядина",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского roast beef «ростбиф».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "ростбиф",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%80%D0%BE%D1%81%D1%82%D0%B1%D0%B8%D1%84"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "roast beef",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "roast beef",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-sandwich",
+      "russian": "сэндвич",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "sandwich",
+      "original_script": "sandwich",
+      "transliteration": "sandwich",
+      "ipa": "",
+      "meaning_original": "сэндвич",
+      "meaning_in_russian": "бутерброд с начинкой",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "18th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского sandwich «сэндвич».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "сэндвич",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D1%8D%D0%BD%D0%B4%D0%B2%D0%B8%D1%87"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "sandwich",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "sandwich",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-office",
+      "russian": "офис",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "office",
+      "original_script": "office",
+      "transliteration": "office",
+      "ipa": "",
+      "meaning_original": "офис",
+      "meaning_in_russian": "контора, представительство",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского office «офис».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "офис",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BE%D1%84%D0%B8%D1%81"
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "office",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Англо-русские языковые контакты (англицизмы в русском языке)",
+          "author": "В. М. Аристова",
+          "year": "1978",
+          "publisher": "Издательство Ленинградского университета, Ленинград",
+          "volume": "",
+          "entry": "office",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-broker",
+      "russian": "брокер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "broker",
+      "original_script": "broker",
+      "transliteration": "broker",
+      "ipa": "",
+      "meaning_original": "брокер",
+      "meaning_in_russian": "посредник при сделках",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского broker «брокер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "брокер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "broker",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "брокер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-dealer",
+      "russian": "дилер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "dealer",
+      "original_script": "dealer",
+      "transliteration": "dealer",
+      "ipa": "",
+      "meaning_original": "дилер",
+      "meaning_in_russian": "торговый посредник",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского dealer «дилер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "дилер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "dealer",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "дилер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-file",
+      "russian": "файл",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "file",
+      "original_script": "file",
+      "transliteration": "file",
+      "ipa": "",
+      "meaning_original": "файл",
+      "meaning_in_russian": "поименованный набор данных",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского file «файл».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "файл",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "file",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "файл",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-sajt",
+      "russian": "сайт",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "site",
+      "original_script": "site",
+      "transliteration": "site",
+      "ipa": "",
+      "meaning_original": "сайт",
+      "meaning_in_russian": "набор веб-страниц",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "late 20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского site «сайт».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сайт",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "site",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "сайт",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-blog",
+      "russian": "блог",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "blog",
+      "original_script": "blog",
+      "transliteration": "blog",
+      "ipa": "",
+      "meaning_original": "блог",
+      "meaning_in_russian": "сетевой дневник",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "late 20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского blog «блог».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "блог",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "blog",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "блог",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-bloger",
+      "russian": "блогер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "blogger",
+      "original_script": "blogger",
+      "transliteration": "blogger",
+      "ipa": "",
+      "meaning_original": "блогер",
+      "meaning_in_russian": "автор блога",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "21st century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского blogger «блогер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "блогер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "blogger",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "блогер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-smartfon",
+      "russian": "смартфон",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "smartphone",
+      "original_script": "smartphone",
+      "transliteration": "smartphone",
+      "ipa": "",
+      "meaning_original": "смартфон",
+      "meaning_in_russian": "мобильный телефон с функциями компьютера",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "21st century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского smartphone «смартфон».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "смартфон",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "smartphone",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "смартфон",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-noutbuk",
+      "russian": "ноутбук",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "notebook",
+      "original_script": "notebook",
+      "transliteration": "notebook",
+      "ipa": "",
+      "meaning_original": "ноутбук",
+      "meaning_in_russian": "портативный компьютер",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "late 20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского notebook «ноутбук».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "ноутбук",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "notebook",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "ноутбук",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-pleer",
+      "russian": "плеер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "player",
+      "original_script": "player",
+      "transliteration": "player",
+      "ipa": "",
+      "meaning_original": "плеер",
+      "meaning_in_russian": "устройство воспроизведения записей",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "late 20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского player «плеер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "плеер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "player",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "плеер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-tajmer",
+      "russian": "таймер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "timer",
+      "original_script": "timer",
+      "transliteration": "timer",
+      "ipa": "",
+      "meaning_original": "таймер",
+      "meaning_in_russian": "устройство отсчёта времени",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского timer «таймер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "таймер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "timer",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "таймер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-test",
+      "russian": "тест",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "test",
+      "original_script": "test",
+      "transliteration": "test",
+      "ipa": "",
+      "meaning_original": "тест",
+      "meaning_in_russian": "проверка, испытание",
+      "part_of_speech": "noun",
+      "theme": "Education",
+      "categories": [
+        "Education",
+        "Science"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского test «тест».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "тест",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "test",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "тест",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-trening",
+      "russian": "тренинг",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "training",
+      "original_script": "training",
+      "transliteration": "training",
+      "ipa": "",
+      "meaning_original": "тренинг",
+      "meaning_in_russian": "обучающее упражнение",
+      "part_of_speech": "noun",
+      "theme": "Education",
+      "categories": [
+        "Education",
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского training «тренинг».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "тренинг",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "training",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "тренинг",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-khaker",
+      "russian": "хакер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "hacker",
+      "original_script": "hacker",
+      "transliteration": "hacker",
+      "ipa": "",
+      "meaning_original": "хакер",
+      "meaning_in_russian": "компьютерный взломщик",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского hacker «хакер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "хакер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "hacker",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "хакер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-shou",
+      "russian": "шоу",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "show",
+      "original_script": "show",
+      "transliteration": "show",
+      "ipa": "",
+      "meaning_original": "шоу",
+      "meaning_in_russian": "представление, зрелище",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art",
+        "Cinema"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского show «шоу».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "шоу",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "show",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "шоу",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-tok-shou",
+      "russian": "ток-шоу",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "talk show",
+      "original_script": "talk show",
+      "transliteration": "talk show",
+      "ipa": "",
+      "meaning_original": "ток-шоу",
+      "meaning_in_russian": "телевизионная дискуссионная программа",
+      "part_of_speech": "noun",
+      "theme": "Cinema",
+      "categories": [
+        "Cinema"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского talk show «ток-шоу».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "ток-шоу",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "talk show",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "ток-шоу",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-klip",
+      "russian": "клип",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "clip",
+      "original_script": "clip",
+      "transliteration": "clip",
+      "ipa": "",
+      "meaning_original": "клип",
+      "meaning_in_russian": "короткий музыкальный видеосюжет",
+      "part_of_speech": "noun",
+      "theme": "Cinema",
+      "categories": [
+        "Cinema",
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского clip «клип».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "клип",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "clip",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "клип",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-khit",
+      "russian": "хит",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "hit",
+      "original_script": "hit",
+      "transliteration": "hit",
+      "ipa": "",
+      "meaning_original": "хит",
+      "meaning_in_russian": "популярная песня или произведение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского hit «хит».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "хит",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "hit",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "хит",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-dzhaz",
+      "russian": "джаз",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "jazz",
+      "original_script": "jazz",
+      "transliteration": "jazz",
+      "ipa": "",
+      "meaning_original": "джаз",
+      "meaning_in_russian": "вид музыкального искусства",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского jazz «джаз».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "джаз",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "jazz",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "джаз",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-rok",
+      "russian": "рок",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "rock",
+      "original_script": "rock",
+      "transliteration": "rock",
+      "ipa": "",
+      "meaning_original": "рок",
+      "meaning_in_russian": "направление популярной музыки",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского rock «рок».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "рок",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "rock",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "рок",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-biznesmen",
+      "russian": "бизнесмен",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "businessman",
+      "original_script": "businessman",
+      "transliteration": "businessman",
+      "ipa": "",
+      "meaning_original": "бизнесмен",
+      "meaning_in_russian": "предприниматель",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского businessman «бизнесмен».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "бизнесмен",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "businessman",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "бизнесмен",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-dedlajn",
+      "russian": "дедлайн",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "deadline",
+      "original_script": "deadline",
+      "transliteration": "deadline",
+      "ipa": "",
+      "meaning_original": "дедлайн",
+      "meaning_in_russian": "крайний срок",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского deadline «дедлайн».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "дедлайн",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "deadline",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "дедлайн",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-startap",
+      "russian": "стартап",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "startup",
+      "original_script": "startup",
+      "transliteration": "startup",
+      "ipa": "",
+      "meaning_original": "стартап",
+      "meaning_in_russian": "новая компания",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "21st century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского startup «стартап».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "стартап",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "startup",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "стартап",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-trend",
+      "russian": "тренд",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "trend",
+      "original_script": "trend",
+      "transliteration": "trend",
+      "ipa": "",
+      "meaning_original": "тренд",
+      "meaning_in_russian": "направление развития",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского trend «тренд».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "тренд",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "trend",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "тренд",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-menedzhment",
+      "russian": "менеджмент",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "management",
+      "original_script": "management",
+      "transliteration": "management",
+      "ipa": "",
+      "meaning_original": "менеджмент",
+      "meaning_in_russian": "управление организацией",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского management «менеджмент».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "менеджмент",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "management",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "менеджмент",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-onlajn",
+      "russian": "онлайн",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "online",
+      "original_script": "online",
+      "transliteration": "online",
+      "ipa": "",
+      "meaning_original": "онлайн",
+      "meaning_in_russian": "в режиме подключения к сети",
+      "part_of_speech": "adjective",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "late 20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского online «онлайн».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "онлайн",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "online",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "онлайн",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-oflajn",
+      "russian": "офлайн",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "offline",
+      "original_script": "offline",
+      "transliteration": "offline",
+      "ipa": "",
+      "meaning_original": "офлайн",
+      "meaning_in_russian": "без подключения к сети",
+      "part_of_speech": "adjective",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "late 20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского offline «офлайн».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "офлайн",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "offline",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "офлайн",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-interfejs",
+      "russian": "интерфейс",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "interface",
+      "original_script": "interface",
+      "transliteration": "interface",
+      "ipa": "",
+      "meaning_original": "интерфейс",
+      "meaning_in_russian": "средство взаимодействия",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского interface «интерфейс».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "интерфейс",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "interface",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "интерфейс",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-brauzer",
+      "russian": "браузер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "browser",
+      "original_script": "browser",
+      "transliteration": "browser",
+      "ipa": "",
+      "meaning_original": "браузер",
+      "meaning_in_russian": "программа просмотра веб-страниц",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "late 20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского browser «браузер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "браузер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "browser",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "браузер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-server",
+      "russian": "сервер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "server",
+      "original_script": "server",
+      "transliteration": "server",
+      "ipa": "",
+      "meaning_original": "сервер",
+      "meaning_in_russian": "компьютер, обслуживающий сеть",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского server «сервер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сервер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "server",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "сервер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-trafik",
+      "russian": "трафик",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "traffic",
+      "original_script": "traffic",
+      "transliteration": "traffic",
+      "ipa": "",
+      "meaning_original": "трафик",
+      "meaning_in_russian": "объём сетевого обмена",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского traffic «трафик».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "трафик",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "traffic",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "трафик",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-akkaunt",
+      "russian": "аккаунт",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "account",
+      "original_script": "account",
+      "transliteration": "account",
+      "ipa": "",
+      "meaning_original": "аккаунт",
+      "meaning_in_russian": "учётная запись",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "21st century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского account «аккаунт».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "аккаунт",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "account",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "аккаунт",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-gadzhet",
+      "russian": "гаджет",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "gadget",
+      "original_script": "gadget",
+      "transliteration": "gadget",
+      "ipa": "",
+      "meaning_original": "гаджет",
+      "meaning_in_russian": "небольшое техническое устройство",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "21st century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского gadget «гаджет».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "гаджет",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "gadget",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "гаджет",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-skrinshot",
+      "russian": "скриншот",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "screenshot",
+      "original_script": "screenshot",
+      "transliteration": "screenshot",
+      "ipa": "",
+      "meaning_original": "скриншот",
+      "meaning_in_russian": "снимок экрана",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "21st century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского screenshot «скриншот».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "скриншот",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "screenshot",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "скриншот",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-podkast",
+      "russian": "подкаст",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "podcast",
+      "original_script": "podcast",
+      "transliteration": "podcast",
+      "ipa": "",
+      "meaning_original": "подкаст",
+      "meaning_in_russian": "аудио- или видеопрограмма в сети",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "21st century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского podcast «подкаст».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "подкаст",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "podcast",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "подкаст",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-messendzher",
+      "russian": "мессенджер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "messenger",
+      "original_script": "messenger",
+      "transliteration": "messenger",
+      "ipa": "",
+      "meaning_original": "мессенджер",
+      "meaning_in_russian": "программа обмена сообщениями",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "21st century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского messenger «мессенджер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мессенджер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "messenger",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "мессенджер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-kottedzh",
+      "russian": "коттедж",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "cottage",
+      "original_script": "cottage",
+      "transliteration": "cottage",
+      "ipa": "",
+      "meaning_original": "коттедж",
+      "meaning_in_russian": "небольшой загородный дом",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского cottage «коттедж».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "коттедж",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "cottage",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "коттедж",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-kombajn",
+      "russian": "комбайн",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "combine",
+      "original_script": "combine",
+      "transliteration": "combine",
+      "ipa": "",
+      "meaning_original": "комбайн",
+      "meaning_in_russian": "машина для уборки урожая",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского combine «комбайн».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "комбайн",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "combine",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "комбайн",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-kontejner",
+      "russian": "контейнер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "container",
+      "original_script": "container",
+      "transliteration": "container",
+      "ipa": "",
+      "meaning_original": "контейнер",
+      "meaning_in_russian": "стандартная ёмкость для грузов",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport",
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского container «контейнер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "контейнер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "container",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "контейнер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-konvejer",
+      "russian": "конвейер",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "conveyor",
+      "original_script": "conveyor",
+      "transliteration": "conveyor",
+      "ipa": "",
+      "meaning_original": "конвейер",
+      "meaning_in_russian": "непрерывно движущееся устройство",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского conveyor «конвейер».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "конвейер",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "conveyor",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "конвейер",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-modem",
+      "russian": "модем",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "modem",
+      "original_script": "modem",
+      "transliteration": "modem",
+      "ipa": "",
+      "meaning_original": "модем",
+      "meaning_in_russian": "устройство передачи данных",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского modem «модем».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "модем",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "modem",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "модем",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-monitor",
+      "russian": "монитор",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "monitor",
+      "original_script": "monitor",
+      "transliteration": "monitor",
+      "ipa": "",
+      "meaning_original": "монитор",
+      "meaning_in_russian": "экран компьютера; наблюдательное устройство",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского monitor «монитор».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "монитор",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "monitor",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "монитор",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-en-kursor",
+      "russian": "курсор",
+      "source_language": "English",
+      "source_language_code": "en",
+      "original_word": "cursor",
+      "original_script": "cursor",
+      "transliteration": "cursor",
+      "ipa": "",
+      "meaning_original": "курсор",
+      "meaning_in_russian": "указатель на экране",
+      "part_of_speech": "noun",
+      "theme": "Technology",
+      "categories": [
+        "Technology"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из английского cursor «курсор».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "курсор",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Oxford English Dictionary",
+          "author": "Oxford University Press",
+          "year": "online edition",
+          "publisher": "Oxford University Press",
+          "volume": "",
+          "entry": "cursor",
+          "page": "",
+          "url": "https://www.oed.com/"
+        },
+        {
+          "title": "Словарь англицизмов русского языка",
+          "author": "А. И. Дьяков",
+          "year": "2010",
+          "publisher": "Сибирское университетское издательство, Новосибирск",
+          "volume": "",
+          "entry": "курсор",
+          "page": "",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}

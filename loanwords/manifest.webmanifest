@@ -1,0 +1,28 @@
+{
+  "name": "Guess the Loanword — COSYgames",
+  "short_name": "Loanword",
+  "description": "Play solo or pass the device: a native host reads the Russian word, the table guesses its source, and every card opens the documented etymology and its scholarly sources.",
+  "id": "/COSYgames/loanwords/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fdfaf5",
+  "theme_color": "#0abbb5",
+  "lang": "en",
+  "categories": ["education", "games"],
+  "icons": [
+    {
+      "src": "../shared/images/cosylanguages-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../shared/images/cosygames-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

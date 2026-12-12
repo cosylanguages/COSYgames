@@ -1,0 +1,12 @@
+{
+  "id": "russian-bashkir",
+  "title": "Russian ← Bashkir",
+  "native_code": "ru",
+  "native_language": "Russian",
+  "source_code": "ba",
+  "source_language": "Bashkir",
+  "status": "awaiting-verification",
+  "entry_count": 0,
+  "last_reviewed": "2026-12-12",
+  "note": "Bashkir forms are cited in Turkic comparanda, but no Russian word has yet been shown to be borrowed specifically from Bashkir rather than from another Turkic variety. The pair stays closed until that is documented."
+}

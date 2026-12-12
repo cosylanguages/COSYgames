@@ -100,6 +100,10 @@ test('translations integrity and pipeline tests', async (t) => {
   await t.test('c. No English string identical in two game files unless allow-listed', () => {
     const allowList = [
       // Format: { string: "...", reason: "One-line explanation..." }
+      { string: 'Score', reason: 'Generic quiz label reused by the shared strings and the loanword score display.' },
+      { string: 'Next', reason: 'Universal navigation label shared by every quiz flow.' },
+      { string: 'Mode', reason: 'Universal setup label shared by the game shell.' },
+      { string: 'Category', reason: 'Universal taxonomy label shared by the game shell.' },
     ];
 
     const enMap = {}; // en -> [{ gameId, key }]

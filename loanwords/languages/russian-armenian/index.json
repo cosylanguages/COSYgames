@@ -1,0 +1,11 @@
+{
+  "id": "russian-armenian",
+  "title": "Russian ← Armenian",
+  "native_code": "ru",
+  "native_language": "Russian",
+  "source_code": "hy",
+  "source_language": "Armenian",
+  "status": "available",
+  "entry_count": 2,
+  "last_reviewed": "2026-12-12"
+}

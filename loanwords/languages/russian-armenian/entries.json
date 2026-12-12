@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "pair": "russian-armenian",
+  "source_language": "Armenian",
+  "source_language_code": "hy",
+  "last_reviewed": "2026-12-12",
+  "entries": [
+    {
+      "id": "ru-hy-371602e7",
+      "russian": "вардапет",
+      "source_language": "Armenian",
+      "source_language_code": "hy",
+      "original_word": "vardapet",
+      "original_script": "վարդապետ",
+      "transliteration": "vardapet",
+      "ipa": "",
+      "meaning_original": "учёный монах, церковный сан",
+      "meaning_in_russian": "армянский церковный сан; учёный монах, преподаватель",
+      "part_of_speech": "noun",
+      "theme": "Religion",
+      "categories": [
+        "Religion",
+        "Education"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "18th–19th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из армянского վարդապետ (vardapet) «учёный монах, церковный сан»; в русских источниках XVIII–XIX вв. употреблялось как историзм.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "medium",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Из истории некоторых арменизмов в русском языке. Часть I",
+          "author": "А. Б. Абгарян",
+          "year": "n.d.",
+          "publisher": "arar.sci.am",
+          "url": "https://arar.sci.am/Content/376952/3.pdf",
+          "entry": "вардапет; сгнах",
+          "volume": "",
+          "page": ""
+        },
+        {
+          "title": "Հայերէն արմատական բառարան (Этимологический словарь армянского языка)",
+          "author": "Հրաչեայ Աճառեան (Р. Ачарян)",
+          "year": "1926–1935",
+          "publisher": "Երեւան",
+          "url": "",
+          "entry": "",
+          "volume": "4 vols",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-hy-cc57a6e9",
+      "russian": "сгнах",
+      "source_language": "Armenian",
+      "source_language_code": "hy",
+      "original_word": "sghnakh",
+      "original_script": "սղնախ",
+      "transliteration": "sghnakh",
+      "ipa": "",
+      "meaning_original": "убежище, крепость",
+      "meaning_in_russian": "укреплённое убежище, крепость; историзм, известный также как сагнах и сыгнах",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military",
+        "Architecture"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "18th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из армянского սղնախ (sghnakh) «убежище, крепость»; в русском языке XVIII в. известно также написание сагнах и сыгнах.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "medium",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Из истории некоторых арменизмов в русском языке. Часть I",
+          "author": "А. Б. Абгарян",
+          "year": "n.d.",
+          "publisher": "arar.sci.am",
+          "url": "https://arar.sci.am/Content/376952/3.pdf",
+          "entry": "вардапет; сгнах",
+          "volume": "",
+          "page": ""
+        },
+        {
+          "title": "Հայերէն արմատական բառարան (Этимологический словарь армянского языка)",
+          "author": "Հրաչեայ Աճառեան (Р. Ачарян)",
+          "year": "1926–1935",
+          "publisher": "Երեւան",
+          "url": "",
+          "entry": "",
+          "volume": "4 vols",
+          "page": ""
+        }
+      ]
+    }
+  ]
+}

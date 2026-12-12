@@ -1,0 +1,5673 @@
+{
+  "schema_version": 1,
+  "pair": "russian-italian",
+  "source_language": "Italian",
+  "source_language_code": "it",
+  "last_reviewed": "2026-12-12",
+  "entries": [
+    {
+      "id": "ru-it-480a7e20",
+      "russian": "газета",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "gazzetta",
+      "original_script": "gazzetta",
+      "transliteration": "gazzetta",
+      "ipa": "/ɡatˈtsetta/",
+      "meaning_original": "мелкая венецианская монета, которой платили за информационный листок",
+      "meaning_in_russian": "периодическое печатное издание",
+      "part_of_speech": "noun",
+      "theme": "Literature",
+      "categories": [
+        "Literature",
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского gazzetta; источник — название старинной венецианской монеты, которой платили за газету. Впервые у князя Куракина.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "газета",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%B0%D0%B7%D0%B5%D1%82%D0%B0"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "газета",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B3%D0%B0%D0%B7%D0%B5%D1%82%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "gazzetta",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-0b652f96",
+      "russian": "макароны",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "maccheroni",
+      "original_script": "maccheroni",
+      "transliteration": "maccheroni",
+      "ipa": "/makkeˈroːni/",
+      "meaning_original": "изделие из теста, макароны",
+      "meaning_in_russian": "трубчатые изделия из пшеничной муки",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского maccheroni, которое возводят к греческому μακαρία «варево из ячменной муки или крупы».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "макароны",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BC%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%BD%D1%8B"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "maccheroni",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-7532647b",
+      "russian": "опера",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "opera",
+      "original_script": "opera",
+      "transliteration": "opera",
+      "ipa": "/ˈɔːpera/",
+      "meaning_original": "опера, произведение; первоначально «труд, дело»",
+      "meaning_in_russian": "музыкально-драматическое произведение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Art"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "18th century (1713)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского opera; впервые у Петра I, 1713 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "опера",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "опера",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%BE%D0%BF%D0%B5%D1%80%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "opera",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-59bf991c",
+      "russian": "ария",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "aria",
+      "original_script": "aria",
+      "transliteration": "aria",
+      "ipa": "/ˈaːrja/",
+      "meaning_original": "ария, песня",
+      "meaning_in_russian": "сольный музыкальный номер в опере",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского aria; уже у князя Куракина.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "ария",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B0%D1%80%D0%B8%D1%8F"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "ария",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D0%B0%D1%80%D0%B8%D1%8F"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "aria",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-e55018af",
+      "russian": "соната",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "sonata",
+      "original_script": "sonata",
+      "transliteration": "sonata",
+      "ipa": "/soˈnaːta/",
+      "meaning_original": "соната, инструментальная пьеса",
+      "meaning_in_russian": "инструментальное музыкальное произведение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского sonata.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "соната",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D0%BE%D0%BD%D0%B0%D1%82%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "sonata",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-de18ea6d",
+      "russian": "концерт",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "concerto",
+      "original_script": "concerto",
+      "transliteration": "concerto",
+      "ipa": "/konˈtʃɛrto/",
+      "meaning_original": "состязание голосов; концерт",
+      "meaning_in_russian": "публичное музыкальное выступление; музыкальный жанр",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Art"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "17th–18th century",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German",
+      "etymology_summary": "Через немецкое Konzert (XVII в.) из итальянского concerto, буквально «состязание (голосов)». При Петре I слово значило «соглашение».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "концерт",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%80%D1%82"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "concerto",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-d512c363",
+      "russian": "карнавал",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "carnevale",
+      "original_script": "carnevale",
+      "transliteration": "carnevale",
+      "ipa": "/karneˈvaːle/",
+      "meaning_original": "карнавал, от carne «мясо» + vale «прощай»",
+      "meaning_in_russian": "массовое празднество с шествием и масками",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art",
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "French",
+      "etymology_summary": "Из французского carnaval, от итальянского carnevale: carne «мясо» + vale «прощай».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "карнавал",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D1%80%D0%BD%D0%B0%D0%B2%D0%B0%D0%BB"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "carnevale",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-88bdf284",
+      "russian": "банк",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "banco",
+      "original_script": "banco",
+      "transliteration": "banco",
+      "ipa": "/ˈbaŋko/",
+      "meaning_original": "стол менялы; финансовое учреждение",
+      "meaning_in_russian": "финансовое учреждение",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "18th century (1707)",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German",
+      "etymology_summary": "Заимствовано через немецкое Bank из итальянского banco «стол менялы», позже «финансовое учреждение»; в русском с 1707 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "банк",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D0%B0%D0%BD%D0%BA"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "banco",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-8148dbfc",
+      "russian": "кредит",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "credito",
+      "original_script": "credito",
+      "transliteration": "credito",
+      "ipa": "/ˈkreːdito/",
+      "meaning_original": "вера, доверие; кредит",
+      "meaning_in_russian": "предоставление денег в долг",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (1703)",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German or French",
+      "etymology_summary": "Заимствовано через немецкое Kredit или французское crédit из итальянского credito «вера, доверие»; впервые в 1703 г. в значении «авторитет».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "кредит",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "credito",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-99047532",
+      "russian": "касса",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "cassa",
+      "original_script": "cassa",
+      "transliteration": "cassa",
+      "ipa": "/ˈkassa/",
+      "meaning_original": "касса, ящик; место оплаты",
+      "meaning_in_russian": "место приёма и выдачи денег",
+      "part_of_speech": "noun",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (since Peter I)",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "Polish or German",
+      "etymology_summary": "Через польское kasa или немецкое Kasse, либо прямо из итальянского cassa, от латинского capsa «футляр».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "касса",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D1%81%D1%81%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "cassa",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-cd8f37ed",
+      "russian": "авария",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "avaria",
+      "original_script": "avaria",
+      "transliteration": "avaria",
+      "ipa": "/aˈvaːrja/",
+      "meaning_original": "повреждение, авария",
+      "meaning_in_russian": "повреждение или катастрофа",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского avaria или французского avarie; источником романских слов является арабское ʿawār «повреждение».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "авария",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B0%D0%B2%D0%B0%D1%80%D0%B8%D1%8F"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "avaria",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-0293ad04",
+      "russian": "либретто",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "libretto",
+      "original_script": "libretto",
+      "transliteration": "libretto",
+      "ipa": "/liˈbretto/",
+      "meaning_original": "книжечка; текст оперы",
+      "meaning_in_russian": "текст оперы или балета",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Literature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th century",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German",
+      "etymology_summary": "Через немецкое Libretto (XIX в.) или прямо из итальянского libretto, собственно «книжечка», от libro «книга».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "либретто",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BB%D0%B8%D0%B1%D1%80%D0%B5%D1%82%D1%82%D0%BE"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "libretto",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-3a1b8d44",
+      "russian": "солдат",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "soldato",
+      "original_script": "soldato",
+      "transliteration": "soldato",
+      "ipa": "/solˈdaːto/",
+      "meaning_original": "наёмный воин, солдат",
+      "meaning_in_russian": "военнослужащий",
+      "part_of_speech": "noun",
+      "theme": "Military",
+      "categories": [
+        "Military"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "16th century (1515)",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German, Dutch or French",
+      "etymology_summary": "Через немецкое Soldat, голландское soldaat или французское soldat из итальянского soldato, от soldare «нанимать».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "солдат",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D0%BE%D0%BB%D0%B4%D0%B0%D1%82"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "soldato",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-8e7c51e1",
+      "russian": "купол",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "cupola",
+      "original_script": "cupola",
+      "transliteration": "cupola",
+      "ipa": "/ˈkuːpola/",
+      "meaning_original": "купол, небольшая бочка",
+      "meaning_in_russian": "сводчатое перекрытие здания",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture",
+        "Religion"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German or French",
+      "etymology_summary": "Через немецкое Kuppel или французское coupole из итальянского cupola, от латинского cupula «небольшая бочка».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "купол",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D1%83%D0%BF%D0%BE%D0%BB"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "url": "https://www.treccani.it/vocabolario/",
+          "entry": "cupola",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-bravo",
+      "russian": "браво",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "bravo",
+      "original_script": "bravo",
+      "transliteration": "bravo",
+      "ipa": "",
+      "meaning_original": "молодец, хорошо!",
+      "meaning_in_russian": "возглас одобрения, восхищения",
+      "part_of_speech": "interjection",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского bravo «молодец, хорошо!»; возглас одобрения распространился через итальянскую оперу.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "браво",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D1%80%D0%B0%D0%B2%D0%BE"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "bravo",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-brutto",
+      "russian": "брутто",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "brutto",
+      "original_script": "brutto",
+      "transliteration": "brutto",
+      "ipa": "",
+      "meaning_original": "грубый, неочищенный",
+      "meaning_in_russian": "масса товара вместе с упаковкой",
+      "part_of_speech": "adjective",
+      "theme": "Business",
+      "categories": [
+        "Business"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского brutto «грубый, неочищенный»; в торговле — масса товара с упаковкой.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "брутто",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D1%80%D1%83%D1%82%D1%82%D0%BE"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "brutto",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-vira",
+      "russian": "вира",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "virare",
+      "original_script": "virare",
+      "transliteration": "virare",
+      "ipa": "",
+      "meaning_original": "поворачивать",
+      "meaning_in_russian": "морская команда: поднимай!",
+      "part_of_speech": "interjection",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского virare «поворачивать»; морская команда при подъёме груза.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "вира",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B2%D0%B8%D1%80%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "virare",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-gondola",
+      "russian": "гондола",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "gondola",
+      "original_script": "gondola",
+      "transliteration": "gondola",
+      "ipa": "",
+      "meaning_original": "венецианская лодка",
+      "meaning_in_russian": "венецианская гребная лодка с каютой",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "18th century (Petrine era)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из венецианского итальянского gondola; в русском с эпохи Петра I.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "гондола",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B3%D0%BE%D0%BD%D0%B4%D0%BE%D0%BB%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "gondola",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-kavalkada",
+      "russian": "кавалькада",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "cavalcata",
+      "original_script": "cavalcata",
+      "transliteration": "cavalcata",
+      "ipa": "",
+      "meaning_original": "группа всадников",
+      "meaning_in_russian": "группа всадников, едущих вместе",
+      "part_of_speech": "noun",
+      "theme": "Transport",
+      "categories": [
+        "Transport"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "indirect",
+      "intermediate_language": "German or French",
+      "etymology_summary": "Из итальянского cavalcata «группа всадников», через немецкий или французский.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "кавалькада",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D0%B2%D0%B0%D0%BB%D1%8C%D0%BA%D0%B0%D0%B4%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "cavalcata",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-kartina",
+      "russian": "картина",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "cartina",
+      "original_script": "cartina",
+      "transliteration": "cartina",
+      "ipa": "",
+      "meaning_original": "тонкая бумага",
+      "meaning_in_russian": "произведение живописи",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "18th century (Petrine era)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского cartina «тонкая, красивая бумага», производного от carta «бумага»; в русском с эпохи Петра I.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "картина",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "cartina",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-konfetti",
+      "russian": "конфетти",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "confetti",
+      "original_script": "confetti",
+      "transliteration": "confetti",
+      "ipa": "",
+      "meaning_original": "конфеты",
+      "meaning_in_russian": "разноцветные бумажные кружочки для праздников",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art",
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского confetti «конфеты»; на римских карнавалах бросали конфеты, позднее — бумажные имитации.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "конфетти",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%82%D1%82%D0%B8"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "confetti",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-madonna",
+      "russian": "мадонна",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "madonna",
+      "original_script": "madonna",
+      "transliteration": "madonna",
+      "ipa": "",
+      "meaning_original": "Богоматерь",
+      "meaning_in_russian": "изображение Богоматери в живописи",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art",
+        "Religion"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского madonna «Богоматерь».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "мадонна",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BC%D0%B0%D0%B4%D0%BE%D0%BD%D0%BD%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "madonna",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-operetta",
+      "russian": "оперетта",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "operetta",
+      "original_script": "operetta",
+      "transliteration": "operetta",
+      "ipa": "",
+      "meaning_original": "маленькая опера",
+      "meaning_in_russian": "музыкально-драматическое произведение комедийного характера",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского operetta, уменьшительного от opera; откуда также французское opérette и немецкое Operette.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "оперетта",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D1%82%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "operetta",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-palazzo",
+      "russian": "палаццо",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "palazzo",
+      "original_script": "palazzo",
+      "transliteration": "palazzo",
+      "ipa": "",
+      "meaning_original": "дворец",
+      "meaning_in_russian": "роскошный дворец в итальянском стиле",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского palazzo «дворец»; слово палац заимствовано через польский.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "палаццо",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D1%86%D0%BE"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "palazzo",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-pomidor",
+      "russian": "помидор",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "pomo d’oro",
+      "original_script": "pomo d’oro",
+      "transliteration": "pomo d’oro",
+      "ipa": "",
+      "meaning_original": "золотое яблоко",
+      "meaning_in_russian": "томат, плод томата",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского pomo d’oro (мн. pomi d’oro) «золотое яблоко».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "помидор",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BF%D0%BE%D0%BC%D0%B8%D0%B4%D0%BE%D1%80"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "pomodoro",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-adagio",
+      "russian": "адажио",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "adagio",
+      "original_script": "adagio",
+      "transliteration": "adagio",
+      "ipa": "",
+      "meaning_original": "адажио",
+      "meaning_in_russian": "медленный музыкальный темп; пьеса в этом темпе",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского adagio «адажио».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "адажио",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "adagio",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-amaretto",
+      "russian": "амаретто",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "amaretto",
+      "original_script": "amaretto",
+      "transliteration": "amaretto",
+      "ipa": "",
+      "meaning_original": "амаретто",
+      "meaning_in_russian": "итальянский миндальный ликёр",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского amaretto «амаретто».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "амаретто",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "amaretto",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-arpeggio",
+      "russian": "арпеджио",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "arpeggio",
+      "original_script": "arpeggio",
+      "transliteration": "arpeggio",
+      "ipa": "",
+      "meaning_original": "арпеджио",
+      "meaning_in_russian": "последовательное исполнение звуков аккорда",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского arpeggio «арпеджио».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "арпеджио",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "arpeggio",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-barokko",
+      "russian": "барокко",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "barocco",
+      "original_script": "barocco",
+      "transliteration": "barocco",
+      "ipa": "",
+      "meaning_original": "барокко",
+      "meaning_in_russian": "художественный стиль конца XVI–XVIII в.",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art",
+        "Architecture"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского barocco; название стиля.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "барокко",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "barocco",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-belladonna",
+      "russian": "белладонна",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "belladonna",
+      "original_script": "belladonna",
+      "transliteration": "belladonna",
+      "ipa": "",
+      "meaning_original": "красавица; белладонна",
+      "meaning_in_russian": "ядовитое растение, красавка",
+      "part_of_speech": "noun",
+      "theme": "Medicine",
+      "categories": [
+        "Medicine",
+        "Nature"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского belladonna «красавица; белладонна».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "белладонна",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "belladonna",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-grappa",
+      "russian": "граппа",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "grappa",
+      "original_script": "grappa",
+      "transliteration": "grappa",
+      "ipa": "",
+      "meaning_original": "граппа",
+      "meaning_in_russian": "итальянская виноградная водка",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского grappa «граппа».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "граппа",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "grappa",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-graffiti",
+      "russian": "граффити",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "graffiti",
+      "original_script": "graffiti",
+      "transliteration": "graffiti",
+      "ipa": "",
+      "meaning_original": "надписи, рисунки на стенах",
+      "meaning_in_russian": "настенные надписи и рисунки",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского graffiti «надписи, рисунки на стенах».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "граффити",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "graffiti",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-impresario",
+      "russian": "импресарио",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "impresario",
+      "original_script": "impresario",
+      "transliteration": "impresario",
+      "ipa": "",
+      "meaning_original": "импресарио",
+      "meaning_in_russian": "организатор концертов и представлений",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art",
+        "Business"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского impresario «импресарио».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "импресарио",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "impresario",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-cappuccino",
+      "russian": "капучино",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "cappuccino",
+      "original_script": "cappuccino",
+      "transliteration": "cappuccino",
+      "ipa": "",
+      "meaning_original": "капучино",
+      "meaning_in_russian": "кофе с взбитым молоком",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского cappuccino «капучино».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "капучино",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "cappuccino",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-lasagna",
+      "russian": "лазанья",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "lasagna",
+      "original_script": "lasagna",
+      "transliteration": "lasagna",
+      "ipa": "",
+      "meaning_original": "лазанья",
+      "meaning_in_russian": "итальянское блюдо из слоёв теста с начинкой",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского lasagna «лазанья».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "лазанья",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "lasagna",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-latte",
+      "russian": "латте",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "latte",
+      "original_script": "latte",
+      "transliteration": "latte",
+      "ipa": "",
+      "meaning_original": "молоко",
+      "meaning_in_russian": "кофейный напиток с молоком",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского latte «молоко».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "латте",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "latte",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-mafia",
+      "russian": "мафия",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "mafia",
+      "original_script": "mafia",
+      "transliteration": "mafia",
+      "ipa": "",
+      "meaning_original": "мафия",
+      "meaning_in_russian": "тайная преступная организация",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского mafia «мафия».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мафия",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "mafia",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-maestro",
+      "russian": "маэстро",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "maestro",
+      "original_script": "maestro",
+      "transliteration": "maestro",
+      "ipa": "",
+      "meaning_original": "маэстро",
+      "meaning_in_russian": "почтительное название музыканта, художника",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Art"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского maestro «маэстро».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "маэстро",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "maestro",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-mozzarella",
+      "russian": "моцарелла",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "mozzarella",
+      "original_script": "mozzarella",
+      "transliteration": "mozzarella",
+      "ipa": "",
+      "meaning_original": "моцарелла",
+      "meaning_in_russian": "итальянский сыр из буйволиного или коровьего молока",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского mozzarella «моцарелла».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "моцарелла",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "mozzarella",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-novella",
+      "russian": "новелла",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "novella",
+      "original_script": "novella",
+      "transliteration": "novella",
+      "ipa": "",
+      "meaning_original": "новелла",
+      "meaning_in_russian": "небольшое повествовательное произведение",
+      "part_of_speech": "noun",
+      "theme": "Literature",
+      "categories": [
+        "Literature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского novella «новелла».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "новелла",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "novella",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-paparazzi",
+      "russian": "папарацци",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "paparazzi",
+      "original_script": "paparazzi",
+      "transliteration": "paparazzi",
+      "ipa": "",
+      "meaning_original": "папарацци",
+      "meaning_in_russian": "навязчивый фотожурналист",
+      "part_of_speech": "noun",
+      "theme": "Cinema",
+      "categories": [
+        "Cinema"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского paparazzi «папарацци».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "папарацци",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "paparazzi",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-pizza",
+      "russian": "пицца",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "pizza",
+      "original_script": "pizza",
+      "transliteration": "pizza",
+      "ipa": "",
+      "meaning_original": "пицца",
+      "meaning_in_russian": "итальянская лепёшка с начинкой",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского pizza «пицца».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пицца",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "pizza",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-pizzeria",
+      "russian": "пиццерия",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "pizzeria",
+      "original_script": "pizzeria",
+      "transliteration": "pizzeria",
+      "ipa": "",
+      "meaning_original": "пиццерия",
+      "meaning_in_russian": "заведение, где готовят пиццу",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food",
+        "Business"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского pizzeria «пиццерия».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пиццерия",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "pizzeria",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-soprano",
+      "russian": "сопрано",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "soprano",
+      "original_script": "soprano",
+      "transliteration": "soprano",
+      "ipa": "",
+      "meaning_original": "сопрано",
+      "meaning_in_russian": "высокий женский голос",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского soprano «сопрано».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "сопрано",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D0%BE%D0%BF%D1%80%D0%B0%D0%BD%D0%BE"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "soprano",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-duce",
+      "russian": "дуче",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "duce",
+      "original_script": "duce",
+      "transliteration": "duce",
+      "ipa": "",
+      "meaning_original": "вождь",
+      "meaning_in_russian": "титул фашистского диктатора Муссолини",
+      "part_of_speech": "noun",
+      "theme": "Politics",
+      "categories": [
+        "Politics"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского duce «вождь».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "дуче",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "duce",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-balerina",
+      "russian": "балерина",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "ballerina",
+      "original_script": "ballerina",
+      "transliteration": "ballerina",
+      "ipa": "",
+      "meaning_original": "танцовщица",
+      "meaning_in_russian": "артистка балета",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского ballerina «танцовщица».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "балерина",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "ballerina",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-freska",
+      "russian": "фреска",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "fresco",
+      "original_script": "fresco",
+      "transliteration": "fresco",
+      "ipa": "",
+      "meaning_original": "фреска",
+      "meaning_in_russian": "живопись по сырой штукатурке",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского fresco «фреска».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "фреска",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%84%D1%80%D0%B5%D1%81%D0%BA%D0%B0"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "fresco",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-fortepiano",
+      "russian": "фортепиано",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "fortepiano",
+      "original_script": "fortepiano",
+      "transliteration": "fortepiano",
+      "ipa": "",
+      "meaning_original": "фортепиано",
+      "meaning_in_russian": "клавишный музыкальный инструмент",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского fortepiano «фортепиано».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "фортепиано",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "fortepiano",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-pianino",
+      "russian": "пианино",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "pianino",
+      "original_script": "pianino",
+      "transliteration": "pianino",
+      "ipa": "",
+      "meaning_original": "пианино",
+      "meaning_in_russian": "небольшое фортепиано",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского pianino «пианино».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пианино",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "pianino",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-pianist",
+      "russian": "пианист",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "pianista",
+      "original_script": "pianista",
+      "transliteration": "pianista",
+      "ipa": "",
+      "meaning_original": "пианист",
+      "meaning_in_russian": "музыкант, играющий на фортепиано",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского pianista «пианист».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пианист",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "pianista",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-virtuoz",
+      "russian": "виртуоз",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "virtuoso",
+      "original_script": "virtuoso",
+      "transliteration": "virtuoso",
+      "ipa": "",
+      "meaning_original": "виртуоз",
+      "meaning_in_russian": "музыкант высокого мастерства",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского virtuoso «виртуоз».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "виртуоз",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "virtuoso",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-chao",
+      "russian": "чао",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "ciao",
+      "original_script": "ciao",
+      "transliteration": "ciao",
+      "ipa": "",
+      "meaning_original": "привет; пока",
+      "meaning_in_russian": "неформальное приветствие при встрече или прощании",
+      "part_of_speech": "interjection",
+      "theme": "Education",
+      "categories": [
+        "Education"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского ciao «привет; пока».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "чао",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "ciao",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-sgraffito",
+      "russian": "сграффито",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "sgraffito",
+      "original_script": "sgraffito",
+      "transliteration": "sgraffito",
+      "ipa": "",
+      "meaning_original": "сграффито",
+      "meaning_in_russian": "техника настенной живописи",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art",
+        "Architecture"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского sgraffito «сграффито».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сграффито",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "sgraffito",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        }
+      ]
+    },
+    {
+      "id": "ru-it-violonchel",
+      "russian": "виолончель",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "violoncello",
+      "original_script": "violoncello",
+      "transliteration": "violoncello",
+      "ipa": "",
+      "meaning_original": "виолончель",
+      "meaning_in_russian": "струнный смычковый инструмент",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского violoncello «виолончель».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "виолончель",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B2%D0%B8%D0%BE%D0%BB%D0%BE%D0%BD%D1%87%D0%B5%D0%BB%D1%8C"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "violoncello",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "виолончель",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-kaprichchio",
+      "russian": "каприччио",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "capriccio",
+      "original_script": "capriccio",
+      "transliteration": "capriccio",
+      "ipa": "",
+      "meaning_original": "каприччио",
+      "meaning_in_russian": "музыкальная пьеса свободной формы",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского capriccio «каприччио».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "capriccio",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "каприччио",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-kontsertino",
+      "russian": "концертино",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "concertino",
+      "original_script": "concertino",
+      "transliteration": "concertino",
+      "ipa": "",
+      "meaning_original": "концертино",
+      "meaning_in_russian": "небольшой концерт; солирующая группа",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского concertino «концертино».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "concertino",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "концертино",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-primadonna",
+      "russian": "примадонна",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "primadonna",
+      "original_script": "primadonna",
+      "transliteration": "primadonna",
+      "ipa": "",
+      "meaning_original": "примадонна",
+      "meaning_in_russian": "ведущая певица оперы",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского primadonna «примадонна».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "primadonna",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "примадонна",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-solfedzhio",
+      "russian": "сольфеджио",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "solfeggio",
+      "original_script": "solfeggio",
+      "transliteration": "solfeggio",
+      "ipa": "",
+      "meaning_original": "сольфеджио",
+      "meaning_in_russian": "вокальные упражнения; теория музыки",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Education"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского solfeggio «сольфеджио».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "solfeggio",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сольфеджио",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-faltset",
+      "russian": "фальцет",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "falsetto",
+      "original_script": "falsetto",
+      "transliteration": "falsetto",
+      "ipa": "",
+      "meaning_original": "фальцет",
+      "meaning_in_russian": "высокий мужской голос",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского falsetto «фальцет».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "falsetto",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "фальцет",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-fioritura",
+      "russian": "фиоритура",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "fioritura",
+      "original_script": "fioritura",
+      "transliteration": "fioritura",
+      "ipa": "",
+      "meaning_original": "фиоритура",
+      "meaning_in_russian": "мелодическое украшение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского fioritura «фиоритура».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "fioritura",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "фиоритура",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-andante",
+      "russian": "анданте",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "andante",
+      "original_script": "andante",
+      "transliteration": "andante",
+      "ipa": "",
+      "meaning_original": "анданте",
+      "meaning_in_russian": "умеренный музыкальный темп",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского andante «анданте».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "andante",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "анданте",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-allegro",
+      "russian": "аллегро",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "allegro",
+      "original_script": "allegro",
+      "transliteration": "allegro",
+      "ipa": "",
+      "meaning_original": "аллегро",
+      "meaning_in_russian": "быстрый музыкальный темп",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского allegro «аллегро».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "allegro",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "аллегро",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-buffonada",
+      "russian": "буффонада",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "buffonata",
+      "original_script": "buffonata",
+      "transliteration": "buffonata",
+      "ipa": "",
+      "meaning_original": "буффонада",
+      "meaning_in_russian": "шутовство, комическое представление",
+      "part_of_speech": "noun",
+      "theme": "Art",
+      "categories": [
+        "Art"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского buffonata «буффонада».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "buffonata",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "буффонада",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-kantilena",
+      "russian": "кантилена",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "cantilena",
+      "original_script": "cantilena",
+      "transliteration": "cantilena",
+      "ipa": "",
+      "meaning_original": "кантилена",
+      "meaning_in_russian": "певучая мелодия",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского cantilena «кантилена».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "cantilena",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "кантилена",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-koloratura",
+      "russian": "колоратура",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "coloratura",
+      "original_script": "coloratura",
+      "transliteration": "coloratura",
+      "ipa": "",
+      "meaning_original": "колоратура",
+      "meaning_in_russian": "виртуозное украшение в пении",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского coloratura «колоратура».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "coloratura",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "колоратура",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-madrigal",
+      "russian": "мадригал",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "madrigale",
+      "original_script": "madrigale",
+      "transliteration": "madrigale",
+      "ipa": "",
+      "meaning_original": "мадригал",
+      "meaning_in_russian": "многоголосная песня; краткое стихотворение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music",
+        "Literature"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского madrigale «мадригал».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "madrigale",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "мадригал",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-partitura",
+      "russian": "партитура",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "partitura",
+      "original_script": "partitura",
+      "transliteration": "partitura",
+      "ipa": "",
+      "meaning_original": "партитура",
+      "meaning_in_russian": "нотная запись оркестрового произведения",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского partitura «партитура».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "partitura",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "партитура",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-stakkato",
+      "russian": "стаккато",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "staccato",
+      "original_script": "staccato",
+      "transliteration": "staccato",
+      "ipa": "",
+      "meaning_original": "стаккато",
+      "meaning_in_russian": "отрывистое исполнение звуков",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского staccato «стаккато».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "staccato",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "стаккато",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-bilyard",
+      "russian": "бильярд",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "bigliardo",
+      "original_script": "bigliardo",
+      "transliteration": "bigliardo",
+      "ipa": "",
+      "meaning_original": "бильярд",
+      "meaning_in_russian": "игра на столе с шарами",
+      "part_of_speech": "noun",
+      "theme": "Sports",
+      "categories": [
+        "Sports"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "18th century (1720)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского bigliardo; в русском с 1720 г.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "бильярд",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D0%B1%D0%B8%D0%BB%D1%8C%D1%8F%D1%80%D0%B4"
+        },
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "bigliardo",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "бильярд",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-tutti",
+      "russian": "тутти",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "tutti",
+      "original_script": "tutti",
+      "transliteration": "tutti",
+      "ipa": "",
+      "meaning_original": "все",
+      "meaning_in_russian": "исполнение всем составом",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского tutti «все».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "tutti",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "тутти",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-forte",
+      "russian": "форте",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "forte",
+      "original_script": "forte",
+      "transliteration": "forte",
+      "ipa": "",
+      "meaning_original": "сильно, громко",
+      "meaning_in_russian": "громкое исполнение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского forte «сильно, громко».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "forte",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "форте",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-fortissimo",
+      "russian": "фортиссимо",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "fortissimo",
+      "original_script": "fortissimo",
+      "transliteration": "fortissimo",
+      "ipa": "",
+      "meaning_original": "очень громко",
+      "meaning_in_russian": "предельно громкое исполнение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского fortissimo «очень громко».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "fortissimo",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "фортиссимо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-pianissimo",
+      "russian": "пианиссимо",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "pianissimo",
+      "original_script": "pianissimo",
+      "transliteration": "pianissimo",
+      "ipa": "",
+      "meaning_original": "очень тихо",
+      "meaning_in_russian": "предельно тихое исполнение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского pianissimo «очень тихо».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "pianissimo",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пианиссимо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-sfortsando",
+      "russian": "сфорцандо",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "sforzando",
+      "original_script": "sforzando",
+      "transliteration": "sforzando",
+      "ipa": "",
+      "meaning_original": "с акцентом",
+      "meaning_in_russian": "внезапное усиление звука",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского sforzando «с акцентом».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "sforzando",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сфорцандо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-vibrato",
+      "russian": "вибрато",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "vibrato",
+      "original_script": "vibrato",
+      "transliteration": "vibrato",
+      "ipa": "",
+      "meaning_original": "вибрато",
+      "meaning_in_russian": "колебание звука",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского vibrato «вибрато».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "vibrato",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "вибрато",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-glissando",
+      "russian": "глиссандо",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "glissando",
+      "original_script": "glissando",
+      "transliteration": "glissando",
+      "ipa": "",
+      "meaning_original": "скользя",
+      "meaning_in_russian": "скольжение по звукам",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского glissando «скользя».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "glissando",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "глиссандо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-legato",
+      "russian": "легато",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "legato",
+      "original_script": "legato",
+      "transliteration": "legato",
+      "ipa": "",
+      "meaning_original": "связано",
+      "meaning_in_russian": "связное исполнение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского legato «связано».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "legato",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "легато",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-markato",
+      "russian": "маркато",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "marcato",
+      "original_script": "marcato",
+      "transliteration": "marcato",
+      "ipa": "",
+      "meaning_original": "выделяя",
+      "meaning_in_russian": "подчёркнутое исполнение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского marcato «выделяя».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "marcato",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "маркато",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-portamento",
+      "russian": "портаменто",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "portamento",
+      "original_script": "portamento",
+      "transliteration": "portamento",
+      "ipa": "",
+      "meaning_original": "перенос",
+      "meaning_in_russian": "скользящий переход между звуками",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского portamento «перенос».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "portamento",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "портаменто",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-ritardando",
+      "russian": "ритардандо",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "ritardando",
+      "original_script": "ritardando",
+      "transliteration": "ritardando",
+      "ipa": "",
+      "meaning_original": "замедляя",
+      "meaning_in_russian": "постепенное замедление темпа",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского ritardando «замедляя».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "ritardando",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "ритардандо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-rubato",
+      "russian": "рубато",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "rubato",
+      "original_script": "rubato",
+      "transliteration": "rubato",
+      "ipa": "",
+      "meaning_original": "украденный",
+      "meaning_in_russian": "свободное отклонение от темпа",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского rubato «украденный».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "rubato",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "рубато",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-bas",
+      "russian": "бас",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "basso",
+      "original_script": "basso",
+      "transliteration": "basso",
+      "ipa": "",
+      "meaning_original": "низкий",
+      "meaning_in_russian": "самый низкий мужской голос",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского basso «низкий».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "basso",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "бас",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-bariton",
+      "russian": "баритон",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "baritono",
+      "original_script": "baritono",
+      "transliteration": "baritono",
+      "ipa": "",
+      "meaning_original": "баритон",
+      "meaning_in_russian": "средний мужской голос",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского baritono «баритон».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "baritono",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "баритон",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-kontralto",
+      "russian": "контральто",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "contralto",
+      "original_script": "contralto",
+      "transliteration": "contralto",
+      "ipa": "",
+      "meaning_original": "контральто",
+      "meaning_in_russian": "самый низкий женский голос",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского contralto «контральто».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "contralto",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "контральто",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-kantata",
+      "russian": "кантата",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "cantata",
+      "original_script": "cantata",
+      "transliteration": "cantata",
+      "ipa": "",
+      "meaning_original": "кантата",
+      "meaning_in_russian": "вокально-инструментальное произведение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского cantata «кантата».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "cantata",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "кантата",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-koncherto",
+      "russian": "кончерто",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "concerto",
+      "original_script": "concerto",
+      "transliteration": "concerto",
+      "ipa": "",
+      "meaning_original": "кончерто",
+      "meaning_in_russian": "концерт для солиста с оркестром",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского concerto «кончерто».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "concerto",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "кончерто",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-vivache",
+      "russian": "виваче",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "vivace",
+      "original_script": "vivace",
+      "transliteration": "vivace",
+      "ipa": "",
+      "meaning_original": "живо",
+      "meaning_in_russian": "быстрый, оживлённый темп",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского vivace «живо».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "vivace",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "виваче",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-presto",
+      "russian": "престо",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "presto",
+      "original_script": "presto",
+      "transliteration": "presto",
+      "ipa": "",
+      "meaning_original": "быстро",
+      "meaning_in_russian": "очень быстрый темп",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского presto «быстро».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "presto",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "престо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-largo",
+      "russian": "ларго",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "largo",
+      "original_script": "largo",
+      "transliteration": "largo",
+      "ipa": "",
+      "meaning_original": "широко",
+      "meaning_in_russian": "медленный и широкий темп",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского largo «широко».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "largo",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "ларго",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-lento",
+      "russian": "ленто",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "lento",
+      "original_script": "lento",
+      "transliteration": "lento",
+      "ipa": "",
+      "meaning_original": "медленно",
+      "meaning_in_russian": "медленный темп",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского lento «медленно».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "lento",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "ленто",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-moderato",
+      "russian": "модерато",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "moderato",
+      "original_script": "moderato",
+      "transliteration": "moderato",
+      "ipa": "",
+      "meaning_original": "умеренно",
+      "meaning_in_russian": "умеренный темп",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского moderato «умеренно».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "moderato",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "модерато",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-metstso-soprano",
+      "russian": "меццо-сопрано",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "mezzo-soprano",
+      "original_script": "mezzo-soprano",
+      "transliteration": "mezzo-soprano",
+      "ipa": "",
+      "meaning_original": "меццо-сопрано",
+      "meaning_in_russian": "женский голос между сопрано и контральто",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского mezzo-soprano «меццо-сопрано».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "mezzo-soprano",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "меццо-сопрано",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-metstso-forte",
+      "russian": "меццо-форте",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "mezzo-forte",
+      "original_script": "mezzo-forte",
+      "transliteration": "mezzo-forte",
+      "ipa": "",
+      "meaning_original": "умеренно громко",
+      "meaning_in_russian": "средняя сила звука",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского mezzo-forte «умеренно громко».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "mezzo-forte",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "меццо-форте",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-metstso-piano",
+      "russian": "меццо-пиано",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "mezzo-piano",
+      "original_script": "mezzo-piano",
+      "transliteration": "mezzo-piano",
+      "ipa": "",
+      "meaning_original": "умеренно тихо",
+      "meaning_in_russian": "средняя тихость звука",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского mezzo-piano «умеренно тихо».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "mezzo-piano",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "меццо-пиано",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-obligato",
+      "russian": "облигато",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "obbligato",
+      "original_script": "obbligato",
+      "transliteration": "obbligato",
+      "ipa": "",
+      "meaning_original": "обязательный",
+      "meaning_in_russian": "обязательная партия инструмента",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского obbligato «обязательный».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "obbligato",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "облигато",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-ostinato",
+      "russian": "остинато",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "ostinato",
+      "original_script": "ostinato",
+      "transliteration": "ostinato",
+      "ipa": "",
+      "meaning_original": "упорный",
+      "meaning_in_russian": "многократно повторяемая тема",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского ostinato «упорный».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "ostinato",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "остинато",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-ritenuto",
+      "russian": "ритенуто",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "ritenuto",
+      "original_script": "ritenuto",
+      "transliteration": "ritenuto",
+      "ipa": "",
+      "meaning_original": "задержанный",
+      "meaning_in_russian": "замедление темпа",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского ritenuto «задержанный».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "ritenuto",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "ритенуто",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-sfortsato",
+      "russian": "сфорцато",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "sforzato",
+      "original_script": "sforzato",
+      "transliteration": "sforzato",
+      "ipa": "",
+      "meaning_original": "с усилением",
+      "meaning_in_russian": "подчёркнутое усиление звука",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского sforzato «с усилением».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "sforzato",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "сфорцато",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-tremolo",
+      "russian": "тремоло",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "tremolo",
+      "original_script": "tremolo",
+      "transliteration": "tremolo",
+      "ipa": "",
+      "meaning_original": "дрожащий",
+      "meaning_in_russian": "быстрое повторение звука",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского tremolo «дрожащий».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "tremolo",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "тремоло",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-belkanto",
+      "russian": "бельканто",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "bel canto",
+      "original_script": "bel canto",
+      "transliteration": "bel canto",
+      "ipa": "",
+      "meaning_original": "бельканто",
+      "meaning_in_russian": "искусство красивого пения",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского bel canto «бельканто».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "bel canto",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Dizionario etimologico della lingua italiana",
+          "author": "Manlio Cortelazzo, Paolo Zolli",
+          "year": "1979–1988",
+          "publisher": "Zanichelli, Bologna",
+          "volume": "",
+          "entry": "bel canto",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "бельканто",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-bravura",
+      "russian": "бравура",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "bravura",
+      "original_script": "bravura",
+      "transliteration": "bravura",
+      "ipa": "",
+      "meaning_original": "бравура",
+      "meaning_in_russian": "смелость, блеск исполнения",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского bravura «бравура».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "bravura",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Dizionario etimologico della lingua italiana",
+          "author": "Manlio Cortelazzo, Paolo Zolli",
+          "year": "1979–1988",
+          "publisher": "Zanichelli, Bologna",
+          "volume": "",
+          "entry": "bravura",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "бравура",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-buff",
+      "russian": "буфф",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "buffo",
+      "original_script": "buffo",
+      "transliteration": "buffo",
+      "ipa": "",
+      "meaning_original": "комический",
+      "meaning_in_russian": "комический персонаж в опере",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского buffo «комический».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "buffo",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Dizionario etimologico della lingua italiana",
+          "author": "Manlio Cortelazzo, Paolo Zolli",
+          "year": "1979–1988",
+          "publisher": "Zanichelli, Bologna",
+          "volume": "",
+          "entry": "buffo",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "буфф",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-diminuendo",
+      "russian": "диминуэндо",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "diminuendo",
+      "original_script": "diminuendo",
+      "transliteration": "diminuendo",
+      "ipa": "",
+      "meaning_original": "уменьшая",
+      "meaning_in_russian": "постепенное ослабление звука",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского diminuendo «уменьшая».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "diminuendo",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Dizionario etimologico della lingua italiana",
+          "author": "Manlio Cortelazzo, Paolo Zolli",
+          "year": "1979–1988",
+          "publisher": "Zanichelli, Bologna",
+          "volume": "",
+          "entry": "diminuendo",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "диминуэндо",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-dolche",
+      "russian": "дольче",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "dolce",
+      "original_script": "dolce",
+      "transliteration": "dolce",
+      "ipa": "",
+      "meaning_original": "нежно",
+      "meaning_in_russian": "нежно, мягко",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского dolce «нежно».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "dolce",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Dizionario etimologico della lingua italiana",
+          "author": "Manlio Cortelazzo, Paolo Zolli",
+          "year": "1979–1988",
+          "publisher": "Zanichelli, Bologna",
+          "volume": "",
+          "entry": "dolce",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "дольче",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-kabaletta",
+      "russian": "кабалетта",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "cabaletta",
+      "original_script": "cabaletta",
+      "transliteration": "cabaletta",
+      "ipa": "",
+      "meaning_original": "кабалетта",
+      "meaning_in_russian": "заключительная ария",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского cabaletta «кабалетта».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "cabaletta",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Dizionario etimologico della lingua italiana",
+          "author": "Manlio Cortelazzo, Paolo Zolli",
+          "year": "1979–1988",
+          "publisher": "Zanichelli, Bologna",
+          "volume": "",
+          "entry": "cabaletta",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "кабалетта",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-kadentsiya",
+      "russian": "каденция",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "cadenza",
+      "original_script": "cadenza",
+      "transliteration": "cadenza",
+      "ipa": "",
+      "meaning_original": "каденция",
+      "meaning_in_russian": "заключительный пассаж",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского cadenza «каденция».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "cadenza",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Dizionario etimologico della lingua italiana",
+          "author": "Manlio Cortelazzo, Paolo Zolli",
+          "year": "1979–1988",
+          "publisher": "Zanichelli, Bologna",
+          "volume": "",
+          "entry": "cadenza",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "каденция",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-kantabile",
+      "russian": "кантабиле",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "cantabile",
+      "original_script": "cantabile",
+      "transliteration": "cantabile",
+      "ipa": "",
+      "meaning_original": "певуче",
+      "meaning_in_russian": "певучее исполнение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского cantabile «певуче».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "cantabile",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Dizionario etimologico della lingua italiana",
+          "author": "Manlio Cortelazzo, Paolo Zolli",
+          "year": "1979–1988",
+          "publisher": "Zanichelli, Bologna",
+          "volume": "",
+          "entry": "cantabile",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "кантабиле",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-it-piano",
+      "russian": "пиано",
+      "source_language": "Italian",
+      "source_language_code": "it",
+      "original_word": "piano",
+      "original_script": "piano",
+      "transliteration": "piano",
+      "ipa": "",
+      "meaning_original": "тихо",
+      "meaning_in_russian": "тихое исполнение",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "not dated in the cited sources",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из итальянского piano «тихо».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Vocabolario Treccani",
+          "author": "Istituto della Enciclopedia Italiana",
+          "year": "online edition",
+          "publisher": "Treccani",
+          "volume": "",
+          "entry": "piano",
+          "page": "",
+          "url": "https://www.treccani.it/vocabolario/"
+        },
+        {
+          "title": "Dizionario etimologico della lingua italiana",
+          "author": "Manlio Cortelazzo, Paolo Zolli",
+          "year": "1979–1988",
+          "publisher": "Zanichelli, Bologna",
+          "volume": "",
+          "entry": "piano",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Толковый словарь иноязычных слов",
+          "author": "Л. П. Крысин",
+          "year": "2007",
+          "publisher": "Эксмо, Москва",
+          "volume": "",
+          "entry": "пиано",
+          "page": "",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}

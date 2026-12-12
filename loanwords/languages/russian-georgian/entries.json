@@ -1,0 +1,923 @@
+{
+  "schema_version": 1,
+  "pair": "russian-georgian",
+  "source_language": "Georgian",
+  "source_language_code": "ka",
+  "last_reviewed": "2026-12-12",
+  "entries": [
+    {
+      "id": "ru-ka-81f05134",
+      "russian": "сакля",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "saχli",
+      "original_script": "სახლი",
+      "transliteration": "sakhli",
+      "ipa": "/ˈsaxli/",
+      "meaning_original": "дом",
+      "meaning_in_russian": "дом горцев Кавказа",
+      "part_of_speech": "noun",
+      "theme": "Architecture",
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th century (first half)",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Заимствовано из грузинского saχli «дом», префиксального производного от χli «быть около»; буквально «помещение, расположенное рядом». В русском с первой половины XIX в.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Этимологический словарь русского языка",
+          "author": "Макс Фасмер",
+          "year": "1964–1973",
+          "publisher": "Прогресс, Москва",
+          "volume": "",
+          "entry": "сакля",
+          "page": "",
+          "url": "https://gufo.me/dict/vasmer/%D1%81%D0%B0%D0%BA%D0%BB%D1%8F"
+        },
+        {
+          "title": "Школьный этимологический словарь русского языка",
+          "author": "Н. М. Шанский, Т. А. Боброва",
+          "year": "1971 (and later editions)",
+          "publisher": "Просвещение, Москва",
+          "volume": "",
+          "entry": "сакля",
+          "page": "",
+          "url": "https://gufo.me/dict/shansky/%D1%81%D0%B0%D0%BA%D0%BB%D1%8F"
+        },
+        {
+          "title": "Этимологический словарь картвельских языков",
+          "author": "Г. А. Климов",
+          "year": "1964",
+          "publisher": "Издательство АН СССР",
+          "url": "",
+          "entry": "saχli",
+          "volume": "",
+          "page": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-khachapuri",
+      "russian": "хачапури",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "xač̣aṗuri",
+      "original_script": "ხაჭაპური",
+      "transliteration": "xač̣aṗuri",
+      "ipa": "",
+      "meaning_original": "хлеб с творогом или сыром",
+      "meaning_in_russian": "грузинское мучное изделие с начинкой из сыра",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского ხაჭაპური (xač̣aṗuri), сложения ხაჭო «творог, сыр» и პური «хлеб».",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-chacha",
+      "russian": "чача",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "č̣ač̣a",
+      "original_script": "ჭაჭა",
+      "transliteration": "č̣ač̣a",
+      "ipa": "",
+      "meaning_original": "виноградные выжимки; виноградная водка",
+      "meaning_in_russian": "грузинская виноградная водка домашней выработки",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского ჭაჭა (č̣ač̣a) «виноградные выжимки; чача»; в русском — грузинская виноградная водка.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-satsivi",
+      "russian": "сациви",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "sacivi",
+      "original_script": "საცივი",
+      "transliteration": "sacivi",
+      "ipa": "",
+      "meaning_original": "холодное блюдо",
+      "meaning_in_russian": "холодное блюдо из птицы под острым ореховым соусом",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского საცივი (sacivi), от ცივი «холодный»; название холодного блюда из птицы под ореховым соусом.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-churchkhela",
+      "russian": "чурчхела",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "čurčxela",
+      "original_script": "ჩურჩხელა",
+      "transliteration": "čurčxela",
+      "ipa": "",
+      "meaning_original": "сладость из орехов в виноградном соке",
+      "meaning_in_russian": "грузинская сладость из орехов, сваренных в виноградном соке",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского ჩურჩხელა (čurčxela) — сладость из нанизанных орехов, сваренных в виноградном соке.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-tkemali",
+      "russian": "ткемали",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "tqemali",
+      "original_script": "ტყემალი",
+      "transliteration": "tqemali",
+      "ipa": "",
+      "meaning_original": "алыча; соус из алычи",
+      "meaning_in_russian": "соус из алычи, а также само растение",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского ტყემალი (tqemali) «алыча»; в русском — соус из алычи.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-saperavi",
+      "russian": "саперави",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "saperavi",
+      "original_script": "საფერავი",
+      "transliteration": "saperavi",
+      "ipa": "",
+      "meaning_original": "сорт винограда и вина",
+      "meaning_in_russian": "сорт грузинского винограда и вино из него",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского საფერავი (saperavi) — сорт винограда и вино; название связано с окраской винограда.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-tsinandali",
+      "russian": "цинандали",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "c̣inandali",
+      "original_script": "წინანდალი",
+      "transliteration": "c̣inandali",
+      "ipa": "",
+      "meaning_original": "сорт белого вина",
+      "meaning_in_russian": "сорт грузинского белого вина из Цинандали",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского წინანდალი (c̣inandali) — топоним, ставший названием сорта белого вина.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-tamada",
+      "russian": "тамада",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "tamada",
+      "original_script": "თამადა",
+      "transliteration": "tamada",
+      "ipa": "",
+      "meaning_original": "распорядитель пира",
+      "meaning_in_russian": "распорядитель застолья, произносящий тосты",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского თამადა (tamada) «распорядитель пира»; слово широко употребляется в русской речи о кавказском застолье.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-borjomi",
+      "russian": "боржоми",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "borǰomi",
+      "original_script": "ბორჯომი",
+      "transliteration": "borǰomi",
+      "ipa": "",
+      "meaning_original": "боржоми (минеральная вода)",
+      "meaning_in_russian": "лечебная минеральная вода из грузинского города Боржоми",
+      "part_of_speech": "noun",
+      "theme": "Medicine",
+      "categories": [
+        "Medicine",
+        "Food"
+      ],
+      "difficulty": "Easy",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского ბორჯომი (borǰomi) — топоним; название минеральной воды из Боржоми.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-suluguni",
+      "russian": "сулугуни",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "sulguni",
+      "original_script": "სულგუნი",
+      "transliteration": "sulguni",
+      "ipa": "",
+      "meaning_original": "рассольный сыр",
+      "meaning_in_russian": "сорт солёного рассольного сыра",
+      "part_of_speech": "noun",
+      "theme": "Food",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "Medium",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского სულგუნი (sulguni) — сорт рассольного сыра; в русском также форма сулгуни.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-chonguri",
+      "russian": "чонгури",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "čonguri",
+      "original_script": "ჩონგური",
+      "transliteration": "čonguri",
+      "ipa": "",
+      "meaning_original": "грузинский струнный инструмент",
+      "meaning_in_russian": "грузинский четырёхструнный щипковый музыкальный инструмент",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Hard",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского ჩონგური (čonguri) — четырёхструнный щипковый инструмент с грушевидным корпусом.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ru-ka-tari",
+      "russian": "тари",
+      "source_language": "Georgian",
+      "source_language_code": "ka",
+      "original_word": "tari",
+      "original_script": "თარი",
+      "transliteration": "tari",
+      "ipa": "",
+      "meaning_original": "грузинский струнный инструмент",
+      "meaning_in_russian": "грузинский струнный щипковый музыкальный инструмент",
+      "part_of_speech": "noun",
+      "theme": "Music",
+      "categories": [
+        "Music"
+      ],
+      "difficulty": "Expert",
+      "century_of_borrowing": "19th–20th century",
+      "direct_or_indirect": "direct",
+      "intermediate_language": "",
+      "etymology_summary": "Из грузинского თარი (tari) — грузинский струнный щипковый инструмент.",
+      "verified": true,
+      "disputed": false,
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "last_reviewed": "2026-12-12"
+      },
+      "sources": [
+        {
+          "title": "Грузинская лексика в словарях русского языка",
+          "author": "М. Ахвледиани",
+          "year": "2022",
+          "publisher": "Sciences of Europe",
+          "volume": "107",
+          "entry": "",
+          "page": "101–104",
+          "url": "https://cyberleninka.ru/article/n/gruzinskaya-leksika-v-slovaryah-russkogo-yazyka"
+        },
+        {
+          "title": "Грузинская лексика в русском языке. Краткий тематический словарь",
+          "author": "Г. Г. Голетиани",
+          "year": "1972",
+          "publisher": "Издательство Тбилисского университета, Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "256",
+          "url": ""
+        },
+        {
+          "title": "ქართული ენის განმარტებითი ლექსიკონი",
+          "author": "Арн. Чикобава (ред.)",
+          "year": "1950–1964",
+          "publisher": "Тбилиси",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        },
+        {
+          "title": "Большой толковый словарь русского языка",
+          "author": "С. А. Кузнецов (гл. ред.)",
+          "year": "1998",
+          "publisher": "Норинт, Санкт-Петербург",
+          "volume": "",
+          "entry": "",
+          "page": "",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
