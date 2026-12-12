@@ -29,6 +29,6 @@ See [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) for the isolation contract
 
 Take a real-life scene, speak your part, then answer the follow-up questions. The cards are the role-play prompts owned by COSYpractice and filtered by CEFR level.
 
-**General** mode uses general `role-play` cards. **Exam** mode uses exam speaking cards and shows the exam and part labels. Deep links accept `?level=A2&mode=exam`.
+**General** mode uses general `role-play` cards. **Exam** mode uses exam speaking cards and shows two cards: an **Examiner** card with the exam script, hints, follow-up questions and marking criteria, and a **Student** card with the task and timing. The examiner briefs live in `exam-briefs.js` and cover IELTS, Cambridge A2 Key–C2 Proficiency, Trinity ISE, TOEFL iBT, ECPE, DELF/DALF, TCF, CILS, CELI, ТБУ/ТРКИ and Ελληνομάθεια. Deep links accept `?level=A2&mode=exam`.
 
 Daily handoff: `?level=B1&lang=en&card=en:speaking:gx3` opens that exact COSYpractice role-play card. The game falls back to another card at the same level when the player changes level or mode.
