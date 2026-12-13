@@ -57,8 +57,10 @@ export function renderHome({ pairs, pair, entries, t, dateKey, dailyState, offli
       <div class="lw-hero-actions">
         <button class="lw-btn" type="button" data-action="open-table" ${canPlay ? '' : 'disabled'}>${escapeHtml(t('home_table_cta', null, 'Play together'))}</button>
         <button class="lw-btn secondary" type="button" data-action="open-setup" ${canPlay ? '' : 'disabled'}>${escapeHtml(t('home_solo_cta', null, 'Practice alone'))}</button>
-        <button class="lw-btn ghost" type="button" data-action="open-browse">${escapeHtml(t('home_cta_browse', null, 'Browse the database'))}</button>
-        <button class="lw-btn ghost" type="button" data-action="open-stats">${escapeHtml(t('home_cta_stats', null, 'My statistics'))}</button>
+      </div>
+      <div class="lw-hero-links">
+        <button class="lw-btn ghost small" type="button" data-action="open-browse">${escapeHtml(t('home_cta_browse', null, 'Browse the database'))}</button>
+        <button class="lw-btn ghost small" type="button" data-action="open-stats">${escapeHtml(t('home_cta_stats', null, 'My statistics'))}</button>
       </div>
       ${offline ? `<p class="lw-small">${escapeHtml(t('offline_notice', null, 'Offline: showing the cached database.'))}</p>` : ''}
     </div>
