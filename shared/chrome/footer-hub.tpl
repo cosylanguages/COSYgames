@@ -16,7 +16,7 @@
     <div class="footer-links-col">
       <h5 data-i18n="footer_explore">Explore</h5>
       <a href="{{site.languages}}/#languages" target="_blank" rel="noopener" data-i18n="footer_languages">Languages 🌍</a>
-      <a href="{{site.languages}}/practice/" target="_blank" rel="noopener" data-i18n="footer_practice">Free Practice 💡</a>
+      <a href="{{site.practice}}/" target="_blank" rel="noopener" data-i18n="footer_practice">Free Practice 💡</a>
     </div>
     <div class="footer-links-col">
       <h5 data-i18n="footer_contact">Contact</h5>
