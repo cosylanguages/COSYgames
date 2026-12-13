@@ -1,6 +1,6 @@
 // Offline shell for Guess the Loanword. Datasets are cached the first time a
 // pair is opened, so the game keeps working after the first visit.
-const VERSION = 'loanwords-v15';
+const VERSION = 'loanwords-v16';
 const SHELL = [
   './',
   './index.html',

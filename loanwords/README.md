@@ -1,6 +1,6 @@
 # Guess the Loanword
 
-A table game of language contact for native Russian speakers: one host reads the word aloud, the table guesses its source, and every card opens a documented etymology and its scholarly sources.
+A table game of language contact for native Russian speakers: one word appears, a host reads it aloud, the table guesses its source, and one tap flips the card to a documented answer.
 
 <!-- cosy:manifest:start -->
 **At a glance**
@@ -29,11 +29,11 @@ See [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) for the isolation contract
 *Generated from `games/index.json`, `GAMES_INVENTORY.json`, and `data/game-taxonomy.json` by `node scripts/sync-game-manifests.js`.*
 <!-- cosy:manifest:end -->
 
-## Table mode
+## Play together
 
-Table mode is the social format. One native Russian speaker holds the device, reads the Russian headword aloud, and passes it to the table. The table discusses the word and chooses the source language, the original source word, or the direct/indirect borrowing route. The reveal card then shows the documented route, century, etymology summary and sources.
+Play together is the social format. Choose a deck and one word fills the card. A native Russian speaker reads it aloud; the table guesses the donor language. Anyone taps the card to flip it. The back shows the donor language, the Latinised original word, its meaning in Russian, the borrowing century, the route and the cited authorities. Tap **Next card** when the table is ready.
 
-The host card is deliberately hidden from the table. The card, not the host, is the authority. This keeps the game honest when the host is not a linguist and makes the session work in mixed groups where only one person speaks Russian.
+There is no handoff screen, no multiple choice and no score. The card is the whole interaction: one word on the front, one sourced answer on the back.
 
 ## Linguist mode
 

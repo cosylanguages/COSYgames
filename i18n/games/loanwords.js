@@ -1154,14 +1154,77 @@ window.COSYGameStrings['loanwords'] = {
       "it": "Leggi metodologia e fonti →",
       "ru": "Методология и источники →"
     },
+    "group_done_sub": {
+      "de": "Noch einmal spielen oder eine andere Sprache wählen.",
+      "el": "Παίξτε ξανά ή επιλέξτε άλλη γλώσσα.",
+      "en": "Play again or choose another language.",
+      "es": "Juega otra vez o elige otro idioma.",
+      "fr": "Rejouez ou choisissez une autre langue.",
+      "it": "Gioca di nuovo o scegli un’altra lingua.",
+      "ru": "Сыграйте ещё раз или выберите другой язык."
+    },
+    "group_done_title": {
+      "de": "Deck beendet",
+      "el": "Η τράπουλα τελείωσε",
+      "en": "Deck finished",
+      "es": "Baraja terminada",
+      "fr": "Paquet terminé",
+      "it": "Mazzo finito",
+      "ru": "Колода закончилась"
+    },
+    "group_finish": {
+      "de": "Fertig",
+      "el": "Τέλος",
+      "en": "Finish",
+      "es": "Terminar",
+      "fr": "Terminer",
+      "it": "Fine",
+      "ru": "Готово"
+    },
+    "group_next": {
+      "de": "Nächste Karte",
+      "el": "Επόμενη κάρτα",
+      "en": "Next card",
+      "es": "Siguiente tarjeta",
+      "fr": "Carte suivante",
+      "it": "Carta successiva",
+      "ru": "Следующая карточка"
+    },
+    "group_surprise": {
+      "de": "Überrasch mich",
+      "el": "Έκπληξή με",
+      "en": "Surprise me",
+      "es": "Sorpréndeme",
+      "fr": "Surprends-moi",
+      "it": "Sorprendimi",
+      "ru": "Удиви меня"
+    },
+    "group_tap": {
+      "de": "Tippe auf die Karte",
+      "el": "Πατήστε την κάρτα για αποκάλυψη",
+      "en": "Tap the card to reveal",
+      "es": "Toca la tarjeta para revelar",
+      "fr": "Touchez la carte pour révéler",
+      "it": "Tocca la carta per rivelare",
+      "ru": "Нажмите на карточку"
+    },
+    "group_end": {
+      "de": "Beenden",
+      "el": "Τέλος",
+      "en": "End",
+      "es": "Terminar",
+      "fr": "Terminer",
+      "it": "Termina",
+      "ru": "Завершить"
+    },
     "home_solo_cta": {
-      "de": "Solo üben",
-      "el": "Ατομική εξάσκηση",
-      "en": "Solo practice",
-      "es": "Práctica individual",
-      "fr": "Entraînement solo",
-      "it": "Pratica da solo",
-      "ru": "Соло-тренировка"
+      "de": "Allein üben",
+      "el": "Εξάσκηση μόνος",
+      "en": "Practice alone",
+      "es": "Practicar solo",
+      "fr": "Pratiquer seul",
+      "it": "Esercitati da solo",
+      "ru": "Тренироваться одному"
     },
     "home_solo_title": {
       "de": "Solo üben",
@@ -1173,22 +1236,22 @@ window.COSYGameStrings['loanwords'] = {
       "ru": "Соло-тренировка"
     },
     "home_subtitle": {
-      "de": "Eine Muttersprachlerin oder ein Muttersprachler liest das Wort vor. Der Tisch rekonstruiert seine Herkunft. Jede Antwort öffnet eine belegte Etymologie.",
-      "el": "Ένας φυσικός ομιλητής διαβάζει τη λέξη. Το τραπέζι ανασυνθέτει την προέλευσή της. Κάθε απάντηση ανοίγει τεκμηριωμένη ετυμολογία.",
-      "en": "One native speaker reads the word. The table reconstructs where it came from. Every answer opens a documented etymology.",
-      "es": "Un hablante nativo lee la palabra. La mesa reconstruye su origen. Cada respuesta abre una etimología documentada.",
-      "fr": "Un locuteur natif lit le mot. La table reconstitue son origine. Chaque réponse ouvre une étymologie documentée.",
-      "it": "Un madrelingua legge la parola. Il tavolo ricostruisce la sua origine. Ogni risposta apre un’etimologia documentata.",
-      "ru": "Носитель языка читает слово. Стол восстанавливает его происхождение. Каждый ответ открывает документированную этимологию."
+      "de": "Der Gastgeber liest das russische Wort vor. Alle raten, woher es kommt. Tippe auf die Karte, um die Antwort zu sehen.",
+      "el": "Ο οικοδεσπότης διαβάζει τη ρωσική λέξη. Όλοι μαντεύουν από πού προέρχεται. Πατήστε την κάρτα για την απάντηση.",
+      "en": "The host reads the Russian word. Everyone guesses where it came from. Tap the card to reveal the answer.",
+      "es": "El anfitrión lee la palabra rusa. Todos adivinan de dónde viene. Toca la tarjeta para ver la respuesta.",
+      "fr": "L’hôte lit le mot russe. Tout le monde devine son origine. Touchez la carte pour révéler la réponse.",
+      "it": "L’ospite legge la parola russa. Tutti indovinano da dove viene. Tocca la carta per rivelare la risposta.",
+      "ru": "Ведущий читает русское слово. Все угадывают, откуда оно пришло. Нажмите на карточку, чтобы увидеть ответ."
     },
     "home_table_cta": {
-      "de": "Am Tisch spielen",
-      "el": "Παίξε στο τραπέζι",
-      "en": "Play at the table",
-      "es": "Jugar en la mesa",
-      "fr": "Jouer à table",
-      "it": "Gioca al tavolo",
-      "ru": "Играть за столом"
+      "de": "Zusammen spielen",
+      "el": "Παίξτε μαζί",
+      "en": "Play together",
+      "es": "Jugar juntos",
+      "fr": "Jouer ensemble",
+      "it": "Gioca insieme",
+      "ru": "Играйте вместе"
     },
     "home_title": {
       "de": "Errate das Lehnwort",
@@ -2586,13 +2649,13 @@ window.COSYGameStrings['loanwords'] = {
       "ru": "Карточка {current} из {total}"
     },
     "table_change_setup": {
-      "de": "Einstellungen ändern",
-      "el": "Αλλαγή ρυθμίσεων",
-      "en": "Change settings",
-      "es": "Cambiar ajustes",
-      "fr": "Modifier les réglages",
-      "it": "Cambia impostazioni",
-      "ru": "Изменить настройки"
+      "de": "Deck wechseln",
+      "el": "Αλλαγή τράπουλας",
+      "en": "Change deck",
+      "es": "Cambiar baraja",
+      "fr": "Changer de paquet",
+      "it": "Cambia mazzo",
+      "ru": "Сменить колоду"
     },
     "table_done_draw": {
       "de": "Unentschieden",
@@ -2640,13 +2703,13 @@ window.COSYGameStrings['loanwords'] = {
       "ru": "Нет проверенных карточек без споров по этим фильтрам."
     },
     "table_eyebrow": {
-      "de": "Tischmodus · muttersprachlicher Gastgeber",
-      "el": "Λειτουργία τραπεζιού · φυσικός ομιλητής",
-      "en": "Table mode · native speaker host",
-      "es": "Modo mesa · anfitrión nativo",
-      "fr": "Mode table · hôte natif",
-      "it": "Modalità tavolo · ospite madrelingua",
-      "ru": "Режим стола · носитель языка"
+      "de": "Zusammen spielen",
+      "el": "Παίξτε μαζί",
+      "en": "Play together",
+      "es": "Jugar juntos",
+      "fr": "Jouer ensemble",
+      "it": "Gioca insieme",
+      "ru": "Играйте вместе"
     },
     "table_handoff_desc": {
       "de": "Die Gastgeberin oder der Gastgeber liest das Wort vor. Der Tisch darf die Antwortkarte nicht sehen.",
@@ -2820,13 +2883,13 @@ window.COSYGameStrings['loanwords'] = {
       "ru": "Нет проверенных карточек без споров с такими настройками."
     },
     "table_pair": {
-      "de": "Deck",
-      "el": "Τράπουλα",
-      "en": "Deck",
-      "es": "Baraja",
-      "fr": "Paquet",
-      "it": "Mazzo",
-      "ru": "Колода"
+      "de": "Wähle ein Deck",
+      "el": "Διάλεξε τράπουλα",
+      "en": "Choose a deck",
+      "es": "Elige una baraja",
+      "fr": "Choisissez un paquet",
+      "it": "Scegli un mazzo",
+      "ru": "Выберите колоду"
     },
     "table_prompt_century": {
       "de": "Wann wurde es entlehnt?",
@@ -2865,22 +2928,22 @@ window.COSYGameStrings['loanwords'] = {
       "ru": "Как оно попало в язык?"
     },
     "table_quit_confirm": {
-      "de": "Diese Runde beenden und den Stand sehen?",
-      "el": "Να τελειώσει το τραπέζι και να δεις το σκορ;",
-      "en": "End this table and see the score?",
-      "es": "¿Terminar esta mesa y ver la puntuación?",
-      "fr": "Terminer cette table et voir le score ?",
-      "it": "Terminare questo tavolo e vedere il punteggio?",
-      "ru": "Завершить стол и увидеть счёт?"
+      "de": "Dieses Deck beenden?",
+      "el": "Να τελειώσει αυτή η τράπουλα;",
+      "en": "End this deck?",
+      "es": "¿Terminar esta baraja?",
+      "fr": "Terminer ce paquet ?",
+      "it": "Terminare questo mazzo?",
+      "ru": "Завершить эту колоду?"
     },
     "table_replay": {
-      "de": "Noch eine Runde",
-      "el": "Παίξε άλλο τραπέζι",
-      "en": "Play another table",
-      "es": "Jugar otra mesa",
-      "fr": "Rejouer une table",
-      "it": "Gioca un altro tavolo",
-      "ru": "Ещё один стол"
+      "de": "Noch einmal spielen",
+      "el": "Παίξτε ξανά",
+      "en": "Play again",
+      "es": "Jugar otra vez",
+      "fr": "Rejouer",
+      "it": "Gioca di nuovo",
+      "ru": "Сыграть ещё"
     },
     "table_reveal_correct": {
       "de": "Der Tisch hat es erraten",
@@ -2946,13 +3009,13 @@ window.COSYGameStrings['loanwords'] = {
       "ru": "Накройте стол"
     },
     "table_subtitle": {
-      "de": "Eine Muttersprachlerin oder ein Muttersprachler liest das Wort vor. Alle anderen rekonstruieren seine Herkunft. Die Karte, nicht der Gastgeber, ist die Autorität.",
-      "el": "Ένας φυσικός ομιλητής διαβάζει τη λέξη δυνατά. Οι υπόλοιποι ανασυνθέτουν την προέλευσή της. Η κάρτα, όχι ο οικοδεσπότης, έχει την αυθεντία.",
-      "en": "One native speaker reads the word aloud. Everyone else reconstructs where it came from. The card, not the host, is the authority.",
-      "es": "Un hablante nativo lee la palabra en voz alta. Los demás reconstruyen su origen. La tarjeta, no el anfitrión, tiene la autoridad.",
-      "fr": "Un locuteur natif lit le mot à voix haute. Les autres reconstituent son origine. La carte, et non l’hôte, fait autorité.",
-      "it": "Un madrelingua legge la parola ad alta voce. Gli altri ricostruiscono la sua origine. La carta, non l’ospite, è l’autorità.",
-      "ru": "Носитель языка читает слово вслух. Остальные восстанавливают его происхождение. Авторитет — карточка, а не ведущий."
+      "de": "Der Gastgeber liest das Wort vor. Alle raten die Herkunftssprache. Tippe auf die Karte, um die Antwort zu sehen.",
+      "el": "Ο οικοδεσπότης διαβάζει τη λέξη. Όλοι μαντεύουν τη γλώσσα προέλευσης. Πατήστε την κάρτα για την απάντηση.",
+      "en": "The host reads the word aloud. Everyone guesses the donor language. Tap the card to reveal the answer.",
+      "es": "El anfitrión lee la palabra en voz alta. Todos adivinan la lengua de origen. Toca la tarjeta para ver la respuesta.",
+      "fr": "L’hôte lit le mot à voix haute. Tout le monde devine la langue d’origine. Touchez la carte pour révéler la réponse.",
+      "it": "L’ospite legge la parola ad alta voce. Tutti indovinano la lingua d’origine. Tocca la carta per rivelare la risposta.",
+      "ru": "Ведущий читает слово вслух. Все угадывают язык-источник. Нажмите на карточку, чтобы увидеть ответ."
     },
     "table_summary": {
       "de": "Tischübersicht",
@@ -2982,13 +3045,13 @@ window.COSYGameStrings['loanwords'] = {
       "ru": "Сначала обсудите. Ведущий не должен выдавать ответ."
     },
     "table_title": {
-      "de": "Den Tisch decken",
-      "el": "Στρώσε το τραπέζι",
-      "en": "Set the table",
-      "es": "Prepara la mesa",
-      "fr": "Préparez la table",
-      "it": "Prepara il tavolo",
-      "ru": "Накройте стол"
+      "de": "Ein Wort. Ein Telefon.",
+      "el": "Μία λέξη. Ένα τηλέφωνο.",
+      "en": "One word. One phone.",
+      "es": "Una palabra. Un teléfono.",
+      "fr": "Un mot. Un téléphone.",
+      "it": "Una parola. Un telefono.",
+      "ru": "Одно слово. Один телефон."
     },
     "table_variant": {
       "de": "Was errät der Tisch?",

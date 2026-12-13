@@ -52,8 +52,6 @@ export async function startApp({ t, root }) {
   const settings = state.profile.settings;
   settings.categories = Array.isArray(settings.categories) ? settings.categories : [];
   settings.difficulties = Array.isArray(settings.difficulties) ? settings.difficulties : [];
-  settings.tableMode = ['language', 'origin', 'path'].includes(settings.tableMode) ? settings.tableMode : 'language';
-  settings.tableCount = [5, 10, 15].includes(Number(settings.tableCount)) ? Number(settings.tableCount) : 10;
 
   function pairById(id) {
     return state.pairs.find((pair) => pair.id === id) || null;
@@ -330,8 +328,6 @@ export async function startApp({ t, root }) {
       return;
     }
     if (route.params.pair) settings.pair = route.params.pair;
-    if (route.params.mode) settings.tableMode = route.params.mode;
-    if (route.params.count) settings.tableCount = Number(route.params.count);
     persist();
 
     if (!route.params.r) {
@@ -342,19 +338,14 @@ export async function startApp({ t, root }) {
       }
       root.innerHTML = renderTableSetup({
         pairs: state.pairs,
-        pair,
-        entries: state.entries,
         t,
-        settings,
         offline: store.offline,
       });
       setScoreDisplay();
       return;
     }
 
-    const mode = ['language', 'origin', 'path'].includes(route.params.mode) ? route.params.mode : settings.tableMode;
-    const count = [5, 10, 15].includes(Number(route.params.count)) ? Number(route.params.count) : settings.tableCount;
-    const key = ['table', pair.id, mode, String(count), route.params.r].join('|');
+    const key = ['group', pair.id, route.params.r].join('|');
     if (state.session && state.sessionKey === key && state.session.isTableSession) return;
     if (state.session) state.session.destroy();
 
@@ -363,39 +354,14 @@ export async function startApp({ t, root }) {
       t,
       pair,
       entries: state.entries,
-      allEntries: state.allEntries,
-      languageEntries: state.pairs
-        .filter((item) => item.status === 'available')
-        .map((item) => ({ source_language: item.source_language, source_language_code: item.source_code })),
-      settings: { categories: settings.categories, difficulties: settings.difficulties },
-      mode,
-      count,
-      onFinish: (result) => finishTableSession(result),
-      onReplay: () => navigate(buildHash('table', {
-        pair: pair.id,
-        mode,
-        count,
-        r: String(Date.now()),
-      })),
+      count: 10,
+      onReplay: () => navigate(buildHash('table', { pair: pair.id, r: String(Date.now()) })),
       onChangeSetup: () => navigate(buildHash('table', { pair: pair.id })),
       onHome: () => navigate('#/'),
     });
     state.session = session;
     state.sessionKey = key;
     session.start();
-    setScoreDisplay();
-  }
-
-  function finishTableSession(result) {
-    recordGame(state.profile, {
-      pairId: result.pairId,
-      mode: 'table',
-      score: result.score,
-      correct: result.correct,
-      answers: result.answers,
-    });
-    persist();
-    if (window.COSYLoanwordScores) window.COSYLoanwordScores.save(result);
     setScoreDisplay();
   }
 
@@ -469,33 +435,19 @@ export async function startApp({ t, root }) {
       navigate('#/about');
     } else if (action === 'open-table') {
       navigate(buildHash('table', { pair: settings.pair || '' }));
-    } else if (action === 'start-table') {
-      const mode = settings.tableMode || 'origin';
-      const count = settings.tableCount || 10;
-      navigate(buildHash('table', {
-        pair: settings.pair || '',
-        mode,
-        count,
-        r: String(Date.now()),
-      }));
-    } else if (action === 'select-table-mode') {
-      settings.tableMode = target.getAttribute('data-mode') || 'origin';
+    } else if (action === 'start-group') {
+      const requested = target.getAttribute('data-pair');
+      const pool = availablePairs();
+      const fullDecks = pool.filter((pair) => pair.entry_count >= 10);
+      const surprisePool = fullDecks.length ? fullDecks : pool;
+      const pairId = requested || (surprisePool[Math.floor(Math.random() * surprisePool.length)] || {}).id;
+      if (!pairId) return;
+      settings.pair = pairId;
       persist();
-      renderRoute();
-    } else if (action === 'select-table-count') {
-      settings.tableCount = Number(target.getAttribute('data-count')) || 10;
-      persist();
-      renderRoute();
-    } else if (action === 'table-host-ready') {
-      if (state.session && state.session.isTableSession) state.session.hostReady();
-    } else if (action === 'table-hide') {
-      if (state.session && state.session.isTableSession) state.session.hideAndPass();
-    } else if (action === 'table-answer') {
-      if (state.session && state.session.isTableSession) {
-        state.session.answer(target.getAttribute('data-value'));
-        setScoreDisplay();
-      }
-    } else if (action === 'table-next') {
+      navigate(buildHash('table', { pair: pairId, r: String(Date.now()) }));
+    } else if (action === 'group-flip') {
+      if (state.session && state.session.isTableSession) state.session.flip();
+    } else if (action === 'group-next') {
       if (state.session && state.session.isTableSession) state.session.next();
     } else if (action === 'table-quit') {
       if (state.session && state.session.isTableSession) state.session.requestQuit();
@@ -503,7 +455,7 @@ export async function startApp({ t, root }) {
       if (state.session && state.session.isTableSession) {
         state.session.replay();
         setScoreDisplay();
-      } else navigate(buildHash('table', { pair: settings.pair || '', mode: settings.tableMode || 'origin', count: settings.tableCount || 10, r: String(Date.now()) }));
+      } else navigate(buildHash('table', { pair: settings.pair || '', r: String(Date.now()) }));
     } else if (action === 'open-setup') {
       navigate(buildHash('setup', { pair: settings.pair || '', mode: settings.mode || '' }));
     } else if (action === 'retry') {

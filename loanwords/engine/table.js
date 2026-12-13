@@ -28,6 +28,13 @@ export function tablePool(entries, { mode = 'origin', filters = {} } = {}) {
     .filter((entry) => mode !== 'century' || Boolean(centuryKey(entry)));
 }
 
+export function buildGroupDeck({ entries, count = 10, rng = Math.random } = {}) {
+  const pool = (entries || []).filter(tableEligible);
+  if (!pool.length) return [];
+  const wanted = Math.max(1, Math.min(Number(count) || 10, pool.length));
+  return shuffle(pool, rng).slice(0, wanted);
+}
+
 export function buildTableDeck({
   entries,
   allEntries = entries,

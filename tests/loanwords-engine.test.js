@@ -5,7 +5,7 @@ const path = require('node:path');
 
 const { normalizeAnswer, transliterateRussian, transliterateHeadword, answerVariants } = require('../loanwords/engine/normalize.js');
 const { buildQuestions, filterEntries, isQuestionCorrect, makeQuestion, pointsFor } = require('../loanwords/engine/quiz.js');
-const { buildTableDeck, tableEligible, tablePool, tableScore, tableSummary } = require('../loanwords/engine/table.js');
+const { buildGroupDeck, buildTableDeck, tableEligible, tablePool, tableScore, tableSummary } = require('../loanwords/engine/table.js');
 const { headwordOf, validateEntry, centuryKey } = require('../loanwords/engine/schema.js');
 const { buildSearchIndex, searchEntries, facets } = require('../loanwords/engine/search.js');
 const {
@@ -271,4 +271,67 @@ test('table language variant asks for the donor language', () => {
     assert.equal(round.options.length, 4);
     assert.ok(round.options.some((option) => option.value === round.answer));
   }
+});
+
+test('group deck keeps only eligible entries and caps the deck', () => {
+  const deck = buildGroupDeck({ entries: ALL_DATA, count: 5, rng: () => 0.42 });
+  assert.equal(deck.length, 5);
+  assert.equal(new Set(deck.map((entry) => entry.id)).size, 5);
+  assert.ok(deck.every(tableEligible));
+});
+
+test('group card front shows only the Russian word', async () => {
+  const { TableSession } = await import('../loanwords/ui/table.js');
+  const entry = BY_WORD.get('вокзал');
+  const session = new TableSession({
+    root: {},
+    t: (key, params, fallback) => fallback || key,
+    pair: { id: 'russian-english' },
+    entries: [entry],
+    count: 1,
+  });
+  const front = session.renderFront();
+  const back = session.renderBack();
+  assert.match(front, /вокзал/);
+  assert.doesNotMatch(front, /English|Vauxhall|vokzal|station|century/i);
+  assert.match(back, /English/);
+  assert.match(back, /Vauxhall/);
+});
+
+test('group session flips, advances and finishes the deck', async () => {
+  const { TableSession } = await import('../loanwords/ui/table.js');
+  const root = { innerHTML: '', querySelector: () => null };
+  const session = new TableSession({
+    root,
+    t: (key, params, fallback) => fallback || key,
+    pair: { id: 'russian-english' },
+    entries: [BY_WORD.get('вокзал')],
+    count: 1,
+  });
+  assert.equal(session.flipped, false);
+  session.flip();
+  assert.equal(session.flipped, true);
+  assert.match(root.innerHTML, /Vauxhall/);
+  session.next();
+  assert.equal(session.finished, true);
+  assert.match(root.innerHTML, /Deck finished/);
+});
+
+test('group keyboard flips the card, then advances', async () => {
+  const { TableSession } = await import('../loanwords/ui/table.js');
+  const root = { innerHTML: '', querySelector: () => null };
+  const session = new TableSession({
+    root,
+    t: (key, params, fallback) => fallback || key,
+    pair: { id: 'russian-english' },
+    entries: [BY_WORD.get('вокзал')],
+    count: 1,
+  });
+  const event = (key, tagName = 'BODY') => ({ key, target: { tagName }, preventDefault() {} });
+  session.handleKey(event(' ', 'SELECT'));
+  assert.equal(session.flipped, false);
+  session.handleKey(event(' '));
+  assert.equal(session.flipped, true);
+  session.handleKey(event('Enter'));
+  assert.equal(session.finished, true);
 });
