@@ -579,7 +579,7 @@ body.game-standalone.cosy-game-theme .game-header-info {
   display: grid;
   place-items: center;
   font-family: var(--font-serif, serif);
-  font-size: clamp(0.62rem, 2.1vw, 1.18rem);
+  font-size: clamp(0.55rem, 1.4vw, 0.95rem);
   font-weight: 700;
   line-height: 1;
   cursor: pointer;

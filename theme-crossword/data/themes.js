@@ -25,6 +25,11 @@
             { word: 'CLEANER', clue: 'A person who cleans buildings and offices.' },
             { word: 'WRITER', clue: 'A person who writes books, stories, or articles.' },
             { word: 'SELLER', clue: 'A person who sells things in a shop or market.' },
+            { word: 'VET', clue: 'A doctor who treats animals.' },
+            { word: 'CHEF', clue: 'A professional cook, especially in a restaurant.' },
+            { word: 'GUARD', clue: 'A person who protects a place or people.' },
+            { word: 'CLERK', clue: 'A person who handles records or serves customers in an office.' },
+            { word: 'MAID', clue: 'A person who cleans rooms in a hotel or house.' },
           ]
         },
         {
@@ -42,6 +47,11 @@
             { word: 'ACTOR', clue: 'A person who performs in films or plays.' },
             { word: 'PAINTER', clue: 'A person who paints pictures or walls.' },
             { word: 'BUILDER', clue: 'A person who constructs houses and other buildings.' },
+            { word: 'DENTIST', clue: 'A person who treats teeth.' },
+            { word: 'JANITOR', clue: 'A person who cleans and maintains a building.' },
+            { word: 'CASHIER', clue: 'A person who takes payments in a shop.' },
+            { word: 'JUDGE', clue: 'A person who decides cases in a court.' },
+            { word: 'COACH', clue: 'A person who trains a sports team or player.' },
           ]
         },
         {
@@ -59,6 +69,11 @@
             { word: 'CARPENTER', clue: 'A person who makes and repairs wooden structures.' },
             { word: 'GARDENER', clue: 'A person who tends plants and gardens.' },
             { word: 'SECRETARY', clue: 'A person who handles office correspondence and records.' },
+            { word: 'ELECTRICIAN', clue: 'A person who installs and repairs electrical systems.' },
+            { word: 'PHOTOGRAPHER', clue: 'A person who takes photographs.' },
+            { word: 'PROFESSOR', clue: 'A senior teacher at a university.' },
+            { word: 'THERAPIST', clue: 'A person trained to treat mental or physical conditions.' },
+            { word: 'SURGEON', clue: 'A doctor who performs operations.' },
           ]
         },
         {
@@ -76,6 +91,11 @@
             { word: 'DEVELOPER', clue: 'A person who builds software or property.' },
             { word: 'INSTRUCTOR', clue: 'A person who teaches a practical skill or course.' },
             { word: 'INSPECTOR', clue: 'A person who checks that rules and standards are met.' },
+            { word: 'COORDINATOR', clue: 'A person who organizes people or activities.' },
+            { word: 'SPECIALIST', clue: 'A person with deep knowledge of one area.' },
+            { word: 'ADMINISTRATOR', clue: 'A person who manages the daily work of an organization.' },
+            { word: 'CONTRACTOR', clue: 'A person or company hired to do building or other work.' },
+            { word: 'PUBLISHER', clue: 'A person or company that produces books or newspapers.' },
           ]
         },
         {
@@ -93,6 +113,11 @@
             { word: 'ANTHROPOLOGIST', clue: 'A person who studies human societies and cultures.' },
             { word: 'SOCIOLOGIST', clue: 'A person who studies society and social behaviour.' },
             { word: 'ARCHIVIST', clue: 'A person who preserves and organizes historical records.' },
+            { word: 'BIOLOGIST', clue: 'A scientist who studies living things.' },
+            { word: 'ECONOMIST', clue: 'A specialist who studies economies and financial systems.' },
+            { word: 'GEOLOGIST', clue: 'A scientist who studies rocks and the earth.' },
+            { word: 'DIPLOMAT', clue: 'An official who represents a country abroad.' },
+            { word: 'STATISTICIAN', clue: 'A person who collects and analyses numerical data.' },
           ]
         },
         {
@@ -110,6 +135,11 @@
             { word: 'PALEOGRAPHER', clue: 'A specialist who studies ancient handwriting.' },
             { word: 'NUMISMATIST', clue: 'A person who studies or collects coins.' },
             { word: 'PHILOLOGIST', clue: 'A scholar who studies language and historical texts.' },
+            { word: 'CRYPTOGRAPHER', clue: 'A specialist who designs or studies codes.' },
+            { word: 'ASTRONOMER', clue: 'A scientist who studies stars and planets.' },
+            { word: 'PHILANTHROPIST', clue: 'A person who gives money and help to good causes.' },
+            { word: 'ORTHOEPIST', clue: 'A specialist in correct pronunciation.' },
+            { word: 'EPIGRAPHER', clue: 'A scholar who studies ancient inscriptions.' },
           ]
         }
       ]
@@ -135,6 +165,11 @@
             { word: 'RUG', clue: 'A small carpet for the floor.' },
             { word: 'CLOCK', clue: 'A device that shows the time.' },
             { word: 'PILLOW', clue: 'A soft cushion for your head in bed.' },
+            { word: 'MAT', clue: 'A small flat piece of material on the floor.' },
+            { word: 'BOX', clue: 'A container with a lid for storing things.' },
+            { word: 'BASKET', clue: 'A container made of woven material.' },
+            { word: 'HOOK', clue: 'A curved piece of metal for hanging things.' },
+            { word: 'STAND', clue: 'A piece of furniture that holds something upright.' },
           ]
         },
         {
@@ -152,6 +187,11 @@
             { word: 'CURTAIN', clue: 'A cloth that covers a window.' },
             { word: 'BLANKET', clue: 'A warm cover for a bed.' },
             { word: 'MATTRESS', clue: 'The soft part of a bed you lie on.' },
+            { word: 'SHELVES', clue: 'Flat boards attached to a wall or frame for storage.' },
+            { word: 'BUNK', clue: 'A bed with another bed above it.' },
+            { word: 'CRIB', clue: 'A small bed with high sides for a baby.' },
+            { word: 'CHEST', clue: 'A large box with a lid for storing things.' },
+            { word: 'VANITY', clue: 'A dressing table with a mirror.' },
           ]
         },
         {
@@ -169,6 +209,11 @@
             { word: 'FOOTSTOOL', clue: 'A low support for resting your feet.' },
             { word: 'COATRACK', clue: 'A stand with hooks for hanging coats.' },
             { word: 'SHELVING', clue: 'A set of shelves or the material for them.' },
+            { word: 'MANTEL', clue: 'The shelf above a fireplace.' },
+            { word: 'DIVIDER', clue: 'A screen or piece of furniture that separates a room.' },
+            { word: 'LOUNGE', clue: 'A comfortable room or piece of furniture for relaxing.' },
+            { word: 'ROCKER', clue: 'A chair that moves back and forth on curved pieces.' },
+            { word: 'SWIVEL', clue: 'A chair that turns around on its base.' },
           ]
         },
         {
@@ -186,6 +231,11 @@
             { word: 'SETTEE', clue: 'A small sofa with a back and arms.' },
             { word: 'BANQUETTE', clue: 'A long upholstered bench, often in a restaurant.' },
             { word: 'MANTELPIECE', clue: 'The shelf above a fireplace.' },
+            { word: 'CABINETRY', clue: 'The built-in cupboards and cabinets in a room.' },
+            { word: 'FOOTBOARD', clue: 'The panel at the foot of a bed.' },
+            { word: 'BEDSTEAD', clue: 'The frame that supports a bed.' },
+            { word: 'WASHSTAND', clue: 'A small table holding a basin for washing.' },
+            { word: 'CELLARET', clue: 'A small cabinet for storing bottles.' },
           ]
         },
         {
@@ -203,6 +253,11 @@
             { word: 'CHESTERFIELD', clue: 'A deep buttoned sofa with rolled arms.' },
             { word: 'WINGBACK', clue: 'An armchair with high side panels for warmth.' },
             { word: 'RECAMIER', clue: 'A long sofa with one raised end.' },
+            { word: 'ESCRITOIRE', clue: 'A writing desk with drawers.' },
+            { word: 'TABOURET', clue: 'A low stool without a back.' },
+            { word: 'SERVANTE', clue: 'A small cabinet or side table.' },
+            { word: 'MARQUISE', clue: 'A wide sofa with a high back.' },
+            { word: 'CABRIOLET', clue: 'A light chair with curved legs.' },
           ]
         },
         {
@@ -220,6 +275,11 @@
             { word: 'CONFIDANTE', clue: 'A small sofa with a back and two seats.' },
             { word: 'DUCHESSE', clue: 'An elegant upholstered sofa or daybed.' },
             { word: 'BERGERE', clue: 'A French armchair with an upholstered back and sides.' },
+            { word: 'DIRECTOIRE', clue: 'A French furniture style from the late 18th century.' },
+            { word: 'LOUISQUINZE', clue: 'An ornate French furniture style from the 18th century.' },
+            { word: 'VOLTAIRE', clue: 'A French armchair with a high back and wooden frame.' },
+            { word: 'BONHEUR', clue: 'A small writing desk with drawers.' },
+            { word: 'DESSERTE', clue: 'A small sideboard or serving table.' },
           ]
         }
       ]
@@ -245,6 +305,11 @@
             { word: 'WRITING', clue: 'Creating stories, letters, or poems.' },
             { word: 'SKATING', clue: 'Moving on ice or wheels with special boots.' },
             { word: 'BAKING', clue: 'Making bread, cakes, or cookies in an oven.' },
+            { word: 'WALKING', clue: 'Going somewhere on foot for pleasure or exercise.' },
+            { word: 'JUMPING', clue: 'Springing off the ground with both feet.' },
+            { word: 'SKIPPING', clue: 'Jumping over a rope or moving with light steps.' },
+            { word: 'SWINGING', clue: 'Moving back and forth on a seat hanging from ropes.' },
+            { word: 'THROWING', clue: 'Sending something through the air with your hand.' },
           ]
         },
         {
@@ -262,6 +327,11 @@
             { word: 'SKIING', clue: 'Moving over snow on long narrow boards.' },
             { word: 'SURFING', clue: 'Riding waves on a board.' },
             { word: 'BOWLING', clue: 'A game of rolling a ball to knock down pins.' },
+            { word: 'TENNIS', clue: 'A game in which players hit a ball over a net with rackets.' },
+            { word: 'FOOTBALL', clue: 'A team game in which players kick a ball.' },
+            { word: 'BASEBALL', clue: 'A game in which players hit a ball with a bat.' },
+            { word: 'VOLLEYBALL', clue: 'A game in which two teams hit a ball over a net.' },
+            { word: 'BADMINTON', clue: 'A game in which players hit a shuttlecock over a net.' },
           ]
         },
         {
@@ -279,6 +349,11 @@
             { word: 'KAYAKING', clue: 'Paddling a small narrow boat.' },
             { word: 'SAILING', clue: 'Travelling on water using wind and sails.' },
             { word: 'WOODWORKING', clue: 'Making things from wood.' },
+            { word: 'CANOEING', clue: 'Travelling on water in a small light boat.' },
+            { word: 'DIVING', clue: 'Jumping into water, often as a sport.' },
+            { word: 'JUGGLING', clue: 'Keeping several objects in the air at once.' },
+            { word: 'ORIGAMI', clue: 'The art of folding paper into shapes.' },
+            { word: 'PATCHWORK', clue: 'Sewing small pieces of fabric together.' },
           ]
         },
         {
@@ -296,6 +371,11 @@
             { word: 'CROCHETING', clue: 'Making fabric with a hooked needle and yarn.' },
             { word: 'WHITTLING', clue: 'Carving small objects from wood with a knife.' },
             { word: 'FORAGING', clue: 'Searching for wild food such as berries or mushrooms.' },
+            { word: 'SCRAPBOOKING', clue: 'Making albums of photos and memories.' },
+            { word: 'QUILTING', clue: 'Sewing layers of fabric to make a thick cover.' },
+            { word: 'MACRAME', clue: 'Making decorative knots from cord.' },
+            { word: 'BASKETRY', clue: 'The craft of making baskets.' },
+            { word: 'BREWING', clue: 'Making beer or other fermented drinks at home.' },
           ]
         },
         {
@@ -313,6 +393,11 @@
             { word: 'CAVING', clue: 'Exploring caves as a hobby.' },
             { word: 'TRIATHLON', clue: 'A race combining swimming, cycling, and running.' },
             { word: 'RACQUETBALL', clue: 'A fast game played in a walled court with rackets.' },
+            { word: 'MARATHON', clue: 'A long running race of about 42 kilometres.' },
+            { word: 'DECATHLON', clue: 'An athletics competition with ten events.' },
+            { word: 'BIATHLON', clue: 'A winter sport combining skiing and shooting.' },
+            { word: 'PENTATHLON', clue: 'An athletics competition with five events.' },
+            { word: 'HURDLING', clue: 'Running and jumping over barriers in a race.' },
           ]
         },
         {
@@ -330,6 +415,11 @@
             { word: 'ENTOMOLOGY', clue: 'The scientific study of insects.' },
             { word: 'ICHTHYOLOGY', clue: 'The scientific study of fish.' },
             { word: 'VEXILLOLOGY', clue: 'The study of flags.' },
+            { word: 'PALAEONTOLOGY', clue: 'The study of fossils and ancient life.' },
+            { word: 'GENEALOGY', clue: 'The study of family history and ancestry.' },
+            { word: 'CARTOGRAPHY', clue: 'The art of making maps.' },
+            { word: 'HERPETOLOGY', clue: 'The scientific study of reptiles and amphibians.' },
+            { word: 'ETHNOGRAPHY', clue: 'The study of people and cultures through observation.' },
           ]
         }
       ]
@@ -355,6 +445,11 @@
             { word: 'UPSET', clue: 'Feeling unhappy or worried.' },
             { word: 'CALM', clue: 'Feeling peaceful and not worried.' },
             { word: 'SILLY', clue: 'Feeling playful in a funny way.' },
+            { word: 'FINE', clue: 'Feeling well or acceptable.' },
+            { word: 'OKAY', clue: 'Feeling all right; not bad.' },
+            { word: 'BRAVE', clue: 'Feeling ready to face danger or fear.' },
+            { word: 'SORRY', clue: 'Feeling sad or regretful about something.' },
+            { word: 'SLEEPY', clue: 'Feeling ready to go to sleep.' },
           ]
         },
         {
@@ -372,6 +467,11 @@
             { word: 'SHY', clue: 'Feeling nervous around new people.' },
             { word: 'CONFUSED', clue: 'Not understanding something clearly.' },
             { word: 'SURPRISED', clue: 'Feeling shocked by something unexpected.' },
+            { word: 'WORRIED', clue: 'Feeling anxious about a problem.' },
+            { word: 'CHEERFUL', clue: 'Happy and positive in mood.' },
+            { word: 'SERIOUS', clue: 'Not joking; thinking carefully about something.' },
+            { word: 'POLITE', clue: 'Showing good manners and respect.' },
+            { word: 'FRIENDLY', clue: 'Kind and pleasant to other people.' },
           ]
         },
         {
@@ -389,6 +489,11 @@
             { word: 'HOMESICK', clue: 'Missing your home when you are away.' },
             { word: 'SATISFIED', clue: 'Pleased because something is good enough.' },
             { word: 'STRESSED', clue: 'Feeling under pressure and unable to relax.' },
+            { word: 'EXHAUSTED', clue: 'Extremely tired.' },
+            { word: 'OVERJOYED', clue: 'Extremely happy.' },
+            { word: 'DISGUSTED', clue: 'Feeling strong dislike for something unpleasant.' },
+            { word: 'INSPIRED', clue: 'Filled with the desire to do something creative.' },
+            { word: 'MOTIVATED', clue: 'Eager to act because you have a reason to.' },
           ]
         },
         {
@@ -406,6 +511,11 @@
             { word: 'SKEPTICAL', clue: 'Doubting that something is true or useful.' },
             { word: 'OPTIMISTIC', clue: 'Expecting good things to happen.' },
             { word: 'VULNERABLE', clue: 'Feeling exposed and easily hurt.' },
+            { word: 'APATHETIC', clue: 'Showing no interest or emotion.' },
+            { word: 'CYNICAL', clue: 'Believing that people act only for selfish reasons.' },
+            { word: 'DEFENSIVE', clue: 'Feeling ready to protect yourself from criticism.' },
+            { word: 'IMPRESSED', clue: 'Feeling admiration for someone or something.' },
+            { word: 'PROTECTIVE', clue: 'Wanting to keep someone safe.' },
           ]
         },
         {
@@ -423,6 +533,11 @@
             { word: 'DISILLUSIONED', clue: 'Disappointed after discovering something is not as good as expected.' },
             { word: 'EXASPERATED', clue: 'Extremely annoyed and frustrated.' },
             { word: 'BELEAGUERED', clue: 'Feeling attacked or overwhelmed by problems.' },
+            { word: 'ACRIMONIOUS', clue: 'Full of anger and bitterness.' },
+            { word: 'BELLIGERENT', clue: 'Aggressive and ready to argue or fight.' },
+            { word: 'CONDESCENDING', clue: 'Treating others as less important or less intelligent.' },
+            { word: 'DERISIVE', clue: 'Showing that you think someone is foolish.' },
+            { word: 'JUBILANT', clue: 'Feeling great happiness and triumph.' },
           ]
         },
         {
@@ -440,6 +555,11 @@
             { word: 'LUGUBRIOUS', clue: 'Looking or sounding very sad and gloomy.' },
             { word: 'SANGUINE', clue: 'Cheerfully optimistic about the future.' },
             { word: 'PUSILLANIMOUS', clue: 'Lacking courage; easily frightened.' },
+            { word: 'CATHARTIC', clue: 'Providing emotional release and relief.' },
+            { word: 'SERENDIPITOUS', clue: 'Happening by lucky chance.' },
+            { word: 'DESPONDENCY', clue: 'Deep sadness and loss of hope.' },
+            { word: 'OBSEQUIOUS', clue: 'Too eager to please or obey.' },
+            { word: 'TRUCULENT', clue: 'Quick to argue or fight; aggressively defiant.' },
           ]
         }
       ]
@@ -465,6 +585,11 @@
             { word: 'TEA', clue: 'A hot drink made by pouring water over leaves.' },
             { word: 'CAKE', clue: 'A sweet baked food for celebrations.' },
             { word: 'SOUP', clue: 'A hot liquid food made by cooking vegetables or meat.' },
+            { word: 'FISH', clue: 'An animal that lives in water and is eaten as food.' },
+            { word: 'MEAT', clue: 'The flesh of animals used as food.' },
+            { word: 'FRUIT', clue: 'The sweet part of a plant that contains seeds.' },
+            { word: 'SALT', clue: 'A white substance used to flavour food.' },
+            { word: 'JUICE', clue: 'A drink made from fruit or vegetables.' },
           ]
         },
         {
@@ -482,6 +607,11 @@
             { word: 'ORANGE', clue: 'A sweet citrus fruit with a thick peel.' },
             { word: 'SUGAR', clue: 'A sweet white substance used in drinks and baking.' },
             { word: 'SALAD', clue: 'A cold dish of vegetables, often with dressing.' },
+            { word: 'PASTA', clue: 'An Italian food made from flour and water.' },
+            { word: 'PEPPER', clue: 'A spice with a strong hot or mild flavour.' },
+            { word: 'LEMON', clue: 'A yellow citrus fruit with a sour taste.' },
+            { word: 'GRAPE', clue: 'A small round fruit that grows in bunches.' },
+            { word: 'BEANS', clue: 'Seeds from a climbing plant, eaten as vegetables.' },
           ]
         },
         {
@@ -499,6 +629,11 @@
             { word: 'SEAFOOD', clue: 'Fish and shellfish eaten as food.' },
             { word: 'RECIPE', clue: 'A set of instructions for cooking a dish.' },
             { word: 'SNACK', clue: 'A small amount of food between meals.' },
+            { word: 'LUNCH', clue: 'A meal eaten in the middle of the day.' },
+            { word: 'DINNER', clue: 'The main meal of the day, usually in the evening.' },
+            { word: 'SAUCE', clue: 'A liquid served with food to add flavour.' },
+            { word: 'FLOUR', clue: 'A powder made from grain and used for baking.' },
+            { word: 'BAKERY', clue: 'A shop where bread and cakes are made and sold.' },
           ]
         },
         {
@@ -516,6 +651,11 @@
             { word: 'OMELETTE', clue: 'A dish of beaten eggs cooked in a pan.' },
             { word: 'PORRIDGE', clue: 'A warm breakfast dish made from oats and milk.' },
             { word: 'STARTER', clue: 'A small dish served before the main course.' },
+            { word: 'CULINARY', clue: 'Relating to cooking.' },
+            { word: 'GARNISH', clue: 'A small decoration added to a dish.' },
+            { word: 'SIMMER', clue: 'To cook gently just below boiling point.' },
+            { word: 'ROAST', clue: 'To cook food in an oven or over a fire.' },
+            { word: 'BRAISE', clue: 'To cook food slowly with a little liquid in a covered pot.' },
           ]
         },
         {
@@ -533,6 +673,11 @@
             { word: 'HOLLANDAISE', clue: 'A creamy butter sauce served with vegetables or eggs.' },
             { word: 'TAGLIATELLE', clue: 'Wide flat pasta ribbons.' },
             { word: 'FOCACCIA', clue: 'A flat Italian bread topped with oil and herbs.' },
+            { word: 'GNOCCHI', clue: 'Small Italian dumplings made from potato or flour.' },
+            { word: 'PESTO', clue: 'An Italian sauce made with basil, nuts, and cheese.' },
+            { word: 'POLENTA', clue: 'An Italian dish made from boiled cornmeal.' },
+            { word: 'CALZONE', clue: 'A folded pizza filled with cheese and other ingredients.' },
+            { word: 'BRUSCHETTA', clue: 'Toasted bread topped with oil, tomato, and herbs.' },
           ]
         },
         {
@@ -550,6 +695,11 @@
             { word: 'TERRINE', clue: 'A pate baked in a dish and served sliced.' },
             { word: 'TAPENADE', clue: 'A thick olive spread from southern France.' },
             { word: 'MASCARPONE', clue: 'A soft Italian cream cheese used in desserts.' },
+            { word: 'AMUSEBOUCHE', clue: 'A small appetizer served before a meal.' },
+            { word: 'CONFIT', clue: 'Meat cooked slowly in its own fat.' },
+            { word: 'RAGOUT', clue: 'A rich stew of meat and vegetables.' },
+            { word: 'CARBONARA', clue: 'An Italian pasta dish with eggs, cheese, and bacon.' },
+            { word: 'BOUILLON', clue: 'A clear broth made by simmering meat or vegetables.' },
           ]
         }
       ]
@@ -575,6 +725,11 @@
             { word: 'SHEEP', clue: 'A farm animal kept for wool and meat.' },
             { word: 'WOLF', clue: 'A wild animal that lives and hunts in groups.' },
             { word: 'PIG', clue: 'A farm animal with a snout and curly tail.' },
+            { word: 'DUCK', clue: 'A water bird with a flat beak.' },
+            { word: 'HEN', clue: 'A female chicken.' },
+            { word: 'MOUSE', clue: 'A small animal with a long tail.' },
+            { word: 'BAT', clue: 'A small flying animal that sleeps upside down.' },
+            { word: 'BEE', clue: 'A flying insect that makes honey.' },
           ]
         },
         {
@@ -592,6 +747,11 @@
             { word: 'BEAR', clue: 'A big strong animal with thick fur.' },
             { word: 'ZEBRA', clue: 'A horse-like animal with black and white stripes.' },
             { word: 'SNAKE', clue: 'A long animal with no legs that slides on the ground.' },
+            { word: 'CAMEL', clue: 'A large desert animal with humps.' },
+            { word: 'KOALA', clue: 'A small Australian animal that eats leaves.' },
+            { word: 'PANDA', clue: 'A black and white bear from China.' },
+            { word: 'WHALE', clue: 'A very large sea animal that breathes air.' },
+            { word: 'SHARK', clue: 'A large sea fish with sharp teeth.' },
           ]
         },
         {
@@ -609,6 +769,11 @@
             { word: 'PELICAN', clue: 'A water bird with a large pouch in its beak.' },
             { word: 'TORTOISE', clue: 'A slow land animal with a hard shell.' },
             { word: 'WALRUS', clue: 'A large sea animal with tusks and whiskers.' },
+            { word: 'HIPPO', clue: 'A large river animal with a huge mouth.' },
+            { word: 'RHINO', clue: 'A large animal with one or two horns on its nose.' },
+            { word: 'GORILLA', clue: 'A large ape that lives in African forests.' },
+            { word: 'CHEETAH', clue: 'A fast wild cat with spotted fur.' },
+            { word: 'LEOPARD', clue: 'A wild cat with a spotted coat.' },
           ]
         },
         {
@@ -626,6 +791,11 @@
             { word: 'WARTHOG', clue: 'A wild pig with tusks and bumps on its face.' },
             { word: 'AARDVARK', clue: 'A nocturnal African animal that eats ants.' },
             { word: 'OTTER', clue: 'A playful river animal that swims and eats fish.' },
+            { word: 'LYNX', clue: 'A wild cat with tufted ears.' },
+            { word: 'BISON', clue: 'A large wild animal with a hump and horns.' },
+            { word: 'MOOSE', clue: 'A large deer with broad antlers.' },
+            { word: 'BEAVER', clue: 'A river animal that builds dams.' },
+            { word: 'BADGER', clue: 'A burrowing animal with a striped face.' },
           ]
         },
         {
@@ -643,6 +813,11 @@
             { word: 'KINKAJOU', clue: 'A small rainforest animal with a prehensile tail.' },
             { word: 'GERENUK', clue: 'A long-necked antelope that stands on its hind legs.' },
             { word: 'SERVAL', clue: 'A wild African cat with long legs and spotted fur.' },
+            { word: 'CARACAL', clue: 'A wild cat with long black ear tufts.' },
+            { word: 'FOSSA', clue: 'A carnivorous animal from Madagascar.' },
+            { word: 'DUIKER', clue: 'A small African antelope.' },
+            { word: 'SAIGA', clue: 'An antelope with a long nose from Central Asia.' },
+            { word: 'KAKAPO', clue: 'A large flightless parrot from New Zealand.' },
           ]
         },
         {
@@ -660,6 +835,11 @@
             { word: 'SAOLA', clue: 'A rare forest antelope with long horns.' },
             { word: 'VAQUITA', clue: 'The smallest porpoise, found in Mexico.' },
             { word: 'AARDWOLF', clue: 'A nocturnal African animal that eats termites.' },
+            { word: 'HIROLA', clue: 'A rare antelope from East Africa.' },
+            { word: 'DIBATAG', clue: 'A long-necked antelope from the Horn of Africa.' },
+            { word: 'BONGO', clue: 'A forest antelope with chestnut and white stripes.' },
+            { word: 'KLIPSPRINGER', clue: 'A small rock-dwelling antelope.' },
+            { word: 'SPRINGBOK', clue: 'A gazelle that leaps high into the air.' },
           ]
         }
       ]
@@ -685,6 +865,11 @@
             { word: 'CAR', clue: 'A road vehicle with four wheels for a small group.' },
             { word: 'TAXI', clue: 'A car you pay to ride in.' },
             { word: 'SHIP', clue: 'A large boat for carrying people or goods.' },
+            { word: 'ROAD', clue: 'A hard surface for vehicles to travel on.' },
+            { word: 'STREET', clue: 'A road in a town with buildings along it.' },
+            { word: 'CITY', clue: 'A large and important town.' },
+            { word: 'TOWN', clue: 'A place with houses and shops, smaller than a city.' },
+            { word: 'TRIP', clue: 'A journey to a place and back.' },
           ]
         },
         {
@@ -702,6 +887,11 @@
             { word: 'CAMERA', clue: 'A device for taking photos on a trip.' },
             { word: 'BEACH', clue: 'A sandy or pebbly area beside the sea.' },
             { word: 'TOURIST', clue: 'A person who visits a place on holiday.' },
+            { word: 'FLIGHT', clue: 'A journey by plane.' },
+            { word: 'TOUR', clue: 'A journey that visits several places.' },
+            { word: 'GUIDE', clue: 'A person who shows visitors around.' },
+            { word: 'VISA', clue: 'An official document that allows you to enter a country.' },
+            { word: 'ABROAD', clue: 'In or to a foreign country.' },
           ]
         },
         {
@@ -719,6 +909,11 @@
             { word: 'GUIDEBOOK', clue: 'A book with information for travellers.' },
             { word: 'SIGHTSEEING', clue: 'Visiting interesting places as a tourist.' },
             { word: 'POSTCARD', clue: 'A card with a picture that you send from a trip.' },
+            { word: 'CHECKIN', clue: 'The process of registering at a hotel or airport.' },
+            { word: 'DEPART', clue: 'To leave a place, especially on a journey.' },
+            { word: 'ARRIVAL', clue: 'The act of reaching a place.' },
+            { word: 'DELAY', clue: 'A period of waiting when something is late.' },
+            { word: 'ROUTE', clue: 'The way from one place to another.' },
           ]
         },
         {
@@ -736,6 +931,11 @@
             { word: 'TRANSFER', clue: 'Moving from one vehicle or route to another.' },
             { word: 'SHUTTLE', clue: 'A vehicle that makes regular short trips.' },
             { word: 'FERRY', clue: 'A boat that carries people or vehicles across water.' },
+            { word: 'CABIN', clue: 'A small room on a ship or in a plane.' },
+            { word: 'BERTH', clue: 'A bed on a ship or train.' },
+            { word: 'PORTHOLE', clue: 'A small round window on a ship.' },
+            { word: 'ANCHOR', clue: 'A heavy object that keeps a ship in place.' },
+            { word: 'DOCK', clue: 'A place where a ship ties up.' },
           ]
         },
         {
@@ -753,6 +953,11 @@
             { word: 'DISEMBARK', clue: 'To leave a ship or aircraft after a journey.' },
             { word: 'STOWAWAY', clue: 'A person who hides on a ship or plane to travel without paying.' },
             { word: 'SEAFARING', clue: 'Travelling or working on the sea.' },
+            { word: 'JETLAG', clue: 'Tiredness caused by flying across time zones.' },
+            { word: 'CABOTAGE', clue: 'Transport of goods or passengers between ports in one country.' },
+            { word: 'QUARANTINE', clue: 'A period of isolation to prevent disease spreading.' },
+            { word: 'VACCINATION', clue: 'Giving a vaccine to protect against disease.' },
+            { word: 'EMIGRATE', clue: 'To leave your country to live in another.' },
           ]
         },
         {
@@ -770,6 +975,11 @@
             { word: 'GLOBETROTTER', clue: 'A person who travels widely around the world.' },
             { word: 'ODYSSEY', clue: 'A long eventful journey.' },
             { word: 'EXCURSION', clue: 'A short trip made for pleasure.' },
+            { word: 'PASSAGE', clue: 'A journey by sea or air.' },
+            { word: 'SOJOURNER', clue: 'A person who stays in a place temporarily.' },
+            { word: 'VOYAGER', clue: 'A person who makes a long journey by sea or space.' },
+            { word: 'PILGRIM', clue: 'A person who travels to a sacred place.' },
+            { word: 'MIGRANT', clue: 'A person who moves to another place or country.' },
           ]
         }
       ]
@@ -795,6 +1005,11 @@
             { word: 'WET', clue: 'Covered or soaked with water.' },
             { word: 'DRY', clue: 'Not wet; having no water.' },
             { word: 'HAIL', clue: 'Small balls of ice that fall like rain.' },
+            { word: 'HOT', clue: 'Having a high temperature.' },
+            { word: 'COLD', clue: 'Having a low temperature.' },
+            { word: 'WARM', clue: 'Pleasantly hot.' },
+            { word: 'COOL', clue: 'Slightly cold.' },
+            { word: 'SKY', clue: 'The space above the earth where clouds form.' },
           ]
         },
         {
@@ -812,6 +1027,11 @@
             { word: 'CLOUDY', clue: 'Covered with clouds.' },
             { word: 'WINDY', clue: 'With a lot of moving air.' },
             { word: 'SNOWY', clue: 'Covered with snow or with falling snow.' },
+            { word: 'FOG', clue: 'Thick cloud near the ground that makes it hard to see.' },
+            { word: 'CHILLY', clue: 'Uncomfortably cool.' },
+            { word: 'FROSTY', clue: 'Covered with frost; very cold.' },
+            { word: 'STORMY', clue: 'With strong winds and heavy rain.' },
+            { word: 'SUNSHINE', clue: 'The light and warmth of the sun.' },
           ]
         },
         {
@@ -829,6 +1049,11 @@
             { word: 'SHOWER', clue: 'A short period of light rain.' },
             { word: 'FLOOD', clue: 'A large amount of water covering dry land.' },
             { word: 'HEAT', clue: 'The quality of being hot; hot weather.' },
+            { word: 'TYPHOON', clue: 'A violent tropical storm in the western Pacific.' },
+            { word: 'TORNADO', clue: 'A violent spinning column of air.' },
+            { word: 'CLIMATE', clue: 'The usual weather conditions in a place.' },
+            { word: 'SEASON', clue: 'One of the four main parts of the year.' },
+            { word: 'WEATHER', clue: 'The condition of the air outside.' },
           ]
         },
         {
@@ -846,6 +1071,11 @@
             { word: 'MIST', clue: 'A thin fog.' },
             { word: 'HAIL', clue: 'Small balls of ice that fall like rain.' },
             { word: 'OVERCAST', clue: 'Covered with a continuous layer of cloud.' },
+            { word: 'THAW', clue: 'A period of warmer weather when snow and ice melt.' },
+            { word: 'CHILL', clue: 'An unpleasant feeling of cold.' },
+            { word: 'BREEZY', clue: 'With a gentle wind.' },
+            { word: 'FOGGY', clue: 'Full of fog; hard to see through.' },
+            { word: 'MUGGY', clue: 'Unpleasantly warm and humid.' },
           ]
         },
         {
@@ -863,6 +1093,11 @@
             { word: 'MICROBURST', clue: 'A small but powerful downdraft near the ground.' },
             { word: 'WHITEOUT', clue: 'A condition in which snow and cloud make it hard to see.' },
             { word: 'SQUALL', clue: 'A sudden violent gust of wind, often with rain.' },
+            { word: 'HUMIDEX', clue: 'A measure of how hot it feels with humidity.' },
+            { word: 'WINDCHILL', clue: 'A measure of how cold it feels with wind.' },
+            { word: 'THERMAL', clue: 'Relating to heat.' },
+            { word: 'ISOTHERM', clue: 'A line on a map connecting places with the same temperature.' },
+            { word: 'OCCLUSION', clue: 'The meeting of two weather fronts.' },
           ]
         },
         {
@@ -880,6 +1115,11 @@
             { word: 'ANEMOMETER', clue: 'An instrument that measures wind speed.' },
             { word: 'THERMOMETER', clue: 'An instrument that measures temperature.' },
             { word: 'PSYCHROMETER', clue: 'An instrument that measures humidity using wet and dry bulbs.' },
+            { word: 'RADIOMETER', clue: 'An instrument that measures radiant energy.' },
+            { word: 'ALTIMETER', clue: 'An instrument that measures height above sea level.' },
+            { word: 'CEILOMETER', clue: 'An instrument that measures the height of cloud.' },
+            { word: 'NEPHELOMETER', clue: 'An instrument that measures particles in the air.' },
+            { word: 'PYRANOMETER', clue: 'An instrument that measures solar radiation.' },
           ]
         }
       ]
@@ -905,6 +1145,11 @@
             { word: 'JEANS', clue: 'Strong cotton trousers, usually blue.' },
             { word: 'SHORTS', clue: 'Short trousers worn in warm weather.' },
             { word: 'CAP', clue: 'A soft hat with a peak at the front.' },
+            { word: 'BOOT', clue: 'A strong shoe that covers your ankle.' },
+            { word: 'VEST', clue: 'A sleeveless piece of clothing for the upper body.' },
+            { word: 'SANDAL', clue: 'A light open shoe for warm weather.' },
+            { word: 'TRAINERS', clue: 'Soft shoes worn for sport or everyday wear.' },
+            { word: 'JUMPER', clue: 'A warm piece of clothing for the upper body.' },
           ]
         },
         {
@@ -922,6 +1167,11 @@
             { word: 'BELT', clue: 'A strip worn around the waist to hold clothes up.' },
             { word: 'TSHIRT', clue: 'A simple cotton shirt with short sleeves.' },
             { word: 'SUIT', clue: 'A matching jacket and trousers for formal wear.' },
+            { word: 'UNIFORM', clue: 'Special clothes worn by members of a group or school.' },
+            { word: 'APRON', clue: 'A cloth worn over clothes to keep them clean.' },
+            { word: 'SLEEVE', clue: 'The part of a garment that covers your arm.' },
+            { word: 'COLLAR', clue: 'The part of a shirt that goes around your neck.' },
+            { word: 'POCKET', clue: 'A small bag sewn into clothes for carrying things.' },
           ]
         },
         {
@@ -939,6 +1189,11 @@
             { word: 'TRACKSUIT', clue: 'A loose top and trousers for sport.' },
             { word: 'UNDERWEAR', clue: 'Clothes worn next to the skin under other clothes.' },
             { word: 'PYJAMAS', clue: 'Loose clothes worn in bed.' },
+            { word: 'TUXEDO', clue: 'A formal suit worn by men at evening events.' },
+            { word: 'TIGHTS', clue: 'Thin close-fitting clothing for the legs.' },
+            { word: 'SINGLET', clue: 'A sleeveless top worn for sport or under clothes.' },
+            { word: 'STOCKINGS', clue: 'Close-fitting coverings for the legs and feet.' },
+            { word: 'SLIPPERS', clue: 'Soft shoes worn indoors.' },
           ]
         },
         {
@@ -956,6 +1211,11 @@
             { word: 'KIMONO', clue: 'A traditional Japanese robe tied with a sash.' },
             { word: 'SARONG', clue: 'A long cloth wrapped around the body like a skirt.' },
             { word: 'TUNIC', clue: 'A loose garment that reaches to the hips or knees.' },
+            { word: 'CORSET', clue: 'A tight-fitting garment worn around the waist.' },
+            { word: 'GILET', clue: 'A sleeveless jacket.' },
+            { word: 'ANORAK', clue: 'A warm waterproof jacket with a hood.' },
+            { word: 'PARKA', clue: 'A long warm jacket with a hood.' },
+            { word: 'PEACOAT', clue: 'A heavy woollen coat worn by sailors.' },
           ]
         },
         {
@@ -973,6 +1233,11 @@
             { word: 'PLEATING', clue: 'Folding fabric to create neat permanent folds.' },
             { word: 'INTERFACING', clue: 'A stiffening layer hidden inside a garment.' },
             { word: 'SELVEDGE', clue: 'The finished edge of a piece of woven fabric.' },
+            { word: 'PLACKET', clue: 'A piece of fabric that hides a row of buttons.' },
+            { word: 'GUSSET', clue: 'A small piece of fabric added to give shape or strength.' },
+            { word: 'SHIRRING', clue: 'Gathering fabric into decorative folds.' },
+            { word: 'RUFFLE', clue: 'A strip of frilled fabric used as a trim.' },
+            { word: 'BINDING', clue: 'A strip of fabric that finishes an edge.' },
           ]
         },
         {
@@ -990,6 +1255,11 @@
             { word: 'COUTURIER', clue: 'A fashion designer who makes custom clothes.' },
             { word: 'MANNEQUIN', clue: 'A model used to display clothes.' },
             { word: 'ATELIER', clue: 'A designer workshop or studio.' },
+            { word: 'TOILE', clue: 'A test garment made in cheap fabric.' },
+            { word: 'DRAPING', clue: 'Arranging fabric on a mannequin to design a garment.' },
+            { word: 'BUSTIER', clue: 'A tight-fitting sleeveless top.' },
+            { word: 'EPAULETTE', clue: 'A decorative shoulder ornament on a uniform.' },
+            { word: 'PASSEMENTERIE', clue: 'Decorative trimming such as braid and tassels.' },
           ]
         }
       ]
@@ -1015,6 +1285,11 @@
             { word: 'ARM', clue: 'The long body part between your shoulder and hand.' },
             { word: 'LEG', clue: 'The body part you stand and walk on.' },
             { word: 'HAIR', clue: 'The thin strands that grow on your head.' },
+            { word: 'FACE', clue: 'The front part of your head.' },
+            { word: 'LIP', clue: 'One of the two soft edges of the mouth.' },
+            { word: 'CHIN', clue: 'The part of the face below the mouth.' },
+            { word: 'THUMB', clue: 'The short thick finger on your hand.' },
+            { word: 'TOE', clue: 'One of the small parts at the end of your foot.' },
           ]
         },
         {
@@ -1032,6 +1307,11 @@
             { word: 'NECK', clue: 'The part that connects your head to your body.' },
             { word: 'HEART', clue: 'The organ that pumps blood around the body.' },
             { word: 'BRAIN', clue: 'The organ inside your head that controls thought.' },
+            { word: 'CHEST', clue: 'The front part of your body between your neck and stomach.' },
+            { word: 'BONE', clue: 'One of the hard parts inside the body.' },
+            { word: 'SKIN', clue: 'The outer covering of the body.' },
+            { word: 'BLOOD', clue: 'The red liquid that flows around the body.' },
+            { word: 'MUSCLE', clue: 'The tissue that lets the body move.' },
           ]
         },
         {
@@ -1049,6 +1329,11 @@
             { word: 'INJURY', clue: 'Damage to the body caused by an accident.' },
             { word: 'TREATMENT', clue: 'Medical care given to cure an illness or injury.' },
             { word: 'HEALTHY', clue: 'Free from illness and physically well.' },
+            { word: 'COUGH', clue: 'A sudden noisy release of air from the lungs.' },
+            { word: 'FEVER', clue: 'A body temperature that is higher than normal.' },
+            { word: 'RASH', clue: 'A group of red spots on the skin.' },
+            { word: 'WOUND', clue: 'An injury that cuts or breaks the skin.' },
+            { word: 'BANDAGE', clue: 'A strip of cloth used to cover a wound.' },
           ]
         },
         {
@@ -1066,6 +1351,11 @@
             { word: 'HYGIENE', clue: 'Practices that keep you clean and healthy.' },
             { word: 'FATIGUE', clue: 'Extreme tiredness.' },
             { word: 'DEHYDRATION', clue: 'A dangerous lack of water in the body.' },
+            { word: 'INFECTION', clue: 'An illness caused by germs entering the body.' },
+            { word: 'VIRUS', clue: 'A tiny organism that causes disease.' },
+            { word: 'BACTERIA', clue: 'Very small organisms, some of which cause disease.' },
+            { word: 'ANTIBODY', clue: 'A protein the body makes to fight infection.' },
+            { word: 'IMMUNE', clue: 'Protected against a disease.' },
           ]
         },
         {
@@ -1083,6 +1373,11 @@
             { word: 'AUTOIMMUNE', clue: 'Describing a condition in which the body attacks its own tissues.' },
             { word: 'PALLIATIVE', clue: 'Relieving symptoms without curing the underlying disease.' },
             { word: 'PATHOLOGY', clue: 'The study of disease and its effects on the body.' },
+            { word: 'CARCINOGEN', clue: 'A substance that can cause cancer.' },
+            { word: 'METASTASIS', clue: 'The spread of cancer to another part of the body.' },
+            { word: 'REMISSION', clue: 'A period when symptoms of a disease improve.' },
+            { word: 'PALLIATION', clue: 'Treatment that relieves symptoms without curing.' },
+            { word: 'COMORBID', clue: 'Describing another condition that exists alongside a main disease.' },
           ]
         },
         {
@@ -1100,6 +1395,11 @@
             { word: 'ETIOLOGY', clue: 'The study of the causes of a disease.' },
             { word: 'PROPHYLAXIS', clue: 'Treatment given to prevent disease.' },
             { word: 'IDIOPATHIC', clue: 'Describing a disease with no known cause.' },
+            { word: 'SEROPREVALENCE', clue: 'The proportion of a population with antibodies to a disease.' },
+            { word: 'IATROGENIC', clue: 'Caused by medical treatment or examination.' },
+            { word: 'CARCINOMA', clue: 'A type of cancer that starts in skin or tissue.' },
+            { word: 'PATHOGNOMONIC', clue: 'Characteristic of a particular disease.' },
+            { word: 'IDIOPATHY', clue: 'A disease with no known cause.' },
           ]
         }
       ]
@@ -1125,6 +1425,11 @@
             { word: 'RULER', clue: 'A straight tool for measuring and drawing lines.' },
             { word: 'CHALK', clue: 'A soft white stick for writing on a blackboard.' },
             { word: 'BOARD', clue: 'A flat surface for writing or displaying information in class.' },
+            { word: 'PENCIL', clue: 'A writing tool with a thin piece of graphite inside.' },
+            { word: 'ERASER', clue: 'A small object used to rub out pencil marks.' },
+            { word: 'CRAYON', clue: 'A coloured stick used for drawing.' },
+            { word: 'GLUE', clue: 'A sticky substance used to join things together.' },
+            { word: 'SCISSORS', clue: 'A tool with two blades for cutting paper.' },
           ]
         },
         {
@@ -1142,6 +1447,11 @@
             { word: 'PROJECT', clue: 'A piece of work that involves research and presentation.' },
             { word: 'GRADE', clue: 'A mark that shows how well you did in a test.' },
             { word: 'TEST', clue: 'A set of questions used to check what you know.' },
+            { word: 'CLASSROOM', clue: 'A room where lessons take place.' },
+            { word: 'BLACKBOARD', clue: 'A dark board for writing with chalk.' },
+            { word: 'TIMETABLE', clue: 'A plan showing when lessons happen.' },
+            { word: 'PLAYGROUND', clue: 'An outdoor area where children play at school.' },
+            { word: 'REVISION', clue: 'Studying again to prepare for an exam.' },
           ]
         },
         {
@@ -1159,6 +1469,11 @@
             { word: 'SCHOLAR', clue: 'A person who studies a subject deeply.' },
             { word: 'THESIS', clue: 'A long piece of writing based on research.' },
             { word: 'COURSE', clue: 'A series of lessons on a subject.' },
+            { word: 'ASSIGNMENT', clue: 'A piece of work given to a student.' },
+            { word: 'ATTENDANCE', clue: 'The act of being present at a class or school.' },
+            { word: 'CERTIFICATE', clue: 'An official document that proves you completed a course.' },
+            { word: 'GRADUATION', clue: 'The ceremony when students receive their degrees.' },
+            { word: 'TUTORIAL', clue: 'A small class in which a tutor gives individual help.' },
           ]
         },
         {
@@ -1176,6 +1491,11 @@
             { word: 'FACULTY', clue: 'The teaching staff of a university or college.' },
             { word: 'TUITION', clue: 'Money paid for teaching, especially at a university.' },
             { word: 'PLAGIARISM', clue: 'Using someone else\'s work or ideas as your own.' },
+            { word: 'SEMINAR', clue: 'A class in which a small group discusses a subject.' },
+            { word: 'WORKSHOP', clue: 'A practical class in which people learn by doing.' },
+            { word: 'MODULE', clue: 'One unit of a course.' },
+            { word: 'CREDIT', clue: 'A unit that counts towards a qualification.' },
+            { word: 'TRANSCRIPT', clue: 'An official record of a student\'s grades.' },
           ]
         },
         {
@@ -1193,6 +1513,11 @@
             { word: 'HEUTAGOGY', clue: 'Self-determined learning in which students direct their study.' },
             { word: 'DIDACTIC', clue: 'Intended to teach, often in a moralizing way.' },
             { word: 'METACOGNITION', clue: 'Awareness and understanding of your own thinking.' },
+            { word: 'PEDAGOGUE', clue: 'A teacher, especially a strict or scholarly one.' },
+            { word: 'RUBRIC', clue: 'A set of criteria for grading work.' },
+            { word: 'COGNITION', clue: 'The mental process of knowing and understanding.' },
+            { word: 'AFFECTIVE', clue: 'Relating to emotions and attitudes.' },
+            { word: 'PSYCHOMETRIC', clue: 'Relating to the measurement of mental abilities.' },
           ]
         },
         {
@@ -1210,6 +1535,11 @@
             { word: 'HERMENEUTICS', clue: 'The theory and practice of interpretation.' },
             { word: 'PHENOMENOLOGY', clue: 'The study of conscious experience.' },
             { word: 'DIALECTIC', clue: 'A method of examining ideas through opposing arguments.' },
+            { word: 'ONTOLOGY', clue: 'The study of being and existence.' },
+            { word: 'EPISTEMIC', clue: 'Relating to knowledge and how we know things.' },
+            { word: 'SCHOLASTIC', clue: 'Relating to schools or traditional academic learning.' },
+            { word: 'PEDAGOGIC', clue: 'Relating to teaching methods.' },
+            { word: 'DIDACTICS', clue: 'The art or science of teaching.' },
           ]
         }
       ]
@@ -1235,6 +1565,11 @@
             { word: 'WIFI', clue: 'A wireless way to connect devices to the internet.' },
             { word: 'CHARGER', clue: 'A device used to put power back into a battery.' },
             { word: 'HEADSET', clue: 'Headphones with a microphone attached.' },
+            { word: 'CLICK', clue: 'To press a mouse button.' },
+            { word: 'TYPE', clue: 'To write using a keyboard.' },
+            { word: 'SAVE', clue: 'To store a file so you can use it later.' },
+            { word: 'FILE', clue: 'A document or piece of data stored on a computer.' },
+            { word: 'CHAT', clue: 'To send messages to someone online.' },
           ]
         },
         {
@@ -1252,6 +1587,11 @@
             { word: 'SPEAKER', clue: 'A device that plays sound.' },
             { word: 'ROUTER', clue: 'A device that connects a network to the internet.' },
             { word: 'USB', clue: 'A common connector for attaching devices to a computer.' },
+            { word: 'INTERNET', clue: 'The worldwide network that connects computers.' },
+            { word: 'ONLINE', clue: 'Connected to the internet.' },
+            { word: 'LOGIN', clue: 'The act of entering your username and password.' },
+            { word: 'ACCOUNT', clue: 'A set of personal details that lets you use a service.' },
+            { word: 'FOLDER', clue: 'A place on a computer for storing files.' },
           ]
         },
         {
@@ -1269,6 +1609,11 @@
             { word: 'BROWSER', clue: 'A program used to view websites.' },
             { word: 'FIREWALL', clue: 'A system that blocks unwanted network traffic.' },
             { word: 'BACKUP', clue: 'A copy of data kept in case the original is lost.' },
+            { word: 'INSTALL', clue: 'To put a program onto a computer.' },
+            { word: 'APPLICATION', clue: 'A program designed for a particular task.' },
+            { word: 'PLATFORM', clue: 'A system or service on which programs run.' },
+            { word: 'STORAGE', clue: 'Space for keeping data.' },
+            { word: 'SETTINGS', clue: 'The options that control how a program works.' },
           ]
         },
         {
@@ -1286,6 +1631,11 @@
             { word: 'PHISHING', clue: 'A trick that persuades people to reveal private information.' },
             { word: 'SERVER', clue: 'A computer that provides services to other computers.' },
             { word: 'CACHE', clue: 'A store of data kept for faster access.' },
+            { word: 'VIRTUAL', clue: 'Existing in software rather than as a physical thing.' },
+            { word: 'BINARY', clue: 'Using only the digits 0 and 1.' },
+            { word: 'PIXEL', clue: 'A tiny dot that forms part of a digital image.' },
+            { word: 'MODEM', clue: 'A device that connects a computer to a network.' },
+            { word: 'FIRMWARE', clue: 'Software built into a hardware device.' },
           ]
         },
         {
@@ -1303,6 +1653,11 @@
             { word: 'DEPLOYMENT', clue: 'The process of releasing software to users.' },
             { word: 'MICROSERVICE', clue: 'A small independent service in a larger application.' },
             { word: 'TELEMETRY', clue: 'Automatic collection of data about a system performance.' },
+            { word: 'CONTAINER', clue: 'A lightweight package that holds an application and its dependencies.' },
+            { word: 'CLUSTER', clue: 'A group of computers working together.' },
+            { word: 'THROUGHPUT', clue: 'The amount of data processed in a given time.' },
+            { word: 'REDUNDANCY', clue: 'Extra capacity kept in case a part fails.' },
+            { word: 'MIDDLEWARE', clue: 'Software that connects different applications.' },
           ]
         },
         {
@@ -1320,6 +1675,11 @@
             { word: 'BLOCKCHAIN', clue: 'A shared ledger of records linked by cryptography.' },
             { word: 'DETERMINISTIC', clue: 'Always producing the same result from the same input.' },
             { word: 'IDEMPOTENT', clue: 'Producing the same effect even when repeated.' },
+            { word: 'ASYNCHRONOUS', clue: 'Not happening at the same time; not waiting for a task to finish.' },
+            { word: 'POLYMORPHISM', clue: 'The ability of code to take more than one form.' },
+            { word: 'IMMUTABILITY', clue: 'The state of not being able to change.' },
+            { word: 'CONSENSUS', clue: 'Agreement among distributed systems on a single state.' },
+            { word: 'NAMESPACE', clue: 'A container that keeps names separate and unique.' },
           ]
         }
       ]
