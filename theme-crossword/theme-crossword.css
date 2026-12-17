@@ -14,6 +14,19 @@ body.game-standalone.cosy-game-theme #game-canvas {
   width: 100%;
 }
 
+body.game-standalone.cosy-game-theme {
+  background: transparent;
+}
+
+body.game-standalone.cosy-game-theme .game-overlay {
+  background: transparent;
+}
+
+body.game-standalone.cosy-game-theme .game-header-info {
+  background: transparent;
+  border-bottom-color: transparent;
+}
+
 .tc-shell {
   text-align: left;
   --tc-paper: var(--warm-white);
@@ -530,11 +543,11 @@ body.game-standalone.cosy-game-theme #game-canvas {
 }
 
 .tc-board-card {
-  background: var(--tc-paper);
+  background: transparent;
   border: 1.5px solid var(--tc-line);
   border-radius: 22px;
   padding: 1rem;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.05);
+  box-shadow: none;
   position: sticky;
   top: 84px;
 }
@@ -961,4 +974,137 @@ body.game-standalone.cosy-game-theme #game-canvas {
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
   }
+}
+
+
+/* ── Transparent surfaces ───────────────────────────────────────────────
+   The game is embedded on host pages, so only text, borders, and controls
+   paint a surface. */
+body.game-standalone.cosy-game-theme .cg-nav,
+body.game-standalone.cosy-game-theme .go-topbar,
+body.game-standalone.cosy-game-theme .cg-footer,
+body.game-standalone.cosy-game-theme .game-header-info,
+body.game-standalone.cosy-game-theme .tc-hero,
+body.game-standalone.cosy-game-theme .tc-theme-card,
+body.game-standalone.cosy-game-theme .tc-level-card,
+body.game-standalone.cosy-game-theme .tc-stat,
+body.game-standalone.cosy-game-theme .tc-clue-col,
+body.game-standalone.cosy-game-theme .tc-board-card,
+body.game-standalone.cosy-game-theme .tc-modal-card {
+  background: transparent;
+  box-shadow: none;
+}
+
+body.game-standalone.cosy-game-theme .tc-board-card {
+  border-color: transparent;
+  padding: 0;
+}
+
+body.game-standalone.cosy-game-theme .cg-nav,
+body.game-standalone.cosy-game-theme .go-topbar,
+body.game-standalone.cosy-game-theme .cg-footer {
+  border-color: var(--tc-line);
+}
+
+body.game-standalone.cosy-game-theme .go-topbar {
+  backdrop-filter: none;
+  color: var(--ink);
+}
+
+body.game-standalone.cosy-game-theme .go-title {
+  color: var(--ink);
+}
+
+body.game-standalone.cosy-game-theme .go-meta,
+body.game-standalone.cosy-game-theme .report-issue-link {
+  color: var(--ink-muted);
+}
+
+body.game-standalone.cosy-game-theme .report-issue-link:hover {
+  color: var(--ink);
+}
+
+body.game-standalone.cosy-game-theme .go-topbar .go-back {
+  background: transparent;
+  border-color: var(--tc-line);
+  color: var(--ink) !important;
+}
+
+body.game-standalone.cosy-game-theme .go-topbar .go-back:hover {
+  background: var(--tc-active);
+  border-color: var(--teal);
+  color: var(--ink) !important;
+}
+
+body.game-standalone.cosy-game-theme .cosy-lang-select {
+  background-color: transparent;
+}
+
+body.game-standalone.cosy-game-theme .tc-hero {
+  border: 1.5px solid var(--tc-line);
+}
+
+body.game-standalone.cosy-game-theme .tc-hero::after {
+  display: none;
+}
+
+body.game-standalone.cosy-game-theme .tc-btn {
+  background: transparent;
+}
+
+body.game-standalone.cosy-game-theme .tc-btn-primary {
+  background: var(--cosy-brand-deep, #067a77);
+}
+
+body.game-standalone.cosy-game-theme .tc-btn-primary:hover {
+  background: var(--cosy-brand-deepest, #034744);
+}
+
+body.game-standalone.cosy-game-theme .tc-btn-ghost-light {
+  background: transparent;
+  border-color: var(--tc-line);
+  color: var(--ink);
+}
+
+body.game-standalone.cosy-game-theme .tc-grid {
+  background: transparent;
+  gap: 0;
+  padding: 0;
+}
+
+body.game-standalone.cosy-game-theme .tc-cell {
+  border: 1px solid var(--tc-line);
+  border-radius: 0;
+}
+
+body.game-standalone.cosy-game-theme .tc-cell.black {
+  background: transparent;
+  border-color: transparent;
+}
+
+body.game-standalone.cosy-game-theme .tc-active-clue {
+  background: transparent;
+}
+
+body.game-standalone.cosy-game-theme .cg-nav,
+body.game-standalone.cosy-game-theme .go-topbar {
+  position: static;
+}
+
+body.game-standalone.cosy-game-theme .cg-footer::before {
+  display: none;
+}
+
+body.game-standalone.cosy-game-theme .cg-footer,
+body.game-standalone.cosy-game-theme .cg-footer-brand {
+  color: var(--ink);
+}
+
+body.game-standalone.cosy-game-theme .cg-footer-tagline,
+body.game-standalone.cosy-game-theme .cg-footer-copy {
+  color: var(--ink-muted);
+}
+
+body.game-standalone.cosy-game-theme .cg-footer-link {
+  color: var(--cosy-brand-deep, #067a77);
 }
