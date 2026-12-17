@@ -241,20 +241,38 @@ body.game-standalone.cosy-game-theme .game-header-info {
   color: var(--ink);
 }
 
+.tc-theme-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--tc-theme-image);
+  background-size: cover;
+  background-position: center;
+  opacity: 0.8;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.tc-theme-card > * {
+  position: relative;
+  z-index: 1;
+}
+
 .tc-theme-card::before {
   content: "";
   position: absolute;
   inset: 0 0 auto;
   height: 4px;
-  background: var(--cosy-brand-gradient, linear-gradient(135deg, #0abbb5, #0ca2b0));
+  background: var(--tc-theme-accent, var(--cosy-brand-gradient, linear-gradient(135deg, #0abbb5, #0ca2b0)));
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.25s ease;
+  z-index: 2;
 }
 
 .tc-theme-card:hover {
   transform: translateY(-4px);
-  border-color: var(--cosy-brand-border-strong, rgba(10, 187, 181, 0.45));
+  border-color: var(--tc-theme-accent, var(--cosy-brand-border-strong, rgba(10, 187, 181, 0.45)));
   box-shadow: 0 16px 30px rgba(0, 0, 0, 0.08);
 }
 
@@ -283,6 +301,17 @@ body.game-standalone.cosy-game-theme .game-header-info {
   background: var(--cosy-brand-tint, #e7fbf9);
   border: 1px solid var(--cosy-brand-border, rgba(10, 187, 181, 0.22));
   flex-shrink: 0;
+}
+
+.tc-theme-card .tc-theme-icon,
+.tc-level-head-art .tc-theme-icon,
+.tc-play-head-art .tc-theme-icon {
+  background: color-mix(in srgb, var(--tc-theme-accent, #0abbb5) 10%, #fff);
+  border-color: color-mix(in srgb, var(--tc-theme-accent, #0abbb5) 28%, transparent);
+}
+
+.tc-theme-card .tc-progress-fill {
+  background: var(--tc-theme-accent, var(--cosy-brand-primary, #0abbb5));
 }
 
 .tc-theme-name {
@@ -335,6 +364,27 @@ body.game-standalone.cosy-game-theme .game-header-info {
   gap: 1rem;
   flex-wrap: wrap;
   justify-content: space-between;
+}
+
+.tc-level-head-art,
+.tc-play-head-art {
+  position: relative;
+  overflow: hidden;
+  padding: 1rem 1.2rem;
+  border-radius: 20px;
+  border: 1px solid color-mix(in srgb, var(--tc-theme-accent, #0abbb5) 20%, transparent);
+  background: linear-gradient(135deg, #fff, var(--tc-paper-soft));
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--tc-theme-accent, #0abbb5) 7%, #fff),
+    var(--tc-paper-soft)
+  );
+}
+
+.tc-level-head-art > *,
+.tc-play-head-art > * {
+  position: relative;
+  z-index: 1;
 }
 
 .tc-level-title {

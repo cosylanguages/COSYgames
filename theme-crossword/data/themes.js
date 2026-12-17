@@ -9,6 +9,8 @@
       name: 'Jobs',
       icon: '👷',
       description: 'People and the work they do.',
+      art: 'images/theme-jobs.svg',
+      accent: '#2563eb',
       levels: [
         {
           level: 1,
@@ -179,6 +181,8 @@
       name: 'Furniture',
       icon: '🛋️',
       description: 'Things that make a room comfortable.',
+      art: 'images/theme-furniture.svg',
+      accent: '#b45309',
       levels: [
         {
           level: 1,
@@ -349,6 +353,8 @@
       name: 'Hobbies',
       icon: '🎨',
       description: 'Free-time activities people enjoy.',
+      art: 'images/theme-hobbies.svg',
+      accent: '#db2777',
       levels: [
         {
           level: 1,
@@ -519,6 +525,8 @@
       name: 'Emotions',
       icon: '😊',
       description: 'Words for how we feel.',
+      art: 'images/theme-emotions.svg',
+      accent: '#d97706',
       levels: [
         {
           level: 1,
@@ -689,6 +697,8 @@
       name: 'Food',
       icon: '🍎',
       description: 'Everyday food and drink.',
+      art: 'images/theme-food.svg',
+      accent: '#16a34a',
       levels: [
         {
           level: 1,
@@ -859,6 +869,8 @@
       name: 'Animals',
       icon: '🐾',
       description: 'Pets, farm animals, and wildlife.',
+      art: 'images/theme-animals.svg',
+      accent: '#0d9488',
       levels: [
         {
           level: 1,
@@ -1029,6 +1041,8 @@
       name: 'Travel',
       icon: '✈️',
       description: 'Journeys, transport, and holidays.',
+      art: 'images/theme-travel.svg',
+      accent: '#0284c7',
       levels: [
         {
           level: 1,
@@ -1199,6 +1213,8 @@
       name: 'Weather',
       icon: '🌦️',
       description: 'Seasons, sky, and climate words.',
+      art: 'images/theme-weather.svg',
+      accent: '#6366f1',
       levels: [
         {
           level: 1,
@@ -1369,6 +1385,8 @@
       name: 'Clothes',
       icon: '👕',
       description: 'Everyday clothes and the words for getting dressed.',
+      art: 'images/theme-clothes.svg',
+      accent: '#c026d3',
       levels: [
         {
           level: 1,
@@ -1539,6 +1557,8 @@
       name: 'Body & Health',
       icon: '🩺',
       description: 'Parts of the body and staying healthy.',
+      art: 'images/theme-body-health.svg',
+      accent: '#e11d48',
       levels: [
         {
           level: 1,
@@ -1709,6 +1729,8 @@
       name: 'School & Education',
       icon: '🎓',
       description: 'Learning, classrooms, and study words.',
+      art: 'images/theme-school-education.svg',
+      accent: '#7c3aed',
       levels: [
         {
           level: 1,
@@ -1879,6 +1901,8 @@
       name: 'Technology',
       icon: '💻',
       description: 'Computers, devices, and the digital world.',
+      art: 'images/theme-technology.svg',
+      accent: '#475569',
       levels: [
         {
           level: 1,
@@ -2049,6 +2073,8 @@
       name: 'City & Places',
       icon: '🏙️',
       description: 'Places, buildings, and getting around town.',
+      art: 'images/theme-city.svg',
+      accent: '#334155',
       levels: [
         {
           level: 1,
@@ -2219,6 +2245,8 @@
       name: 'Nature & Environment',
       icon: '🌿',
       description: 'Landscapes, plants, animals, and the environment.',
+      art: 'images/theme-nature.svg',
+      accent: '#15803d',
       levels: [
         {
           level: 1,
@@ -2389,6 +2417,8 @@
       name: 'Sports & Fitness',
       icon: '🏅',
       description: 'Sports, exercise, and staying active.',
+      art: 'images/theme-sports.svg',
+      accent: '#ea580c',
       levels: [
         {
           level: 1,
@@ -2559,6 +2589,8 @@
       name: 'Shopping & Money',
       icon: '🛍️',
       description: 'Buying, selling, prices, and money.',
+      art: 'images/theme-shopping.svg',
+      accent: '#ca8a04',
       levels: [
         {
           level: 1,
@@ -2729,6 +2761,8 @@
       name: 'Family & Relationships',
       icon: '👨‍👩‍👧',
       description: 'Family, friends, and personal relationships.',
+      art: 'images/theme-family.svg',
+      accent: '#be123c',
       levels: [
         {
           level: 1,
@@ -2899,6 +2933,8 @@
       name: 'Music & Arts',
       icon: '🎨',
       description: 'Music, painting, theatre, and creative work.',
+      art: 'images/theme-arts.svg',
+      accent: '#9333ea',
       levels: [
         {
           level: 1,
@@ -3069,6 +3105,8 @@
       name: 'Science & Discovery',
       icon: '🔬',
       description: 'Science, experiments, and new discoveries.',
+      art: 'images/theme-science.svg',
+      accent: '#0891b2',
       levels: [
         {
           level: 1,
@@ -3239,6 +3277,8 @@
       name: 'Law & Society',
       icon: '⚖️',
       description: 'Rules, rights, crime, and citizenship.',
+      art: 'images/theme-law.svg',
+      accent: '#854d0e',
       levels: [
         {
           level: 1,
@@ -3409,6 +3449,8 @@
       name: 'Months, Seasons & Weather',
       icon: '📅',
       description: 'Months, seasons, and everyday weather.',
+      art: 'images/theme-months-weather.svg',
+      accent: '#0e7490',
       singleBoard: true,
       levels: [
         {

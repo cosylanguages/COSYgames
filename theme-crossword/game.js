@@ -264,12 +264,16 @@
     updateSharedScore();
   }
 
+  function themeStyle(theme) {
+    return `--tc-theme-image:url('${escapeHtml(theme.art || '')}');--tc-theme-accent:${escapeHtml(theme.accent || '#0abbb5')};`;
+  }
+
   function themeCardHtml(theme) {
     const done = themeCompletedCount(theme.id);
     const total = theme.levels.length;
     const percent = total ? Math.round((done / total) * 100) : 0;
     return `
-      <button class="tc-theme-card" type="button" data-action="open-theme" data-theme="${escapeHtml(theme.id)}">
+      <button class="tc-theme-card" type="button" data-action="open-theme" data-theme="${escapeHtml(theme.id)}" style="${themeStyle(theme)}">
         <div class="tc-theme-top">
           <div class="tc-theme-icon" aria-hidden="true">${escapeHtml(theme.icon)}</div>
           <div class="tc-theme-name">${escapeHtml(theme.name)}</div>
@@ -294,7 +298,7 @@
 
     root.innerHTML = `
       <div class="tc-shell">
-        <div class="tc-level-head">
+        <div class="tc-level-head tc-level-head-art" style="${themeStyle(theme)}">
           <div class="tc-level-title">
             <div class="tc-theme-icon" aria-hidden="true">${escapeHtml(theme.icon)}</div>
             <div>
@@ -473,7 +477,7 @@
 
     root.innerHTML = `
       <div class="tc-shell">
-        <div class="tc-play-head">
+        <div class="tc-play-head tc-play-head-art" style="${themeStyle(theme)}">
           <div class="tc-play-title">
             <div class="tc-theme-icon" aria-hidden="true">${escapeHtml(theme.icon)}</div>
             <div>

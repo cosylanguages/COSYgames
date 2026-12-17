@@ -1,6 +1,8 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
 
 const themes = require('../theme-crossword/data/themes.js');
 const engine = require('../theme-crossword/crossword-engine.js');
@@ -13,6 +15,12 @@ test('theme crossword data is valid and every theme has its CEFR levels', () => 
   for (const theme of themes) {
     assert.ok(!themeIds.has(theme.id), `duplicate theme id: ${theme.id}`);
     themeIds.add(theme.id);
+    assert.match(theme.accent, /^#[0-9a-f]{6}$/i, `${theme.id}: missing accent colour`);
+    assert.ok(
+      fs.existsSync(path.join(__dirname, '..', 'theme-crossword', theme.art)),
+      `${theme.id}: missing theme art ${theme.art}`
+    );
+
     const expectedCefr = theme.singleBoard ? ['A1', 'A2'] : ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     const expectedNames = theme.singleBoard
       ? ['Starter', 'Elementary']
