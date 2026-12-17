@@ -1170,11 +1170,38 @@ body.game-standalone.cosy-game-theme .tc-play-layout-multi {
 }
 
 body.game-standalone.cosy-game-theme .tc-board-panel {
+  position: relative;
   background: transparent;
   border: 1.5px solid var(--tc-line);
   border-radius: 22px;
   padding: 0.9rem;
   min-width: 0;
+}
+
+body.game-standalone.cosy-game-theme .tc-board-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-image: var(--tc-theme-image);
+  background-size: cover;
+  background-position: center;
+  opacity: 0.24;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body.game-standalone.cosy-game-theme .tc-board-panel > :not(.tc-board-card) {
+  position: relative;
+  z-index: 1;
+}
+
+body.game-standalone.cosy-game-theme .tc-board-panel > .tc-board-card {
+  z-index: 1;
+}
+
+body.game-standalone.cosy-game-theme .tc-board-panel .tc-clue-col {
+  background: color-mix(in srgb, var(--tc-paper) 90%, transparent);
 }
 
 body.game-standalone.cosy-game-theme .tc-board-panel.is-active {

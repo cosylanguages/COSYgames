@@ -503,7 +503,7 @@
 
         <div class="tc-active-clue" id="tc-active-clue">${active ? `<strong>${String.fromCharCode(65 + state.activeBoard)}${active.number} ${active.direction.toUpperCase()}:</strong> ${escapeHtml(active.clue)}` : 'Select a clue to begin.'}</div>
 
-        <div class="tc-play-layout tc-play-layout-multi">
+        <div class="tc-play-layout tc-play-layout-multi" style="${themeStyle(theme)}">
           ${state.boards.map(boardPanelHtml).join('')}
         </div>
 
