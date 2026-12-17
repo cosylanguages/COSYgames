@@ -5,17 +5,22 @@ const assert = require('node:assert/strict');
 const themes = require('../theme-crossword/data/themes.js');
 const engine = require('../theme-crossword/crossword-engine.js');
 
-test('theme crossword data is valid and every theme has three CEFR levels', () => {
+test('theme crossword data is valid and every theme has six CEFR levels', () => {
   assert.deepEqual(engine.validateThemes(themes), []);
-  assert.equal(themes.length, 8);
+  assert.equal(themes.length, 12);
 
   const themeIds = new Set();
   for (const theme of themes) {
     assert.ok(!themeIds.has(theme.id), `duplicate theme id: ${theme.id}`);
     themeIds.add(theme.id);
-    assert.deepEqual(theme.levels.map((level) => level.cefr), ['A1', 'A2', 'B1']);
+    assert.deepEqual(theme.levels.map((level) => level.cefr), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+    assert.deepEqual(
+      theme.levels.map((level) => level.name),
+      ['Starter', 'Elementary', 'Intermediate', 'Upper Intermediate', 'Advanced', 'Proficiency']
+    );
 
     for (const level of theme.levels) {
+      assert.equal(level.words.length, 6, `${theme.id} L${level.level} should have six words`);
       const words = level.words.map((entry) => entry.word);
       assert.equal(new Set(words).size, words.length, `${theme.id} L${level.level} has duplicate words`);
       for (const entry of level.words) {
@@ -29,7 +34,7 @@ test('theme crossword data is valid and every theme has three CEFR levels', () =
 test('every theme level builds a complete, connected, consistent crossword', () => {
   for (const theme of themes) {
     for (const level of theme.levels) {
-      const puzzle = engine.generate(level.words, { rng: engine.mulberry32(12345) });
+      const puzzle = engine.generate(level.words, { rng: engine.mulberry32(12345), stepsPerFirst: 6000 });
       const label = `${theme.id} L${level.level}`;
 
       assert.equal(puzzle.placedCount, level.words.length, `${label} did not place all words: ${puzzle.unplaced.join(', ')}`);

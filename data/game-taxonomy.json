@@ -65,7 +65,8 @@
         "Time & dates",
         "Numbers",
         "Colours & shapes",
-        "Personal belongings"
+        "Personal belongings",
+        "Health & body"
       ]
     },
     {
@@ -2466,7 +2467,10 @@
       "levels": [
         "A1",
         "A2",
-        "B1"
+        "B1",
+        "B2",
+        "C1",
+        "C2"
       ],
       "levelAvailability": "content-tagged",
       "categories": [
@@ -2475,7 +2479,9 @@
         "places-travel",
         "hobbies-entertainment",
         "people-feelings",
-        "work-future"
+        "work-future",
+        "learning-knowledge",
+        "society-culture"
       ],
       "subcategories": [
         "Jobs",
@@ -2485,7 +2491,11 @@
         "Food",
         "Animals",
         "Travel",
-        "Weather"
+        "Weather",
+        "Clothes",
+        "Body & Health",
+        "School & Education",
+        "Technology"
       ],
       "modes": [
         "solo"
@@ -2494,7 +2504,7 @@
         "online",
         "in-person"
       ],
-      "audienceNotes": "Each theme has three crosswords labelled Starter (A1), Elementary (A2), and Intermediate (B1). Word lists and clues are English only; preview the vocabulary for the intended age group before use.",
+      "audienceNotes": "Each theme has six crosswords labelled Starter (A1), Elementary (A2), Intermediate (B1), Upper Intermediate (B2), Advanced (C1), and Proficiency (C2). Word lists and clues are English only; preview the vocabulary for the intended age group before use.",
       "modeNotes": "The setup starts a single crossword without a player-count selector. The taxonomy records solo as the direct mode; collaborative solving may be facilitated by a teacher but is not an explicitly configured game mode.",
       "subcategoryMappings": {
         "Jobs": [
@@ -2521,6 +2531,19 @@
         ],
         "Weather": [
           "Weather & seasons"
+        ],
+        "Clothes": [
+          "Clothes & accessories"
+        ],
+        "Body & Health": [
+          "Health & body"
+        ],
+        "School & Education": [
+          "School subjects",
+          "Study skills"
+        ],
+        "Technology": [
+          "Technology in society"
         ]
       }
     },

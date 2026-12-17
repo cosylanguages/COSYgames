@@ -179,7 +179,7 @@
           <div class="tc-hero-row">
             <div>
               <h2>Theme Crossword</h2>
-              <p>One crossword per vocabulary theme. Pick a theme, then work through its three levels from starter to intermediate. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
+              <p>One crossword per vocabulary theme. Pick a theme, then work through its six levels from starter to proficiency. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
             </div>
             <div class="tc-hero-actions">
               <button class="tc-btn tc-btn-ghost-light tc-btn-small" type="button" data-action="reset-progress">Reset progress</button>

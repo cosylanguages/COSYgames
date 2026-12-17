@@ -2,13 +2,16 @@
   "schemaVersion": 1,
   "id": "theme-crossword",
   "displayName": "Theme Crossword",
-  "description": "One crossword per vocabulary theme. Pick jobs, furniture, hobbies, emotions and more, then solve three levels.",
+  "description": "One crossword per vocabulary theme. Pick jobs, furniture, hobbies, emotions and more, then solve six levels from A1 to C2.",
   "category": "Vocab & Puzzles",
   "skillFocus": "vocabulary",
   "cefrLevels": [
     "A1",
     "A2",
-    "B1"
+    "B1",
+    "B2",
+    "C1",
+    "C2"
   ],
   "learningLanguages": [
     "en"
@@ -36,7 +39,9 @@
       "places-travel",
       "hobbies-entertainment",
       "people-feelings",
-      "work-future"
+      "work-future",
+      "learning-knowledge",
+      "society-culture"
     ],
     "formats": [
       "online",

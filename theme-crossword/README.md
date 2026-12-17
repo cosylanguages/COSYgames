@@ -1,6 +1,6 @@
 # Theme Crossword
 
-One crossword per vocabulary theme. Pick a theme — jobs, furniture, hobbies, emotions, food, animals, travel, or weather — then solve its three levels from starter to intermediate.
+One crossword per vocabulary theme. Pick a theme — jobs, furniture, hobbies, emotions, food, animals, travel, weather, clothes, body and health, school and education, or technology — then solve its six levels from starter to proficiency.
 
 <!-- cosy:manifest:start -->
 **At a glance**
@@ -9,7 +9,7 @@ One crossword per vocabulary theme. Pick a theme — jobs, furniture, hobbies, e
 | --- | --- |
 | Category | Vocab & Puzzles |
 | Skill focus | vocabulary |
-| CEFR levels | A1, A2, B1 |
+| CEFR levels | A1, A2, B1, B2, C1, C2 |
 | Learning languages | English 🇬🇧 |
 | Modes | Solo |
 | Duration | Varies by round settings; the setup screen shows the available modes. |
@@ -19,7 +19,7 @@ One crossword per vocabulary theme. Pick a theme — jobs, furniture, hobbies, e
 
 - **Game data:** `data/themes.js`
 - **External dependencies:** None listed
-- **Discovery topics:** everyday-life, nature-world, places-travel, hobbies-entertainment, people-feelings, work-future
+- **Discovery topics:** everyday-life, nature-world, places-travel, hobbies-entertainment, people-feelings, work-future, learning-knowledge, society-culture
 
 **Contract**
 
@@ -31,11 +31,14 @@ See [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) for the isolation contract
 
 ## How it works
 
-Each theme owns three crosswords. A crossword is generated at play time from that level's word list, so the same level can produce a fresh layout on replay while keeping the same vocabulary and clues. Words cross at shared letters and every clue is answered on the grid.
+Each theme owns six crosswords. A crossword is generated at play time from that level's word list, so the same level can produce a fresh layout on replay while keeping the same vocabulary and clues. Words cross at shared letters and every clue is answered on the grid.
 
 - **Level 1 — Starter (A1):** short everyday words.
 - **Level 2 — Elementary (A2):** longer words and more specific clues.
 - **Level 3 — Intermediate (B1):** richer vocabulary and longer answers.
+- **Level 4 — Upper Intermediate (B2):** more abstract and specialised words.
+- **Level 5 — Advanced (C1):** precise, less frequent vocabulary.
+- **Level 6 — Proficiency (C2):** nuanced and specialist words.
 
 Players type with a physical keyboard or the on-screen keyboard. A hint fills one letter, Reveal fills the active word, and Check highlights wrong letters. Progress, best scores, and completion badges are stored locally in the browser.
 
