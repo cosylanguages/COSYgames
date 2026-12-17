@@ -179,14 +179,14 @@
           <div class="tc-hero-row">
             <div>
               <h2>Theme Crossword</h2>
-              <p>One crossword per vocabulary theme. Pick a theme, then work through its six levels from starter to proficiency. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
+              <p>One crossword per vocabulary theme. Pick a theme, then work through its six levels from starter to proficiency. Each crossword has ten words. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
             </div>
             <div class="tc-hero-actions">
               <button class="tc-btn tc-btn-ghost-light tc-btn-small" type="button" data-action="reset-progress">Reset progress</button>
             </div>
           </div>
           <div class="tc-hero-row" style="margin-top:1rem; align-items:center;">
-            <div class="tc-progress-track" style="max-width:340px; background:rgba(255,255,255,0.4);">
+            <div class="tc-progress-track" style="max-width:340px;">
               <div class="tc-progress-fill" style="width:${totalLevels ? Math.round((completedLevels / totalLevels) * 100) : 0}%;"></div>
             </div>
             <span class="tc-progress-text" style="font-size:0.8rem;font-weight:800;">${completedLevels} of ${totalLevels} levels complete</span>

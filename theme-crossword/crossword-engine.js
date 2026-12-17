@@ -408,8 +408,8 @@
         if (levelNumbers.has(level.level)) problems.push(theme.id + ': duplicate level ' + level.level);
         levelNumbers.add(level.level);
         if (!level.cefr) problems.push(theme.id + ' level ' + level.level + ': missing cefr');
-        if (!Array.isArray(level.words) || level.words.length < 4) {
-          problems.push(theme.id + ' level ' + level.level + ': needs at least 4 words');
+        if (!Array.isArray(level.words) || level.words.length < 10) {
+          problems.push(theme.id + ' level ' + level.level + ': needs at least 10 words');
           return;
         }
         const words = new Set();

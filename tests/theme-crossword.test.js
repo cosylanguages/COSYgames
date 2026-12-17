@@ -20,7 +20,10 @@ test('theme crossword data is valid and every theme has six CEFR levels', () => 
     );
 
     for (const level of theme.levels) {
-      assert.equal(level.words.length, 6, `${theme.id} L${level.level} should have six words`);
+      assert.ok(
+        level.words.length >= 10 && level.words.length <= 20,
+        `${theme.id} L${level.level} should have 10-20 words`
+      );
       const words = level.words.map((entry) => entry.word);
       assert.equal(new Set(words).size, words.length, `${theme.id} L${level.level} has duplicate words`);
       for (const entry of level.words) {
@@ -84,6 +87,33 @@ test('every theme level builds a complete, connected, consistent crossword', () 
           });
         });
       });
+
+      const graph = new Map(puzzle.words.map((word) => [word.id, new Set()]));
+      const cellOwners = new Map();
+      for (const word of puzzle.words) {
+        for (const pos of word.cells) {
+          const key = pos.r + ',' + pos.c;
+          const owner = cellOwners.get(key);
+          if (owner && owner !== word.id) {
+            graph.get(word.id).add(owner);
+            graph.get(owner).add(word.id);
+          } else {
+            cellOwners.set(key, word.id);
+          }
+        }
+      }
+      const seen = new Set([puzzle.words[0].id]);
+      const queue = [puzzle.words[0].id];
+      while (queue.length) {
+        const current = queue.shift();
+        for (const next of graph.get(current)) {
+          if (!seen.has(next)) {
+            seen.add(next);
+            queue.push(next);
+          }
+        }
+      }
+      assert.equal(seen.size, puzzle.words.length, `${label}: words are not one connected grid`);
 
       const numbers = [...new Set(puzzle.words.map((word) => word.number))].sort((a, b) => a - b);
       assert.deepEqual(numbers, Array.from({ length: numbers.length }, (_, index) => index + 1), `${label}: numbering is not sequential`);
