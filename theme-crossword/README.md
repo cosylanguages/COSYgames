@@ -1,6 +1,6 @@
 # Theme Crossword
 
-One crossword per vocabulary theme. Pick a theme — jobs, furniture, hobbies, emotions, food, animals, travel, weather, clothes, body and health, school and education, or technology — then solve its six levels from starter to proficiency.
+One themed crossword level at a time. Pick a theme — jobs, furniture, hobbies, emotions, food, animals, travel, weather, clothes, body and health, school and education, or technology — then solve its six levels from starter to proficiency.
 
 <!-- cosy:manifest:start -->
 **At a glance**
@@ -31,7 +31,7 @@ See [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) for the isolation contract
 
 ## How it works
 
-Each theme owns six crosswords. A crossword is generated at play time from that level's twenty-word list, so the same level can produce a fresh layout on replay while keeping the same vocabulary and clues. Words cross at shared letters, and every word is connected to the rest of the grid, so the whole puzzle forms one interconnected layout. Layouts are scored for compactness and a near-square shape, and empty cells keep a faint grid line so the puzzle reads as one full crossword grid.
+Each theme owns six levels. A level has twenty words split across two mini-crosswords shown together on one page, so the same level can produce a fresh set of layouts on replay while keeping the same vocabulary and clues. Each mini-grid is generated separately, with every word connected to the rest of that grid. Layouts are scored for compactness and a near-square shape, and empty cells keep a faint grid line so each mini-grid reads as a full crossword. `data/board-splits.js` holds a few A1 groupings that keep very short words easy to interlock.
 
 - **Level 1 — Starter (A1):** short everyday words.
 - **Level 2 — Elementary (A2):** longer words and more specific clues.
@@ -48,5 +48,6 @@ The game is self-contained. It uses the shared shell, the COSY brand layer, and 
 
 - `crossword-engine.js` — pure crossword builder and data validator (also runs in Node).
 - `data/themes.js` — the theme and level word lists.
+- `data/board-splits.js` — optional word groupings for mini-grids.
 
 Run the game from a static server, or open `index.html` through the hub.

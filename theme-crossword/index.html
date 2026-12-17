@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0abbb5">
     <title>Theme Crossword - COSYgames Language Learning</title>
-    <meta name="description" content="Solve one crossword per vocabulary theme. Choose jobs, furniture, hobbies, emotions and more, then work through six levels of clues from A1 to C2.">
+    <meta name="description" content="Solve themed vocabulary crosswords. Choose jobs, furniture, hobbies, emotions and more, then work through six levels of twenty words from A1 to C2.">
     <meta name="keywords" content="theme crossword, vocabulary crossword, language learning, jobs vocabulary, furniture vocabulary, hobbies vocabulary, emotions vocabulary, clothes vocabulary, body vocabulary, school vocabulary, technology vocabulary">
 
     <link rel="icon" href="/COSYgames/shared/images/cosylanguages-192.png" type="image/png" sizes="192x192">
@@ -18,17 +18,17 @@
     <link rel="stylesheet" href="../shared/css/cosy-icons.css">
     <link rel="stylesheet" href="../shared/css/nav.css">
     <link rel="stylesheet" href="../shared/styles/game-styles.css">
-    <link rel="stylesheet" href="theme-crossword.css?v=12">
+    <link rel="stylesheet" href="theme-crossword.css?v=16">
     <link rel="stylesheet" href="../shared/css/brand.css">
     <link rel="canonical" href="https://cosylanguages.github.io/COSYgames/theme-crossword/">
     <meta property="og:title" content="Theme Crossword - COSYgames Language Learning">
-    <meta property="og:description" content="One crossword per vocabulary theme, with six levels of clues to solve.">
+    <meta property="og:description" content="Themed vocabulary crosswords with six levels of twenty words each.">
     <meta property="og:url" content="https://cosylanguages.github.io/COSYgames/theme-crossword/">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://cosylanguages.github.io/COSYlanguages/images/logos/cosylanguages.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Theme Crossword - COSYgames Language Learning">
-    <meta name="twitter:description" content="One crossword per vocabulary theme, with six levels of clues to solve.">
+    <meta name="twitter:description" content="Themed vocabulary crosswords with six levels of twenty words each.">
     <meta name="twitter:url" content="https://cosylanguages.github.io/COSYgames/theme-crossword/">
     <meta name="twitter:image" content="https://cosylanguages.github.io/COSYlanguages/images/logos/cosylanguages.png">
     <meta property="og:locale" content="en_US">
@@ -73,7 +73,7 @@
         </div>
 
         <div class="game-header-info">
-            <p class="game-description">Pick a vocabulary theme and solve its twenty-word crosswords level by level. One theme, one crossword at a time.</p>
+            <p class="game-description">Pick a vocabulary theme and solve its twenty-word levels. One theme, one level at a time.</p>
         </div>
 
         <div class="go-body" id="go-body">
@@ -127,8 +127,9 @@
     <script src="../_engine/scores.js"></script>
     <script src="../_engine/loader.js"></script>
     <script src="data/themes.js?v=5"></script>
+    <script src="data/board-splits.js?v=2"></script>
     <script src="crossword-engine.js?v=5"></script>
-    <script src="game.js?v=7"></script>
+    <script src="game.js?v=13"></script>
     <script>
       document.addEventListener('DOMContentLoaded', () => {
         if (typeof COSYScores !== 'undefined') COSYScores.renderSetupScores('theme-crossword');

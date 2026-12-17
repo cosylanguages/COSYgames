@@ -1,6 +1,6 @@
 /**
  * theme-crossword/game.js
- * One crossword per vocabulary theme, with three levels per theme.
+ * One themed crossword level at a time, with six CEFR levels per theme.
  * The pure grid builder lives in crossword-engine.js; this file owns the UI.
  */
 (function () {
@@ -10,6 +10,7 @@
   const STORAGE_KEY = 'cosy_theme_crossword_progress_v1';
   const THEMES = Array.isArray(window.THEME_CROSSWORD_THEMES) ? window.THEME_CROSSWORD_THEMES : [];
   const Engine = window.COSYCrosswordEngine;
+  const BOARD_SPLITS = window.COSY_CROSSWORD_BOARD_SPLITS || {};
   const LANG_LABEL = typeof window.cosyLanguageLabels === 'function'
     ? window.cosyLanguageLabels(["en"])[0]
     : 'English';
@@ -18,6 +19,8 @@
     view: 'themes',
     themeId: null,
     levelIndex: 0,
+    boards: [],
+    activeBoard: 0,
     puzzle: null,
     cells: null,
     selected: null,
@@ -61,22 +64,53 @@
     return theme.levels[state.levelIndex] || null;
   }
 
-  function getWord(wordId) {
-    if (!state.puzzle) return null;
-    return state.puzzle.words.find((word) => word.id === wordId) || null;
+  function currentBoard() {
+    return state.boards[state.activeBoard] || null;
   }
 
-  function getActiveWord() {
-    return getWord(state.activeWordId);
+  function activateBoard(index) {
+    const board = state.boards[index];
+    if (!board) return;
+    state.activeBoard = index;
+    state.puzzle = board.puzzle;
+    state.cells = board.cells;
+    state.selected = board.selected;
+    state.direction = board.direction;
+    state.activeWordId = board.activeWordId;
+    state.completedWords = board.completedWords;
+    state.wrongWords = board.wrongWords;
   }
 
-  function getCellState(pos) {
-    return state.cells ? state.cells.get(cellKey(pos.r, pos.c)) || null : null;
+  function syncBoard() {
+    const board = currentBoard();
+    if (!board) return;
+    board.selected = state.selected;
+    board.direction = state.direction;
+    board.activeWordId = state.activeWordId;
+    board.completedWords = state.completedWords;
+    board.wrongWords = state.wrongWords;
   }
 
-  function wordsAt(r, c) {
-    if (!state.puzzle) return [];
-    return state.puzzle.words.filter((word) => word.cells.some((pos) => pos.r === r && pos.c === c));
+  function getWord(wordId, board) {
+    board = board || currentBoard();
+    if (!board) return null;
+    return board.puzzle.words.find((word) => word.id === wordId) || null;
+  }
+
+  function getActiveWord(board) {
+    board = board || currentBoard();
+    return board ? getWord(board.activeWordId, board) : null;
+  }
+
+  function getCellState(pos, board) {
+    board = board || currentBoard();
+    return board && board.cells ? board.cells.get(cellKey(pos.r, pos.c)) || null : null;
+  }
+
+  function wordsAt(r, c, board) {
+    board = board || currentBoard();
+    if (!board) return [];
+    return board.puzzle.words.filter((word) => word.cells.some((pos) => pos.r === r && pos.c === c));
   }
 
   function loadProgress() {
@@ -167,6 +201,26 @@
     return cells;
   }
 
+  function buildBoard(puzzle, index) {
+    const board = {
+      puzzle: puzzle,
+      index: index,
+      cells: buildCells(puzzle),
+      selected: null,
+      direction: 'across',
+      activeWordId: null,
+      completedWords: new Set(),
+      wrongWords: new Set()
+    };
+    const first = puzzle.words[0];
+    if (first) {
+      board.direction = first.direction;
+      board.activeWordId = first.id;
+      board.selected = { r: first.cells[0].r, c: first.cells[0].c };
+    }
+    return board;
+  }
+
   function renderThemes() {
     state.view = 'themes';
     stopTimer();
@@ -179,7 +233,7 @@
           <div class="tc-hero-row">
             <div>
               <h2>Theme Crossword</h2>
-              <p>One crossword per vocabulary theme. Pick a theme, then work through its six levels from starter to proficiency. Each crossword has twenty words. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
+              <p>One themed level at a time. Pick a theme, then work through its six levels from starter to proficiency. Each level has twenty words across two mini-crosswords. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
             </div>
             <div class="tc-hero-actions">
               <button class="tc-btn tc-btn-ghost-light tc-btn-small" type="button" data-action="reset-progress">Reset progress</button>
@@ -293,13 +347,13 @@
     return puzzle.rows * puzzle.cols * (1 + (aspect - 1) * 0.85);
   }
 
-  function generatePuzzle(level) {
+  function generatePuzzle(words) {
     if (!Engine) return null;
     let best = null;
     let bestScore = Infinity;
     for (let attempt = 0; attempt < 6; attempt++) {
       const seed = (Date.now() + attempt * 7919) >>> 0;
-      const puzzle = Engine.generate(level.words, {
+      const puzzle = Engine.generate(words, {
         rng: Engine.mulberry32(seed),
         stepsPerFirst: 6000
       });
@@ -310,9 +364,28 @@
         best = puzzle;
         bestScore = score;
       }
-      if (best.placedCount === level.words.length && bestScore <= level.words.length * 14) break;
+      if (best.placedCount === words.length && bestScore <= words.length * 14) break;
     }
     return best;
+  }
+
+  function prepareBoardPuzzle(words, index) {
+    const puzzle = generatePuzzle(words);
+    if (!puzzle) return null;
+    const idMap = new Map();
+    puzzle.words.forEach(function (word) {
+      const nextId = 'b' + index + '-' + word.id;
+      idMap.set(word.id, nextId);
+      word.id = nextId;
+    });
+    puzzle.grid.forEach(function (row) {
+      row.forEach(function (cell) {
+        if (!cell) return;
+        if (cell.acrossId) cell.acrossId = idMap.get(cell.acrossId) || cell.acrossId;
+        if (cell.downId) cell.downId = idMap.get(cell.downId) || cell.downId;
+      });
+    });
+    return puzzle;
   }
 
   function startLevel(themeId, levelIndex) {
@@ -321,8 +394,16 @@
     const level = theme.levels[levelIndex];
     if (!level) return;
 
-    const puzzle = generatePuzzle(level);
-    if (!puzzle) {
+    const custom = BOARD_SPLITS[themeId] && BOARD_SPLITS[themeId][levelIndex];
+    const chunks = custom
+      ? custom.map(function (indices) {
+        return indices.map(function (wordIndex) { return level.words[wordIndex]; });
+      })
+      : [level.words.slice(0, 10), level.words.slice(10, 20)];
+    const puzzles = chunks.map(function (chunk, index) {
+      return prepareBoardPuzzle(chunk, index);
+    });
+    if (puzzles.some(function (puzzle) { return !puzzle; })) {
       renderFatal('This puzzle could not be built. Please try another level.');
       return;
     }
@@ -330,31 +411,57 @@
     state.view = 'play';
     state.themeId = themeId;
     state.levelIndex = levelIndex;
-    state.puzzle = puzzle;
-    state.cells = buildCells(puzzle);
-    state.completedWords = new Set();
-    state.wrongWords = new Set();
+    state.boards = puzzles.map(function (puzzle, index) { return buildBoard(puzzle, index); });
+    activateBoard(0);
     state.score = 0;
     state.mistakes = 0;
     state.hints = 0;
     state.elapsed = 0;
     state.completeOpen = false;
-    state.direction = puzzle.words[0].direction;
-    state.activeWordId = puzzle.words[0].id;
-    state.selected = { r: puzzle.words[0].cells[0].r, c: puzzle.words[0].cells[0].c };
 
     renderPlay();
     startTimer();
   }
 
+  function boardPanelHtml(board, index) {
+    const across = board.puzzle.words.filter((word) => word.direction === 'across');
+    const down = board.puzzle.words.filter((word) => word.direction === 'down');
+    const label = 'Grid ' + String.fromCharCode(65 + index);
+    return `
+      <section class="tc-board-panel ${index === state.activeBoard ? 'is-active' : ''}" data-board-panel="${index}">
+        <div class="tc-board-panel-head">
+          <h3>${label}</h3>
+          <span id="tc-board-count-${index}">${board.completedWords.size}/${board.puzzle.words.length}</span>
+        </div>
+        <div class="tc-board-card">
+          <div class="tc-grid-wrap">
+            <div class="tc-grid" id="tc-grid-${index}" style="grid-template-columns: repeat(${board.puzzle.cols}, minmax(0, 1fr));" aria-label="${label} crossword grid">
+              ${gridHtml(board, index)}
+            </div>
+          </div>
+        </div>
+        <div class="tc-clues tc-clues-compact">
+          <div class="tc-clue-col">
+            <h3>Across →</h3>
+            <div class="tc-clue-list">${across.map((word) => clueHtml(board, word)).join('')}</div>
+          </div>
+          <div class="tc-clue-col">
+            <h3>Down ↓</h3>
+            <div class="tc-clue-list">${down.map((word) => clueHtml(board, word)).join('')}</div>
+          </div>
+        </div>
+      </section>`;
+  }
+
   function renderPlay() {
     const theme = getTheme(state.themeId);
     const level = getLevel();
-    const puzzle = state.puzzle;
-    if (!theme || !level || !puzzle) return;
+    const board = currentBoard();
+    if (!theme || !level || !board) return;
 
-    const across = puzzle.words.filter((word) => word.direction === 'across');
-    const down = puzzle.words.filter((word) => word.direction === 'down');
+    const totalWords = state.boards.reduce(function (sum, item) {
+      return sum + item.puzzle.words.length;
+    }, 0);
     const active = getActiveWord();
 
     root.innerHTML = `
@@ -377,33 +484,16 @@
         </div>
 
         <div class="tc-stats" aria-label="Puzzle progress">
-          <div class="tc-stat"><span>Words</span><strong id="tc-words-stat">0/${puzzle.words.length}</strong></div>
+          <div class="tc-stat"><span>Words</span><strong id="tc-words-stat">0/${totalWords}</strong></div>
           <div class="tc-stat"><span>Score</span><strong id="tc-score-stat">0</strong></div>
           <div class="tc-stat"><span>Time</span><strong id="tc-time-stat">00:00</strong></div>
           <div class="tc-stat"><span>Mistakes</span><strong id="tc-mistakes-stat">0</strong></div>
         </div>
 
-        <div class="tc-active-clue" id="tc-active-clue">${active ? `<strong>${active.number} ${active.direction.toUpperCase()}:</strong> ${escapeHtml(active.clue)}` : 'Select a clue to begin.'}</div>
+        <div class="tc-active-clue" id="tc-active-clue">${active ? `<strong>${String.fromCharCode(65 + state.activeBoard)}${active.number} ${active.direction.toUpperCase()}:</strong> ${escapeHtml(active.clue)}` : 'Select a clue to begin.'}</div>
 
-        <div class="tc-play-layout">
-          <div class="tc-board-card">
-            <div class="tc-grid-wrap">
-              <div class="tc-grid" id="tc-grid" style="grid-template-columns: repeat(${puzzle.cols}, minmax(0, 1fr));" aria-label="Crossword grid">
-                ${gridHtml()}
-              </div>
-            </div>
-          </div>
-
-          <div class="tc-clues">
-            <div class="tc-clue-col">
-              <h3>Across →</h3>
-              <div class="tc-clue-list">${across.map(clueHtml).join('')}</div>
-            </div>
-            <div class="tc-clue-col">
-              <h3>Down ↓</h3>
-              <div class="tc-clue-list">${down.map(clueHtml).join('')}</div>
-            </div>
-          </div>
+        <div class="tc-play-layout tc-play-layout-multi">
+          ${state.boards.map(boardPanelHtml).join('')}
         </div>
 
         <div class="tc-live" id="tc-live" role="status" aria-live="polite"></div>
@@ -414,11 +504,11 @@
     updateHighlights();
     updateTabindex();
     updateSharedScore();
-    focusCell(state.selected);
+    focusCell(state.activeBoard, state.selected);
   }
 
-  function gridHtml() {
-    const puzzle = state.puzzle;
+  function gridHtml(board, index) {
+    const puzzle = board.puzzle;
     let html = '';
     for (let r = 0; r < puzzle.rows; r++) {
       for (let c = 0; c < puzzle.cols; c++) {
@@ -427,15 +517,15 @@
           html += '<div class="tc-cell black" aria-hidden="true"></div>';
           continue;
         }
-        const cell = state.cells.get(cellKey(r, c));
+        const cell = board.cells.get(cellKey(r, c));
         const classes = ['tc-cell'];
-        if (isCellInActiveWord(r, c)) classes.push('active');
-        if (state.selected && state.selected.r === r && state.selected.c === c) classes.push('selected');
+        if (isCellInActiveWord(r, c, board)) classes.push('active');
+        if (board.selected && board.selected.r === r && board.selected.c === c) classes.push('selected');
         if (cell.correct) classes.push('correct');
         if (cell.revealed) classes.push('revealed');
         if (cell.wrong) classes.push('wrong');
         html += `
-          <button class="${classes.join(' ')}" type="button" data-action="cell" data-r="${r}" data-c="${c}" aria-label="${cellAriaLabel(r, c, gridCell, cell)}">
+          <button class="${classes.join(' ')}" type="button" data-action="cell" data-board="${index}" data-r="${r}" data-c="${c}" aria-label="${cellAriaLabel(r, c, gridCell, cell)}">
             ${gridCell.number ? `<span class="tc-num">${gridCell.number}</span>` : ''}
             <span class="tc-letter">${escapeHtml(cell.userLetter)}</span>
           </button>`;
@@ -453,12 +543,13 @@
     return parts.join(', ');
   }
 
-  function clueHtml(word) {
-    const complete = state.completedWords.has(word.id);
-    const active = state.activeWordId === word.id;
+  function clueHtml(board, word) {
+    const complete = board.completedWords.has(word.id);
+    const active = board.activeWordId === word.id;
+    const prefix = String.fromCharCode(65 + board.index);
     return `
-      <button class="tc-clue ${active ? 'is-active' : ''} ${complete ? 'is-complete' : ''}" type="button" data-action="clue" data-word="${escapeHtml(word.id)}">
-        <span class="tc-clue-num">${word.number}.</span>
+      <button class="tc-clue ${active ? 'is-active' : ''} ${complete ? 'is-complete' : ''}" type="button" data-action="clue" data-board="${board.index}" data-word="${escapeHtml(word.id)}">
+        <span class="tc-clue-num">${prefix}${word.number}.</span>
         <span>${escapeHtml(word.clue)}</span>
       </button>`;
   }
@@ -482,35 +573,39 @@
       </div>`;
   }
 
-  function isCellInActiveWord(r, c) {
-    const word = getActiveWord();
+  function isCellInActiveWord(r, c, board) {
+    const word = getActiveWord(board);
     return !!word && word.cells.some((pos) => pos.r === r && pos.c === c);
   }
 
-  function getCellEl(r, c) {
-    return root.querySelector('.tc-cell[data-r="' + r + '"][data-c="' + c + '"]');
+  function getCellEl(index, r, c) {
+    return root.querySelector('.tc-cell[data-board="' + index + '"][data-r="' + r + '"][data-c="' + c + '"]');
   }
 
-  function focusCell(pos) {
+  function focusCell(index, pos) {
     if (!pos) return;
-    const el = getCellEl(pos.r, pos.c);
+    const el = getCellEl(index, pos.r, pos.c);
     if (el) el.focus({ preventScroll: true });
   }
 
   function updateTabindex() {
     root.querySelectorAll('.tc-cell[data-action="cell"]').forEach(function (el) {
+      const index = Number(el.dataset.board);
+      const board = state.boards[index];
       const r = Number(el.dataset.r);
       const c = Number(el.dataset.c);
-      const selected = state.selected && state.selected.r === r && state.selected.c === c;
+      const selected = index === state.activeBoard && board.selected && board.selected.r === r && board.selected.c === c;
       el.tabIndex = selected ? 0 : -1;
     });
   }
 
-  function updateCell(pos) {
-    const el = getCellEl(pos.r, pos.c);
-    const cell = getCellState(pos);
+  function updateCell(pos, board) {
+    board = board || currentBoard();
+    if (!board) return;
+    const el = getCellEl(board.index, pos.r, pos.c);
+    const cell = getCellState(pos, board);
     if (!el || !cell) return;
-    const gridCell = state.puzzle.grid[pos.r][pos.c];
+    const gridCell = board.puzzle.grid[pos.r][pos.c];
     el.classList.toggle('correct', !!cell.correct);
     el.classList.toggle('revealed', !!cell.revealed);
     el.classList.toggle('wrong', !!cell.wrong);
@@ -519,21 +614,31 @@
     el.setAttribute('aria-label', cellAriaLabel(pos.r, pos.c, gridCell, cell));
   }
 
-  function updateHighlights() {
-    if (!state.puzzle) return;
-    for (let r = 0; r < state.puzzle.rows; r++) {
-      for (let c = 0; c < state.puzzle.cols; c++) {
-        if (!state.puzzle.grid[r][c]) continue;
-        const el = getCellEl(r, c);
+  function updateBoardHighlights(board) {
+    for (let r = 0; r < board.puzzle.rows; r++) {
+      for (let c = 0; c < board.puzzle.cols; c++) {
+        if (!board.puzzle.grid[r][c]) continue;
+        const el = getCellEl(board.index, r, c);
         if (!el) continue;
-        el.classList.toggle('active', isCellInActiveWord(r, c));
-        el.classList.toggle('selected', !!(state.selected && state.selected.r === r && state.selected.c === c));
+        el.classList.toggle('active', isCellInActiveWord(r, c, board));
+        el.classList.toggle('selected', !!(board.selected && board.selected.r === r && board.selected.c === c));
       }
     }
-    root.querySelectorAll('[data-action="clue"]').forEach(function (el) {
+    root.querySelectorAll('[data-action="clue"][data-board="' + board.index + '"]').forEach(function (el) {
       const wordId = el.dataset.word;
-      el.classList.toggle('is-active', state.activeWordId === wordId);
-      el.classList.toggle('is-complete', state.completedWords.has(wordId));
+      el.classList.toggle('is-active', board.activeWordId === wordId);
+      el.classList.toggle('is-complete', board.completedWords.has(wordId));
+    });
+    const countEl = root.querySelector('#tc-board-count-' + board.index);
+    if (countEl) countEl.textContent = board.completedWords.size + '/' + board.puzzle.words.length;
+  }
+
+  function updateHighlights() {
+    if (!state.boards.length) return;
+    syncBoard();
+    state.boards.forEach(updateBoardHighlights);
+    root.querySelectorAll('[data-board-panel]').forEach(function (el) {
+      el.classList.toggle('is-active', Number(el.dataset.boardPanel) === state.activeBoard);
     });
     updateActiveClue();
     updateTabindex();
@@ -547,7 +652,8 @@
       el.textContent = 'Select a clue to begin.';
       return;
     }
-    el.innerHTML = `<strong>${word.number} ${word.direction.toUpperCase()}:</strong> ${escapeHtml(word.clue)}`;
+    const prefix = String.fromCharCode(65 + state.activeBoard);
+    el.innerHTML = `<strong>${prefix}${word.number} ${word.direction.toUpperCase()}:</strong> ${escapeHtml(word.clue)}`;
   }
 
   function updateStats() {
@@ -555,7 +661,11 @@
     const scoreEl = root.querySelector('#tc-score-stat');
     const timeEl = root.querySelector('#tc-time-stat');
     const mistakesEl = root.querySelector('#tc-mistakes-stat');
-    if (wordsEl && state.puzzle) wordsEl.textContent = state.completedWords.size + '/' + state.puzzle.words.length;
+    if (wordsEl) {
+      const done = state.boards.reduce(function (sum, board) { return sum + board.completedWords.size; }, 0);
+      const total = state.boards.reduce(function (sum, board) { return sum + board.puzzle.words.length; }, 0);
+      wordsEl.textContent = done + '/' + total;
+    }
     if (scoreEl) scoreEl.textContent = String(state.score);
     if (timeEl) timeEl.textContent = formatTime(state.elapsed);
     if (mistakesEl) mistakesEl.textContent = String(state.mistakes);
@@ -584,7 +694,12 @@
     if (el) el.textContent = message;
   }
 
-  function selectWord(wordId) {
+  function selectWord(wordId, index) {
+    index = typeof index === 'number' ? index : state.activeBoard;
+    if (index !== state.activeBoard) {
+      syncBoard();
+      activateBoard(index);
+    }
     const word = getWord(wordId);
     if (!word) return;
     let target = word.cells.find(function (pos) {
@@ -601,11 +716,17 @@
     state.activeWordId = word.id;
     state.direction = word.direction;
     state.selected = { r: target.r, c: target.c };
+    syncBoard();
     updateHighlights();
-    focusCell(target);
+    focusCell(state.activeBoard, target);
   }
 
-  function selectCell(r, c, directionOverride) {
+  function selectCell(r, c, directionOverride, index) {
+    index = typeof index === 'number' ? index : state.activeBoard;
+    if (index !== state.activeBoard) {
+      syncBoard();
+      activateBoard(index);
+    }
     if (!state.puzzle) return;
     const gridCell = state.puzzle.grid[r][c];
     if (!gridCell) return;
@@ -627,8 +748,9 @@
     state.activeWordId = wordId;
     const word = getWord(wordId);
     if (word) state.direction = word.direction;
+    syncBoard();
     updateHighlights();
-    focusCell(state.selected);
+    focusCell(state.activeBoard, state.selected);
   }
 
   function toggleDirection() {
@@ -664,7 +786,7 @@
       if (cell && !cell.correct && !cell.revealed) {
         state.selected = { r: word.cells[i].r, c: word.cells[i].c };
         updateHighlights();
-        focusCell(state.selected);
+        focusCell(state.activeBoard, state.selected);
         return true;
       }
     }
@@ -680,7 +802,7 @@
       if (cell && !cell.correct && !cell.revealed) {
         state.selected = { r: word.cells[i].r, c: word.cells[i].c };
         updateHighlights();
-        focusCell(state.selected);
+        focusCell(state.activeBoard, state.selected);
         return true;
       }
     }
@@ -718,7 +840,7 @@
     clearWrongAt(pos.r, pos.c);
     updateCell(pos);
 
-    const el = getCellEl(pos.r, pos.c);
+    const el = getCellEl(state.activeBoard, pos.r, pos.c);
     if (el) {
       el.classList.remove('pop');
       void el.offsetWidth;
@@ -754,20 +876,21 @@
     setLive('');
   }
 
-  function checkWord(word, options) {
-    if (!word || state.completedWords.has(word.id)) return false;
-    const cells = word.cells.map(getCellState);
+  function checkWord(word, options, board) {
+    board = board || currentBoard();
+    if (!board || !word || board.completedWords.has(word.id)) return false;
+    const cells = word.cells.map(function (pos) { return getCellState(pos, board); });
     if (cells.some(function (cell) { return !cell || !cell.userLetter; })) return false;
 
     const guess = cells.map(function (cell) { return cell.userLetter; }).join('');
     if (guess === word.word) {
-      state.completedWords.add(word.id);
+      board.completedWords.add(word.id);
       word.cells.forEach(function (pos) {
-        const cell = getCellState(pos);
+        const cell = getCellState(pos, board);
         if (!cell) return;
         cell.correct = true;
         cell.wrong = false;
-        updateCell(pos);
+        updateCell(pos, board);
       });
 
       const points = 10 * word.word.length + 25 * state.levelIndex;
@@ -775,11 +898,12 @@
       word.points = points;
       updateStats();
       updateHighlights();
-      setLive('Word correct: ' + word.word);
+      if (!options || options.silent !== true) setLive('Word correct: ' + word.word);
 
+      const boardIndex = board.index;
       word.cells.forEach(function (pos, index) {
         setTimeout(function () {
-          const el = getCellEl(pos.r, pos.c);
+          const el = getCellEl(boardIndex, pos.r, pos.c);
           if (!el) return;
           el.classList.remove('pop');
           void el.offsetWidth;
@@ -788,32 +912,30 @@
         }, index * 40);
       });
 
-      if (state.completedWords.size === state.puzzle.words.length) {
-        setTimeout(finishLevel, 500);
-      }
+      maybeFinishLevel();
       return true;
     }
 
-    if (!state.wrongWords.has(word.id)) {
-      state.wrongWords.add(word.id);
+    if (!board.wrongWords.has(word.id)) {
+      board.wrongWords.add(word.id);
       state.mistakes++;
       updateStats();
     }
     word.cells.forEach(function (pos) {
-      const cell = getCellState(pos);
+      const cell = getCellState(pos, board);
       if (cell && !cell.correct && !cell.revealed) {
         cell.wrong = true;
-        updateCell(pos);
+        updateCell(pos, board);
       }
     });
     if (!options || options.silent !== true) setLive('Not quite — try again.');
     if (!options || options.keepWrong !== true) {
       setTimeout(function () {
         word.cells.forEach(function (pos) {
-          const cell = getCellState(pos);
+          const cell = getCellState(pos, board);
           if (cell && cell.wrong) {
             cell.wrong = false;
-            updateCell(pos);
+            updateCell(pos, board);
           }
         });
       }, 750);
@@ -860,7 +982,7 @@
     setLive('Hint used.');
     checkWord(target.word, { silent: true });
     updateHighlights();
-    focusCell(state.selected);
+    focusCell(state.activeBoard, state.selected);
   }
 
   function revealWord() {
@@ -887,67 +1009,80 @@
     updateStats();
     updateHighlights();
     setLive('Word revealed.');
-    focusCell(state.selected);
+    focusCell(state.activeBoard, state.selected);
 
-    if (state.completedWords.size === state.puzzle.words.length) {
-      setTimeout(finishLevel, 400);
-    }
+    maybeFinishLevel();
   }
 
   function checkAll() {
     if (state.view !== 'play' || state.completeOpen) return;
     let wrongLetters = 0;
-    state.puzzle.words.forEach(function (word) {
-      if (state.completedWords.has(word.id)) return;
-      checkWord(word, { silent: true, keepWrong: true });
-    });
-    state.puzzle.words.forEach(function (word) {
-      if (state.completedWords.has(word.id)) return;
-      word.cells.forEach(function (pos) {
-        const cell = getCellState(pos);
-        if (!cell || cell.correct || cell.revealed || !cell.userLetter) return;
-        if (cell.userLetter !== cell.letter) {
-          cell.wrong = true;
-          wrongLetters++;
-          updateCell(pos);
-        }
+    state.boards.forEach(function (board) {
+      board.puzzle.words.forEach(function (word) {
+        if (board.completedWords.has(word.id)) return;
+        checkWord(word, { silent: true, keepWrong: true }, board);
+      });
+      board.puzzle.words.forEach(function (word) {
+        if (board.completedWords.has(word.id)) return;
+        word.cells.forEach(function (pos) {
+          const cell = getCellState(pos, board);
+          if (!cell || cell.correct || cell.revealed || !cell.userLetter) return;
+          if (cell.userLetter !== cell.letter) {
+            cell.wrong = true;
+            wrongLetters++;
+            updateCell(pos, board);
+          }
+        });
       });
     });
     updateStats();
-    focusCell(state.selected);
+    updateHighlights();
+    focusCell(state.activeBoard, state.selected);
     if (wrongLetters > 0) setLive('Checked: wrong letters are highlighted.');
     else setLive('Checked: no wrong letters so far.');
     setTimeout(function () {
-      if (!state.puzzle) return;
-      state.puzzle.words.forEach(function (word) {
-        word.cells.forEach(function (pos) {
-          const cell = getCellState(pos);
-          if (cell && cell.wrong) {
-            cell.wrong = false;
-            updateCell(pos);
-          }
+      state.boards.forEach(function (board) {
+        board.puzzle.words.forEach(function (word) {
+          word.cells.forEach(function (pos) {
+            const cell = getCellState(pos, board);
+            if (cell && cell.wrong) {
+              cell.wrong = false;
+              updateCell(pos, board);
+            }
+          });
         });
       });
     }, 1400);
   }
 
   function restartLevel() {
-    if (!state.puzzle) return;
+    if (!state.boards.length) return;
     closeModal();
-    state.cells = buildCells(state.puzzle);
-    state.completedWords = new Set();
-    state.wrongWords = new Set();
+    state.boards.forEach(function (board) {
+      board.cells = buildCells(board.puzzle);
+      board.completedWords = new Set();
+      board.wrongWords = new Set();
+      const first = board.puzzle.words[0];
+      board.direction = first.direction;
+      board.activeWordId = first.id;
+      board.selected = { r: first.cells[0].r, c: first.cells[0].c };
+    });
+    activateBoard(0);
     state.score = 0;
     state.mistakes = 0;
     state.hints = 0;
     state.elapsed = 0;
     state.completeOpen = false;
-    const first = state.puzzle.words[0];
-    state.direction = first.direction;
-    state.activeWordId = first.id;
-    state.selected = { r: first.cells[0].r, c: first.cells[0].c };
     renderPlay();
     startTimer();
+  }
+
+  function maybeFinishLevel() {
+    if (!state.boards.length) return;
+    const complete = state.boards.every(function (board) {
+      return board.completedWords.size === board.puzzle.words.length;
+    });
+    if (complete) setTimeout(finishLevel, 500);
   }
 
   function finishLevel() {
@@ -1055,10 +1190,10 @@
         renderLevels(state.themeId);
         break;
       case 'cell':
-        selectCell(Number(target.dataset.r), Number(target.dataset.c));
+        selectCell(Number(target.dataset.r), Number(target.dataset.c), null, Number(target.dataset.board));
         break;
       case 'clue':
-        selectWord(target.dataset.word);
+        selectWord(target.dataset.word, Number(target.dataset.board));
         break;
       case 'key':
         handleOnScreenKey(target.dataset.key);

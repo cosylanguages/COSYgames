@@ -1109,3 +1109,74 @@ body.game-standalone.cosy-game-theme .cg-footer-copy {
 body.game-standalone.cosy-game-theme .cg-footer-link {
   color: var(--cosy-brand-deep, #067a77);
 }
+
+/* Multi-grid play layout: two mini-crosswords on one page. */
+body.game-standalone.cosy-game-theme .tc-play-layout-multi {
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  align-items: start;
+}
+
+body.game-standalone.cosy-game-theme .tc-board-panel {
+  background: transparent;
+  border: 1.5px solid var(--tc-line);
+  border-radius: 22px;
+  padding: 0.9rem;
+  min-width: 0;
+}
+
+body.game-standalone.cosy-game-theme .tc-board-panel.is-active {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 1px var(--teal);
+}
+
+body.game-standalone.cosy-game-theme .tc-board-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.6rem;
+}
+
+body.game-standalone.cosy-game-theme .tc-board-panel-head h3 {
+  margin: 0;
+  font-family: var(--font-serif, serif);
+  font-size: 1rem;
+}
+
+body.game-standalone.cosy-game-theme .tc-board-panel-head span {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--ink-muted);
+}
+
+body.game-standalone.cosy-game-theme .tc-board-panel .tc-board-card {
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+}
+
+body.game-standalone.cosy-game-theme .tc-board-panel .tc-grid {
+  width: 100%;
+}
+
+body.game-standalone.cosy-game-theme .tc-clues-compact {
+  margin-top: 0.7rem;
+  gap: 0.6rem;
+}
+
+body.game-standalone.cosy-game-theme .tc-clues-compact .tc-clue-col {
+  padding: 0.65rem;
+  border-radius: 14px;
+}
+
+body.game-standalone.cosy-game-theme .tc-clues-compact .tc-clue-list {
+  max-height: 230px;
+  overflow: auto;
+  padding-right: 0.2rem;
+}
+
+@media (max-width: 980px) {
+  body.game-standalone.cosy-game-theme .tc-play-layout-multi {
+    grid-template-columns: 1fr;
+  }
+}
