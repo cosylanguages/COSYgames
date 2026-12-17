@@ -1,6 +1,6 @@
 /**
  * theme-crossword/game.js
- * One themed crossword level at a time, with six CEFR levels per theme.
+ * One themed crossword level at a time, with CEFR levels per theme.
  * The pure grid builder lives in crossword-engine.js; this file owns the UI.
  */
 (function () {
@@ -225,6 +225,9 @@
     state.view = 'themes';
     stopTimer();
     const totalLevels = THEMES.reduce((sum, theme) => sum + theme.levels.length, 0);
+    const totalCrosswords = THEMES.reduce(function (sum, theme) {
+      return sum + theme.levels.length * (theme.singleBoard ? 1 : 2);
+    }, 0);
     const completedLevels = THEMES.reduce((sum, theme) => sum + themeCompletedCount(theme.id), 0);
 
     root.innerHTML = `
@@ -233,7 +236,7 @@
           <div class="tc-hero-row">
             <div>
               <h2>Theme Crossword</h2>
-              <p>One themed level at a time. Pick a theme, then work through its six levels from starter to proficiency. Each level has twenty words across two mini-crosswords. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
+              <p>One themed level at a time. Pick a theme, then work through its CEFR levels from starter to proficiency. Each level has twenty words, arranged as one or two mini-crosswords. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
             </div>
             <div class="tc-hero-actions">
               <button class="tc-btn tc-btn-ghost-light tc-btn-small" type="button" data-action="reset-progress">Reset progress</button>
@@ -250,7 +253,7 @@
         <section>
           <div class="tc-section-head">
             <h3>Choose a theme</h3>
-            <p>${THEMES.length} themes · ${totalLevels} crosswords</p>
+            <p>${THEMES.length} themes · ${totalCrosswords} crosswords</p>
           </div>
           <div class="tc-theme-grid">
             ${THEMES.map(themeCardHtml).join('')}
@@ -395,11 +398,15 @@
     if (!level) return;
 
     const custom = BOARD_SPLITS[themeId] && BOARD_SPLITS[themeId][levelIndex];
-    const chunks = custom
-      ? custom.map(function (indices) {
-        return indices.map(function (wordIndex) { return level.words[wordIndex]; });
-      })
-      : [level.words.slice(0, 10), level.words.slice(10, 20)];
+    const chunks = theme.singleBoard
+      ? [level.words]
+      : custom
+        ? custom.map(function (indices) {
+          return indices.map(function (wordIndex) { return level.words[wordIndex]; });
+        })
+        : [level.words.slice(0, 10), level.words.slice(10, 20)].filter(function (chunk) {
+          return chunk.length;
+        });
     const puzzles = chunks.map(function (chunk, index) {
       return prepareBoardPuzzle(chunk, index);
     });

@@ -5,19 +5,20 @@ const assert = require('node:assert/strict');
 const themes = require('../theme-crossword/data/themes.js');
 const engine = require('../theme-crossword/crossword-engine.js');
 
-test('theme crossword data is valid and every theme has six CEFR levels', () => {
+test('theme crossword data is valid and every theme has its CEFR levels', () => {
   assert.deepEqual(engine.validateThemes(themes), []);
-  assert.equal(themes.length, 20);
+  assert.equal(themes.length, 21);
 
   const themeIds = new Set();
   for (const theme of themes) {
     assert.ok(!themeIds.has(theme.id), `duplicate theme id: ${theme.id}`);
     themeIds.add(theme.id);
-    assert.deepEqual(theme.levels.map((level) => level.cefr), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
-    assert.deepEqual(
-      theme.levels.map((level) => level.name),
-      ['Starter', 'Elementary', 'Intermediate', 'Upper Intermediate', 'Advanced', 'Proficiency']
-    );
+    const expectedCefr = theme.singleBoard ? ['A1', 'A2'] : ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    const expectedNames = theme.singleBoard
+      ? ['Starter', 'Elementary']
+      : ['Starter', 'Elementary', 'Intermediate', 'Upper Intermediate', 'Advanced', 'Proficiency'];
+    assert.deepEqual(theme.levels.map((level) => level.cefr), expectedCefr);
+    assert.deepEqual(theme.levels.map((level) => level.name), expectedNames);
 
     for (const level of theme.levels) {
       assert.equal(

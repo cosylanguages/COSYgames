@@ -1,6 +1,6 @@
 # Theme Crossword
 
-One themed crossword level at a time. Pick a theme — jobs, furniture, hobbies, emotions, food, animals, travel, weather, clothes, body and health, school and education, technology, city and places, nature and environment, sports and fitness, shopping and money, family and relationships, music and arts, science and discovery, or law and society — then solve its six levels from starter to proficiency.
+One themed crossword level at a time. Pick a theme — jobs, furniture, hobbies, emotions, food, animals, travel, weather, months, seasons and weather, clothes, body and health, school and education, technology, city and places, nature and environment, sports and fitness, shopping and money, family and relationships, music and arts, science and discovery, or law and society — then solve its CEFR levels from starter to proficiency.
 
 <!-- cosy:manifest:start -->
 **At a glance**
@@ -31,7 +31,7 @@ See [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) for the isolation contract
 
 ## How it works
 
-Each theme owns six levels. A level has twenty words split across two mini-crosswords shown together on one page, so the same level can produce a fresh set of layouts on replay while keeping the same vocabulary and clues. Each mini-grid is generated separately, with every word connected to the rest of that grid. Layouts are scored for compactness and a near-square shape, and empty cells keep a faint grid line so each mini-grid reads as a full crossword. `data/board-splits.js` holds a few A1 groupings that keep very short words easy to interlock.
+Most themes own six levels; Months, Seasons & Weather has two (A1 and A2). Most levels have twenty words split across two mini-crosswords shown together on one page, while Months, Seasons & Weather uses one larger crossword per level. The same level can produce a fresh set of layouts on replay while keeping the same vocabulary and clues. Each mini-grid is generated separately, with every word connected to the rest of that grid. Layouts are scored for compactness and a near-square shape, and blocked cells are left blank so the crossword shape stays clear. `data/board-splits.js` holds a few A1 groupings that keep very short words easy to interlock.
 
 - **Level 1 — Starter (A1):** short everyday words.
 - **Level 2 — Elementary (A2):** longer words and more specific clues.

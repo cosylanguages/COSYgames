@@ -3403,6 +3403,69 @@
           ]
         }
       ]
+    },
+    {
+      id: 'months-weather',
+      name: 'Months, Seasons & Weather',
+      icon: '📅',
+      description: 'Months, seasons, and everyday weather.',
+      singleBoard: true,
+      levels: [
+        {
+          level: 1,
+          name: 'Starter',
+          cefr: 'A1',
+          words: [
+            { word: 'JANUARY', clue: 'The first month of the year.' },
+            { word: 'FEBRUARY', clue: 'The second month, often with cold weather.' },
+            { word: 'MARCH', clue: 'The third month, when spring begins.' },
+            { word: 'APRIL', clue: 'The fourth month, known for rain showers.' },
+            { word: 'MAY', clue: 'The fifth month, with flowers and warmer days.' },
+            { word: 'JUNE', clue: 'The sixth month, when summer starts.' },
+            { word: 'JULY', clue: 'The seventh month, often hot and sunny.' },
+            { word: 'AUGUST', clue: 'The eighth month, the last full month of summer.' },
+            { word: 'SEPTEMBER', clue: 'The ninth month, when autumn begins.' },
+            { word: 'OCTOBER', clue: 'The tenth month, with autumn leaves.' },
+            { word: 'NOVEMBER', clue: 'The eleventh month, often cold and grey.' },
+            { word: 'DECEMBER', clue: 'The twelfth month, with winter and holidays.' },
+            { word: 'SPRING', clue: 'The season after winter, when plants grow.' },
+            { word: 'SUMMER', clue: 'The warmest season of the year.' },
+            { word: 'AUTUMN', clue: 'The season after summer, when leaves fall.' },
+            { word: 'WINTER', clue: 'The coldest season of the year.' },
+            { word: 'SUN', clue: 'The bright star that gives light and heat.' },
+            { word: 'RAIN', clue: 'Water falling from clouds.' },
+            { word: 'SNOW', clue: 'Soft white flakes falling in cold weather.' },
+            { word: 'WIND', clue: 'Air moving outside.' },
+          ]
+        },
+        {
+          level: 2,
+          name: 'Elementary',
+          cefr: 'A2',
+          words: [
+            { word: 'FORECAST', clue: 'A prediction about future weather.' },
+            { word: 'TEMPERATURE', clue: 'How hot or cold the air is.' },
+            { word: 'CLOUDY', clue: 'Covered with clouds.' },
+            { word: 'SUNNY', clue: 'Bright with a lot of sunshine.' },
+            { word: 'RAINY', clue: 'With a lot of rain.' },
+            { word: 'WINDY', clue: 'With a lot of moving air.' },
+            { word: 'STORM', clue: 'Bad weather with strong wind and rain.' },
+            { word: 'SHOWER', clue: 'A short period of light rain.' },
+            { word: 'BREEZE', clue: 'A gentle wind.' },
+            { word: 'FROST', clue: 'White ice on cold mornings.' },
+            { word: 'FOG', clue: 'Thick cloud near the ground.' },
+            { word: 'ICE', clue: 'Frozen water.' },
+            { word: 'HEAT', clue: 'The quality of being hot.' },
+            { word: 'COLD', clue: 'Having a low temperature.' },
+            { word: 'WARM', clue: 'Pleasantly hot.' },
+            { word: 'COOL', clue: 'Slightly cold.' },
+            { word: 'DRY', clue: 'Not wet; having no water.' },
+            { word: 'WET', clue: 'Covered with water.' },
+            { word: 'SEASON', clue: 'One of the four main parts of the year.' },
+            { word: 'MONTH', clue: 'One of the twelve parts of a year.' },
+          ]
+        }
+      ]
     }
   ];
 
