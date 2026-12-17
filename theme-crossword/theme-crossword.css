@@ -1073,14 +1073,17 @@ body.game-standalone.cosy-game-theme .tc-grid {
 }
 
 body.game-standalone.cosy-game-theme .tc-cell {
-  border: 1px solid var(--tc-line);
-  border-radius: 0;
+  border: 1px solid var(--tc-line-strong);
+  border-radius: 3px;
+  background: var(--tc-paper-soft);
+  background: color-mix(in srgb, var(--tc-paper-soft) 92%, var(--teal, #067a77));
 }
 
 body.game-standalone.cosy-game-theme .tc-cell.black {
   background: transparent;
-  border-color: var(--tc-line);
-  opacity: 0.55;
+  border-color: transparent;
+  opacity: 1;
+  cursor: default;
 }
 
 body.game-standalone.cosy-game-theme .tc-active-clue {
