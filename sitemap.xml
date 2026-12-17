@@ -81,6 +81,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://cosylanguages.github.io/COSYgames/theme-crossword/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://cosylanguages.github.io/COSYgames/this-or-that/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

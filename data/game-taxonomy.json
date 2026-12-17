@@ -2461,6 +2461,70 @@
       }
     },
     {
+      "id": "theme-crossword",
+      "name": "Theme Crossword",
+      "levels": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "levelAvailability": "content-tagged",
+      "categories": [
+        "everyday-life",
+        "nature-world",
+        "places-travel",
+        "hobbies-entertainment",
+        "people-feelings",
+        "work-future"
+      ],
+      "subcategories": [
+        "Jobs",
+        "Furniture",
+        "Hobbies",
+        "Emotions",
+        "Food",
+        "Animals",
+        "Travel",
+        "Weather"
+      ],
+      "modes": [
+        "solo"
+      ],
+      "formats": [
+        "online",
+        "in-person"
+      ],
+      "audienceNotes": "Each theme has three crosswords labelled Starter (A1), Elementary (A2), and Intermediate (B1). Word lists and clues are English only; preview the vocabulary for the intended age group before use.",
+      "modeNotes": "The setup starts a single crossword without a player-count selector. The taxonomy records solo as the direct mode; collaborative solving may be facilitated by a teacher but is not an explicitly configured game mode.",
+      "subcategoryMappings": {
+        "Jobs": [
+          "Jobs & professions"
+        ],
+        "Furniture": [
+          "Home & household"
+        ],
+        "Hobbies": [
+          "Free-time activities"
+        ],
+        "Emotions": [
+          "Feelings & emotions"
+        ],
+        "Food": [
+          "Food & drinks"
+        ],
+        "Animals": [
+          "Animals & pets"
+        ],
+        "Travel": [
+          "Transport",
+          "Holidays"
+        ],
+        "Weather": [
+          "Weather & seasons"
+        ]
+      }
+    },
+    {
       "id": "lucky-numbers",
       "name": "Lucky Numbers",
       "levels": [],

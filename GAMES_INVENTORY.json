@@ -374,5 +374,15 @@
     "externalDeps": [
       "i18n/games/loanwords.js"
     ]
+  },
+  {
+    "game": "theme-crossword",
+    "languages": [
+      "en"
+    ],
+    "dataFiles": [
+      "theme-crossword/data/themes.js"
+    ],
+    "externalDeps": []
   }
 ]

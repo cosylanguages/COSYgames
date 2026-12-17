@@ -448,6 +448,30 @@
     ]
   },
   {
+    "id": "theme-crossword",
+    "folder_path": "theme-crossword/",
+    "display_name": "Theme Crossword",
+    "icon": "🧩",
+    "description_key": "desc_theme_crossword",
+    "category": "Vocab & Puzzles",
+    "cefr_levels": [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "learning_languages": [
+      "en"
+    ],
+    "skill_focus": "vocabulary",
+    "mode": [
+      "solo"
+    ],
+    "aliases": [
+      "themed-crossword",
+      "crossword-themes"
+    ]
+  },
+  {
     "id": "lucky-numbers",
     "folder_path": "lucky-numbers/",
     "display_name": "Lucky Numbers",
