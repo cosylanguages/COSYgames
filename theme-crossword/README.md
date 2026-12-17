@@ -1,6 +1,6 @@
 # Theme Crossword
 
-One themed crossword level at a time. Pick a theme — jobs, furniture, hobbies, emotions, food, animals, travel, weather, clothes, body and health, school and education, technology, city and places, nature and environment, or sports and fitness — then solve its six levels from starter to proficiency.
+One themed crossword level at a time. Pick a theme — jobs, furniture, hobbies, emotions, food, animals, travel, weather, clothes, body and health, school and education, technology, city and places, nature and environment, sports and fitness, shopping and money, family and relationships, music and arts, science and discovery, or law and society — then solve its six levels from starter to proficiency.
 
 <!-- cosy:manifest:start -->
 **At a glance**

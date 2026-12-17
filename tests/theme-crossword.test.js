@@ -7,7 +7,7 @@ const engine = require('../theme-crossword/crossword-engine.js');
 
 test('theme crossword data is valid and every theme has six CEFR levels', () => {
   assert.deepEqual(engine.validateThemes(themes), []);
-  assert.equal(themes.length, 15);
+  assert.equal(themes.length, 20);
 
   const themeIds = new Set();
   for (const theme of themes) {
