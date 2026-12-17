@@ -463,7 +463,11 @@
       "C2"
     ],
     "learning_languages": [
-      "en"
+      "en",
+      "fr",
+      "it",
+      "ru",
+      "el"
     ],
     "skill_focus": "vocabulary",
     "mode": [

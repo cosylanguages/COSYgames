@@ -378,11 +378,19 @@
   {
     "game": "theme-crossword",
     "languages": [
-      "en"
+      "en",
+      "fr",
+      "it",
+      "ru",
+      "el"
     ],
     "dataFiles": [
-      "theme-crossword/data/themes.js"
+      "theme-crossword/data/themes.js",
+      "theme-crossword/data/languages.js",
+      "theme-crossword/language-data.js"
     ],
-    "externalDeps": []
+    "externalDeps": [
+      "COSYdata vocabulary API"
+    ]
   }
 ]

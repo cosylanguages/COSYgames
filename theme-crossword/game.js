@@ -9,12 +9,16 @@
   const GAME_ID = 'theme-crossword';
   const STORAGE_KEY = 'cosy_theme_crossword_progress_v1';
   const LAYOUT_KEY = 'cosy_theme_crossword_layout_v1';
+  const LANGUAGE_KEY = 'cosy_theme_crossword_language_v1';
   const THEMES = Array.isArray(window.THEME_CROSSWORD_THEMES) ? window.THEME_CROSSWORD_THEMES : [];
   const Engine = window.COSYCrosswordEngine;
   const BOARD_SPLITS = window.COSY_CROSSWORD_BOARD_SPLITS || {};
-  const LANG_LABEL = typeof window.cosyLanguageLabels === 'function'
-    ? window.cosyLanguageLabels(["en"])[0]
-    : 'English';
+  const LANGUAGE_LABELS = typeof window.cosyLanguageLabels === 'function'
+    ? window.cosyLanguageLabels(["en", "fr", "it", "ru", "el"])
+    : [];
+  const LANGUAGES = Array.isArray(window.THEME_CROSSWORD_LANGUAGES) && window.THEME_CROSSWORD_LANGUAGES.length
+    ? window.THEME_CROSSWORD_LANGUAGES
+    : [{ code: 'en', name: 'English', native: 'English', flag: '🇬🇧', source: 'authored' }];
 
   const state = {
     view: 'themes',
@@ -36,7 +40,9 @@
     startedAt: 0,
     timerId: null,
     completeOpen: false,
-    layoutMode: 'merged'
+    layoutMode: 'merged',
+    practiceLang: 'en',
+    languageFallback: false
   };
 
   let root = null;
@@ -58,6 +64,56 @@
 
   function getTheme(themeId) {
     return THEMES.find((theme) => theme.id === themeId) || null;
+  }
+
+  function practiceLanguage() {
+    return LANGUAGES.find((lang) => lang.code === state.practiceLang) || LANGUAGES[0];
+  }
+
+  function languageLabel() {
+    return practiceLanguage().native || practiceLanguage().name || 'English';
+  }
+
+  function themeName(theme) {
+    const lang = practiceLanguage();
+    const translated = lang.themeI18n && lang.themeI18n[theme.id];
+    return translated && translated[0] ? translated[0] : theme.name;
+  }
+
+  function themeDescription(theme) {
+    const lang = practiceLanguage();
+    const translated = lang.themeI18n && lang.themeI18n[theme.id];
+    return translated && translated[1] ? translated[1] : theme.description;
+  }
+
+  function loadPracticeLang() {
+    try {
+      const saved = localStorage.getItem(LANGUAGE_KEY);
+      if (LANGUAGES.some(function (lang) { return lang.code === saved; })) return saved;
+    } catch (error) {
+      /* storage is optional */
+    }
+    return 'en';
+  }
+
+  function savePracticeLang() {
+    try {
+      localStorage.setItem(LANGUAGE_KEY, state.practiceLang);
+    } catch (error) {
+      /* storage is optional */
+    }
+  }
+
+  function languagePickerHtml() {
+    return `
+      <label class="tc-practice-lang">
+        <span>Practice language</span>
+        <select id="tc-practice-lang" aria-label="Practice language">
+          ${LANGUAGES.map(function (lang) {
+            return `<option value="${escapeHtml(lang.code)}" ${lang.code === state.practiceLang ? 'selected' : ''}>${escapeHtml(lang.flag + ' ' + lang.native)}</option>`;
+          }).join('')}
+        </select>
+      </label>`;
   }
 
   function getLevel() {
@@ -156,7 +212,9 @@
     const progress = loadProgress();
     const theme = progress[themeId];
     if (!theme || !theme.levels) return null;
-    return theme.levels[String(levelIndex)] || null;
+    const result = theme.levels[state.practiceLang + ':' + levelIndex];
+    if (result) return result;
+    return state.practiceLang === 'en' ? theme.levels[String(levelIndex)] || null : null;
   }
 
   function themeCompletedCount(themeId) {
@@ -193,8 +251,9 @@
     const progress = loadProgress();
     if (!progress[themeId]) progress[themeId] = { levels: {} };
     if (!progress[themeId].levels) progress[themeId].levels = {};
-    const key = String(levelIndex);
-    const previous = progress[themeId].levels[key] || {};
+    const key = state.practiceLang + ':' + levelIndex;
+    const legacy = state.practiceLang === 'en' ? progress[themeId].levels[String(levelIndex)] : null;
+    const previous = progress[themeId].levels[key] || legacy || {};
     progress[themeId].levels[key] = {
       completed: true,
       bestScore: Math.max(Number(previous.bestScore) || 0, score),
@@ -258,9 +317,10 @@
           <div class="tc-hero-row">
             <div>
               <h2>Theme Crossword</h2>
-              <p>One themed level at a time. Pick a theme, then work through its CEFR levels from starter to proficiency. Each level has twenty or more words in one themed crossword, with an optional two-grid split. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
+              <p>One themed level at a time. Pick a theme, then work through its CEFR levels from starter to proficiency. Each level has twenty or more words in one themed crossword, with an optional two-grid split. ${escapeHtml(languageLabel())} vocabulary practice.</p>
             </div>
             <div class="tc-hero-actions">
+              ${languagePickerHtml()}
               <button class="tc-btn tc-btn-ghost-light tc-btn-small" type="button" data-action="reset-progress">Reset progress</button>
             </div>
           </div>
@@ -298,9 +358,9 @@
       <button class="tc-theme-card" type="button" data-action="open-theme" data-theme="${escapeHtml(theme.id)}" style="${themeStyle(theme)}">
         <div class="tc-theme-top">
           <div class="tc-theme-icon" aria-hidden="true">${escapeHtml(theme.icon)}</div>
-          <div class="tc-theme-name">${escapeHtml(theme.name)}</div>
+          <div class="tc-theme-name">${escapeHtml(themeName(theme))}</div>
         </div>
-        <div class="tc-theme-desc">${escapeHtml(theme.description)}</div>
+        <div class="tc-theme-desc">${escapeHtml(themeDescription(theme))}</div>
         <div class="tc-theme-foot">
           <div class="tc-progress-track"><div class="tc-progress-fill" style="width:${percent}%;"></div></div>
           <span class="tc-progress-text">${done}/${total}</span>
@@ -324,11 +384,14 @@
           <div class="tc-level-title">
             <div class="tc-theme-icon" aria-hidden="true">${escapeHtml(theme.icon)}</div>
             <div>
-              <h2>${escapeHtml(theme.name)}</h2>
-              <p>${escapeHtml(theme.description)}</p>
+              <h2>${escapeHtml(themeName(theme))}</h2>
+              <p>${escapeHtml(themeDescription(theme))}</p>
             </div>
           </div>
-          <button class="tc-btn" type="button" data-action="back-themes">← All themes</button>
+          <div class="tc-level-head-actions">
+            ${languagePickerHtml()}
+            <button class="tc-btn" type="button" data-action="back-themes">← All themes</button>
+          </div>
         </div>
 
         <div class="tc-section-head" style="${themeStyle(theme)}">
@@ -424,33 +487,65 @@
     return puzzle;
   }
 
-  function startLevel(themeId, levelIndex) {
+  function chunksFor(theme, level, words) {
+    if (usesSingleBoard(theme)) return [words];
+    const custom = state.practiceLang === 'en' && BOARD_SPLITS[theme.id] && BOARD_SPLITS[theme.id][theme.levels.indexOf(level)];
+    if (custom) {
+      return custom.map(function (indices) {
+        return indices.map(function (wordIndex) { return words[wordIndex]; }).filter(Boolean);
+      }).filter(function (chunk) { return chunk.length; });
+    }
+    const splitAt = Math.ceil(words.length / 2);
+    return [words.slice(0, splitAt), words.slice(splitAt)].filter(function (chunk) {
+      return chunk.length;
+    });
+  }
+
+  async function wordsForLevel(theme, level) {
+    state.languageFallback = false;
+    if (state.practiceLang === 'en' || !window.ThemeCrosswordLanguageData) return level.words;
+    const loaded = await window.ThemeCrosswordLanguageData.loadThemeWords(state.practiceLang, level.cefr, theme.id);
+    if (loaded && loaded.words && loaded.words.length >= 20) return loaded.words;
+    state.languageFallback = true;
+    return level.words;
+  }
+
+  async function startLevel(themeId, levelIndex) {
     const theme = getTheme(themeId);
     if (!theme) return;
     const level = theme.levels[levelIndex];
     if (!level) return;
 
-    const custom = BOARD_SPLITS[themeId] && BOARD_SPLITS[themeId][levelIndex];
-    const chunks = usesSingleBoard(theme)
-      ? [level.words]
-      : custom
-        ? custom.map(function (indices) {
-          return indices.map(function (wordIndex) { return level.words[wordIndex]; });
-        })
-        : [level.words.slice(0, 10), level.words.slice(10, 20)].filter(function (chunk) {
-          return chunk.length;
-        });
-    const puzzles = chunks.map(function (chunk, index) {
+    stopTimer();
+    state.view = 'loading';
+    state.themeId = themeId;
+    state.levelIndex = levelIndex;
+    root.innerHTML = `
+      <div class="tc-shell">
+        <div class="tc-empty">
+          <strong>Building ${escapeHtml(themeName(theme))}…</strong>
+          <p>Loading ${escapeHtml(languageLabel())} words for ${escapeHtml(level.name)}.</p>
+        </div>
+      </div>`;
+
+    const words = await wordsForLevel(theme, level);
+    let chunks = chunksFor(theme, level, words);
+    let puzzles = chunks.map(function (chunk, index) {
       return prepareBoardPuzzle(chunk, index);
     });
+    if (puzzles.some(function (puzzle) { return !puzzle; }) && state.practiceLang !== 'en') {
+      state.languageFallback = true;
+      chunks = chunksFor(theme, level, level.words);
+      puzzles = chunks.map(function (chunk, index) {
+        return prepareBoardPuzzle(chunk, index);
+      });
+    }
     if (puzzles.some(function (puzzle) { return !puzzle; })) {
       renderFatal('This puzzle could not be built. Please try another level.');
       return;
     }
 
     state.view = 'play';
-    state.themeId = themeId;
-    state.levelIndex = levelIndex;
     state.boards = puzzles.map(function (puzzle, index) { return buildBoard(puzzle, index); });
     activateBoard(0);
     state.score = 0;
@@ -510,8 +605,8 @@
           <div class="tc-play-title">
             <div class="tc-theme-icon" aria-hidden="true">${escapeHtml(theme.icon)}</div>
             <div>
-              <h2>${escapeHtml(theme.name)}</h2>
-              <p>${escapeHtml(level.name)} · CEFR ${escapeHtml(level.cefr)} · Level ${level.level}</p>
+              <h2>${escapeHtml(themeName(theme))}</h2>
+              <p>${escapeHtml(level.name)} · CEFR ${escapeHtml(level.cefr)} · Level ${level.level} · ${escapeHtml(languageLabel())}</p>
             </div>
           </div>
           <div class="tc-play-tools">
@@ -531,6 +626,7 @@
         </div>
 
         <div class="tc-active-clue" id="tc-active-clue">${active ? `<strong>${state.boards.length === 1 ? '' : String.fromCharCode(65 + state.activeBoard)}${active.number} ${active.direction.toUpperCase()}:</strong> ${escapeHtml(active.clue)}` : 'Select a clue to begin.'}</div>
+        ${state.languageFallback ? '<div class="tc-lang-note">Target-language words are unavailable right now, so this level is showing the English list.</div>' : ''}
 
         <div class="tc-play-layout ${state.boards.length === 1 ? 'tc-play-layout-single' : 'tc-play-layout-multi'}" style="${themeStyle(theme)}">
           ${state.boards.map(boardPanelHtml).join('')}
@@ -594,20 +690,37 @@
       </button>`;
   }
 
+  function keyboardRows() {
+    if (state.practiceLang === 'en') {
+      return [
+        ['Q', 'W', 'E', 'R', 'T', 'Y', 'U', 'I', 'O', 'P'],
+        ['A', 'S', 'D', 'F', 'G', 'H', 'J', 'K', 'L'],
+        ['Z', 'X', 'C', 'V', 'B', 'N', 'M', 'BACKSPACE']
+      ];
+    }
+    const letters = new Set();
+    state.boards.forEach(function (board) {
+      board.puzzle.words.forEach(function (word) {
+        Array.from(word.word).forEach(function (letter) { letters.add(letter); });
+      });
+    });
+    const keys = Array.from(letters).sort(function (a, b) { return a.localeCompare(b); });
+    const rows = [];
+    for (let i = 0; i < keys.length; i += 10) rows.push(keys.slice(i, i + 10));
+    if (rows.length) rows[rows.length - 1].push('BACKSPACE');
+    return rows;
+  }
+
   function keyboardHtml() {
-    const rows = [
-      ['Q', 'W', 'E', 'R', 'T', 'Y', 'U', 'I', 'O', 'P'],
-      ['A', 'S', 'D', 'F', 'G', 'H', 'J', 'K', 'L'],
-      ['Z', 'X', 'C', 'V', 'B', 'N', 'M', 'BACKSPACE']
-    ];
+    const rows = keyboardRows();
     return `
-      <div class="tc-keyboard" aria-label="On-screen keyboard">
+      <div class="tc-keyboard ${state.practiceLang === 'en' ? '' : 'tc-keyboard-target'}" aria-label="On-screen keyboard">
         ${rows.map(function (row) {
           return `<div class="tc-keyboard-row">${row.map(function (key) {
             if (key === 'BACKSPACE') {
               return '<button class="tc-key wide" type="button" data-action="key" data-key="BACKSPACE" aria-label="Delete letter">⌫ Delete</button>';
             }
-            return `<button class="tc-key" type="button" data-action="key" data-key="${key}" aria-label="Letter ${key}">${key}</button>`;
+            return `<button class="tc-key" type="button" data-action="key" data-key="${escapeHtml(key)}" aria-label="Letter ${escapeHtml(key)}">${escapeHtml(key)}</button>`;
           }).join('')}</div>`;
         }).join('')}
       </div>`;
@@ -1135,7 +1248,7 @@
     const bonus = Math.max(0, 100 + 50 * state.levelIndex - 5 * state.hints - 10 * state.mistakes);
     state.score += bonus;
     saveLevelResult(state.themeId, state.levelIndex, state.score, state.elapsed);
-    if (window.COSYScores) COSYScores.save(GAME_ID, 'en', level.cefr, state.score);
+    if (window.COSYScores) COSYScores.save(GAME_ID, state.practiceLang, level.cefr, state.score);
     updateStats();
     updateSharedScore();
 
@@ -1206,7 +1319,17 @@
 
   function handleOnScreenKey(key) {
     if (key === 'BACKSPACE') deleteLetter();
-    else if (/^[A-Z]$/.test(key)) typeLetter(key);
+    else if (/^\p{L}$/u.test(key)) typeLetter(key);
+  }
+
+  function onChange(event) {
+    if (!event.target || event.target.id !== 'tc-practice-lang') return;
+    const next = event.target.value;
+    if (!LANGUAGES.some(function (lang) { return lang.code === next; })) return;
+    state.practiceLang = next;
+    savePracticeLang();
+    if (state.view === 'levels') renderLevels(state.themeId);
+    else renderThemes();
   }
 
   function onClick(event) {
@@ -1292,7 +1415,7 @@
     const isGridCell = !!(target && target.classList && target.classList.contains('tc-cell'));
     if (!isGridCell && (tag === 'button' || tag === 'a')) return;
 
-    if (/^[a-zA-Z]$/.test(event.key)) {
+    if (event.key.length === 1 && /\p{L}/u.test(event.key)) {
       event.preventDefault();
       typeLetter(event.key.toUpperCase());
       return;
@@ -1353,7 +1476,9 @@
     if (problems.length) console.warn('[theme-crossword] data problems:', problems);
 
     state.layoutMode = loadLayoutMode();
+    state.practiceLang = loadPracticeLang();
     root.addEventListener('click', onClick);
+    root.addEventListener('change', onChange);
     document.addEventListener('keydown', onKeyDown);
     renderThemes();
   }

@@ -131,3 +131,36 @@ test('every theme level builds a complete, connected, consistent crossword', () 
     }
   }
 });
+
+test('theme crossword offers English, French, Italian, Russian and Greek with theme metadata', () => {
+  require('../theme-crossword/data/languages.js');
+  const languages = globalThis.THEME_CROSSWORD_LANGUAGES || [];
+  assert.deepEqual(languages.map((lang) => lang.code), ['en', 'fr', 'it', 'ru', 'el']);
+
+  languages.filter((lang) => lang.code !== 'en').forEach((lang) => {
+    assert.equal(lang.source, 'cosydata', `${lang.code} should read from COSYdata`);
+    themes.forEach((theme) => {
+      assert.ok(Array.isArray(lang.themePaths[theme.id]) && lang.themePaths[theme.id].length,
+        `${lang.code}/${theme.id} needs at least one COSYdata theme path`);
+      assert.equal(lang.themeI18n[theme.id].length, 2,
+        `${lang.code}/${theme.id} needs a translated name and description`);
+    });
+  });
+});
+
+test('crossword engine accepts accented Latin, Greek and Cyrillic answers', () => {
+  const sets = [
+    ['ΣΠΙΤΙ', 'ΝΕΡΟ', 'ΨΩΜΙ', 'ΦΙΛΟΣ', 'ΠΟΛΗ', 'ΔΡΟΜΟΣ', 'ΒΙΒΛΙΟ', 'ΧΡΟΝΟΣ', 'ΚΑΡΔΙΑ', 'ΘΑΛΑΣΣΑ'],
+    ['ДОМ', 'ВОДА', 'ХЛЕБ', 'ДРУГ', 'ГОРОД', 'ДОРОГА', 'КНИГА', 'ВРЕМЯ', 'СЕРДЦЕ', 'МОРЕ'],
+    ['ÉCOLE', 'ÉLÈVE', 'FORÊT', 'HÔTEL', 'THÉÂTRE', 'CRÈME', 'DÉJÀ', 'NOËL', 'GARÇON', 'MAISON']
+  ];
+
+  sets.forEach((words) => {
+    const puzzle = engine.generate(words.map((word) => ({ word: word, clue: 'sample clue' })), {
+      rng: engine.mulberry32(7),
+      stepsPerFirst: 6000
+    });
+    assert.ok(puzzle, 'expected a puzzle for a non-ASCII word set');
+    assert.ok(puzzle.placedCount >= 8, `expected at least 8 placed words, got ${puzzle.placedCount}`);
+  });
+});

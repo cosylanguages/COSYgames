@@ -226,6 +226,41 @@ body.game-standalone.cosy-game-theme .game-header-info {
   flex-wrap: wrap;
 }
 
+.tc-practice-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.tc-practice-lang select {
+  min-height: 38px;
+  padding: 0.35rem 1.7rem 0.35rem 0.7rem;
+  border: 1px solid var(--tc-line);
+  border-radius: 999px;
+  background: var(--tc-paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: none;
+  cursor: pointer;
+}
+
+.tc-lang-note {
+  padding: 0.65rem 0.9rem;
+  border: 1px dashed color-mix(in srgb, var(--tc-theme-accent, #0abbb5) 45%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--tc-theme-accent, #0abbb5) 7%, var(--tc-paper));
+  color: var(--ink-muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
 .tc-layout-switch {
   display: inline-flex;
   gap: 2px;
@@ -1050,7 +1085,7 @@ body.game-standalone.cosy-game-theme .game-header-info {
 }
 
 @media (min-width: 760px) {
-  .tc-keyboard {
+  .tc-keyboard:not(.tc-keyboard-target) {
     display: none;
   }
 }

@@ -14,7 +14,11 @@
     "C2"
   ],
   "learningLanguages": [
-    "en"
+    "en",
+    "fr",
+    "it",
+    "ru",
+    "el"
   ],
   "modes": [
     "solo"
@@ -29,9 +33,19 @@
     {
       "path": "data/themes.js",
       "scope": "game"
+    },
+    {
+      "path": "data/languages.js",
+      "scope": "game"
+    },
+    {
+      "path": "language-data.js",
+      "scope": "game"
     }
   ],
-  "externalDependencies": [],
+  "externalDependencies": [
+    "COSYdata vocabulary API"
+  ],
   "discovery": {
     "topics": [
       "everyday-life",

@@ -8,7 +8,7 @@
   'use strict';
 
   const key = (r, c) => r + ',' + c;
-  const cleanWord = (value) => String(value || '').toUpperCase().replace(/[^A-Z]/g, '');
+  const cleanWord = (value) => String(value || '').normalize('NFC').toUpperCase().replace(/[^\p{L}\p{M}]/gu, '');
 
   function mulberry32(seed) {
     let a = seed >>> 0;
@@ -26,7 +26,7 @@
     const list = [];
     (words || []).forEach(function (item, index) {
       const word = cleanWord(item && item.word);
-      if (word.length < 3 || word.length > 14 || seen.has(word)) return;
+      if (word.length < 3 || word.length > 16 || seen.has(word)) return;
       seen.add(word);
       list.push({
         id: 'w' + index,
