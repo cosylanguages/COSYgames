@@ -8,6 +8,7 @@
 
   const GAME_ID = 'theme-crossword';
   const STORAGE_KEY = 'cosy_theme_crossword_progress_v1';
+  const LAYOUT_KEY = 'cosy_theme_crossword_layout_v1';
   const THEMES = Array.isArray(window.THEME_CROSSWORD_THEMES) ? window.THEME_CROSSWORD_THEMES : [];
   const Engine = window.COSYCrosswordEngine;
   const BOARD_SPLITS = window.COSY_CROSSWORD_BOARD_SPLITS || {};
@@ -34,7 +35,8 @@
     elapsed: 0,
     startedAt: 0,
     timerId: null,
-    completeOpen: false
+    completeOpen: false,
+    layoutMode: 'merged'
   };
 
   let root = null;
@@ -128,6 +130,26 @@
     } catch (error) {
       /* storage is optional */
     }
+  }
+
+  function loadLayoutMode() {
+    try {
+      return localStorage.getItem(LAYOUT_KEY) === 'split' ? 'split' : 'merged';
+    } catch (error) {
+      return 'merged';
+    }
+  }
+
+  function saveLayoutMode() {
+    try {
+      localStorage.setItem(LAYOUT_KEY, state.layoutMode);
+    } catch (error) {
+      /* storage is optional */
+    }
+  }
+
+  function usesSingleBoard(theme) {
+    return !!(theme && theme.singleBoard) || state.layoutMode === 'merged';
   }
 
   function levelResult(themeId, levelIndex) {
@@ -226,7 +248,7 @@
     stopTimer();
     const totalLevels = THEMES.reduce((sum, theme) => sum + theme.levels.length, 0);
     const totalCrosswords = THEMES.reduce(function (sum, theme) {
-      return sum + theme.levels.length * (theme.singleBoard ? 1 : 2);
+      return sum + theme.levels.length * (usesSingleBoard(theme) ? 1 : 2);
     }, 0);
     const completedLevels = THEMES.reduce((sum, theme) => sum + themeCompletedCount(theme.id), 0);
 
@@ -236,7 +258,7 @@
           <div class="tc-hero-row">
             <div>
               <h2>Theme Crossword</h2>
-              <p>One themed level at a time. Pick a theme, then work through its CEFR levels from starter to proficiency. Each level has twenty or more words, arranged as one or two mini-crosswords. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
+              <p>One themed level at a time. Pick a theme, then work through its CEFR levels from starter to proficiency. Each level has twenty or more words in one themed crossword, with an optional two-grid split. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
             </div>
             <div class="tc-hero-actions">
               <button class="tc-btn tc-btn-ghost-light tc-btn-small" type="button" data-action="reset-progress">Reset progress</button>
@@ -309,9 +331,16 @@
           <button class="tc-btn" type="button" data-action="back-themes">← All themes</button>
         </div>
 
-        <div class="tc-section-head">
+        <div class="tc-section-head" style="${themeStyle(theme)}">
           <h3>Choose a level</h3>
-          <p>${themeCompletedCount(theme.id)} of ${theme.levels.length} complete</p>
+          <div class="tc-level-head-actions">
+            ${theme.singleBoard ? '' : `
+            <div class="tc-layout-switch" role="group" aria-label="Crossword layout">
+              <button class="tc-layout-option ${state.layoutMode === 'merged' ? 'is-active' : ''}" type="button" data-action="layout-merged" aria-pressed="${state.layoutMode === 'merged'}">One grid</button>
+              <button class="tc-layout-option ${state.layoutMode === 'split' ? 'is-active' : ''}" type="button" data-action="layout-split" aria-pressed="${state.layoutMode === 'split'}">Two grids</button>
+            </div>`}
+            <p>${themeCompletedCount(theme.id)} of ${theme.levels.length} complete</p>
+          </div>
         </div>
 
         <div class="tc-level-grid">
@@ -402,7 +431,7 @@
     if (!level) return;
 
     const custom = BOARD_SPLITS[themeId] && BOARD_SPLITS[themeId][levelIndex];
-    const chunks = theme.singleBoard
+    const chunks = usesSingleBoard(theme)
       ? [level.words]
       : custom
         ? custom.map(function (indices) {
@@ -437,7 +466,7 @@
   function boardPanelHtml(board, index) {
     const across = board.puzzle.words.filter((word) => word.direction === 'across');
     const down = board.puzzle.words.filter((word) => word.direction === 'down');
-    const label = 'Grid ' + String.fromCharCode(65 + index);
+    const label = state.boards.length === 1 ? 'Crossword' : 'Grid ' + String.fromCharCode(65 + index);
     return `
       <section class="tc-board-panel ${index === state.activeBoard ? 'is-active' : ''}" data-board-panel="${index}">
         <div class="tc-board-panel-head">
@@ -446,7 +475,7 @@
         </div>
         <div class="tc-board-card">
           <div class="tc-grid-wrap">
-            <div class="tc-grid" id="tc-grid-${index}" style="grid-template-columns: repeat(${board.puzzle.cols}, minmax(0, 1fr));" aria-label="${label} crossword grid">
+            <div class="tc-grid" id="tc-grid-${index}" style="grid-template-columns: repeat(${board.puzzle.cols}, minmax(0, 1fr));" aria-label="${label} grid">
               ${gridHtml(board, index)}
             </div>
           </div>
@@ -501,9 +530,9 @@
           <div class="tc-stat"><span>Mistakes</span><strong id="tc-mistakes-stat">0</strong></div>
         </div>
 
-        <div class="tc-active-clue" id="tc-active-clue">${active ? `<strong>${String.fromCharCode(65 + state.activeBoard)}${active.number} ${active.direction.toUpperCase()}:</strong> ${escapeHtml(active.clue)}` : 'Select a clue to begin.'}</div>
+        <div class="tc-active-clue" id="tc-active-clue">${active ? `<strong>${state.boards.length === 1 ? '' : String.fromCharCode(65 + state.activeBoard)}${active.number} ${active.direction.toUpperCase()}:</strong> ${escapeHtml(active.clue)}` : 'Select a clue to begin.'}</div>
 
-        <div class="tc-play-layout tc-play-layout-multi" style="${themeStyle(theme)}">
+        <div class="tc-play-layout ${state.boards.length === 1 ? 'tc-play-layout-single' : 'tc-play-layout-multi'}" style="${themeStyle(theme)}">
           ${state.boards.map(boardPanelHtml).join('')}
         </div>
 
@@ -557,7 +586,7 @@
   function clueHtml(board, word) {
     const complete = board.completedWords.has(word.id);
     const active = board.activeWordId === word.id;
-    const prefix = String.fromCharCode(65 + board.index);
+    const prefix = state.boards.length === 1 ? '' : String.fromCharCode(65 + board.index);
     return `
       <button class="tc-clue ${active ? 'is-active' : ''} ${complete ? 'is-complete' : ''}" type="button" data-action="clue" data-board="${board.index}" data-word="${escapeHtml(word.id)}">
         <span class="tc-clue-num">${prefix}${word.number}.</span>
@@ -1196,6 +1225,16 @@
       case 'start-level':
         startLevel(target.dataset.theme, Number(target.dataset.level));
         break;
+      case 'layout-merged':
+        state.layoutMode = 'merged';
+        saveLayoutMode();
+        renderLevels(state.themeId);
+        break;
+      case 'layout-split':
+        state.layoutMode = 'split';
+        saveLayoutMode();
+        renderLevels(state.themeId);
+        break;
       case 'back-levels':
         closeModal();
         renderLevels(state.themeId);
@@ -1313,6 +1352,7 @@
     const problems = Engine.validateThemes(THEMES);
     if (problems.length) console.warn('[theme-crossword] data problems:', problems);
 
+    state.layoutMode = loadLayoutMode();
     root.addEventListener('click', onClick);
     document.addEventListener('keydown', onKeyDown);
     renderThemes();

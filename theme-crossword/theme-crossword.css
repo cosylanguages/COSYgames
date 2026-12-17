@@ -218,6 +218,45 @@ body.game-standalone.cosy-game-theme .game-header-info {
   font-size: 0.86rem;
 }
 
+.tc-level-head-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.tc-layout-switch {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--tc-line);
+  border-radius: 999px;
+  background: var(--tc-paper);
+}
+
+.tc-layout-option {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.32rem 0.7rem;
+  background: transparent;
+  color: var(--ink-muted);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.tc-layout-option.is-active {
+  background: var(--tc-theme-accent, var(--cosy-brand-primary, #0abbb5));
+  color: #fff;
+}
+
+.tc-layout-option:focus-visible {
+  outline: 3px solid var(--cosy-brand-secondary, #0ca2b0);
+  outline-offset: 2px;
+}
+
 .tc-theme-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -1169,6 +1208,12 @@ body.game-standalone.cosy-game-theme .tc-play-layout-multi {
   align-items: start;
 }
 
+body.game-standalone.cosy-game-theme .tc-play-layout-single {
+  grid-template-columns: minmax(0, 780px);
+  justify-content: center;
+  align-items: start;
+}
+
 body.game-standalone.cosy-game-theme .tc-board-panel {
   position: relative;
   background: transparent;
@@ -1256,7 +1301,8 @@ body.game-standalone.cosy-game-theme .tc-clues-compact .tc-clue-list {
 }
 
 @media (max-width: 980px) {
-  body.game-standalone.cosy-game-theme .tc-play-layout-multi {
+  body.game-standalone.cosy-game-theme .tc-play-layout-multi,
+  body.game-standalone.cosy-game-theme .tc-play-layout-single {
     grid-template-columns: 1fr;
   }
 }
