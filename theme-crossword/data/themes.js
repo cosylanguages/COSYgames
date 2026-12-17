@@ -3428,6 +3428,9 @@
             { word: 'OCTOBER', clue: 'The tenth month, with autumn leaves.' },
             { word: 'NOVEMBER', clue: 'The eleventh month, often cold and grey.' },
             { word: 'DECEMBER', clue: 'The twelfth month, with winter and holidays.' },
+            { word: 'MONTH', clue: 'One of the twelve parts of a year.' },
+            { word: 'SEASON', clue: 'One of the four main parts of the year.' },
+            { word: 'WEATHER', clue: 'The condition of the air outside.' },
             { word: 'SPRING', clue: 'The season after winter, when plants grow.' },
             { word: 'SUMMER', clue: 'The warmest season of the year.' },
             { word: 'AUTUMN', clue: 'The season after summer, when leaves fall.' },
@@ -3445,6 +3448,7 @@
           words: [
             { word: 'FORECAST', clue: 'A prediction about future weather.' },
             { word: 'TEMPERATURE', clue: 'How hot or cold the air is.' },
+            { word: 'WEATHER', clue: 'The condition of the air outside.' },
             { word: 'CLOUDY', clue: 'Covered with clouds.' },
             { word: 'SUNNY', clue: 'Bright with a lot of sunshine.' },
             { word: 'RAINY', clue: 'With a lot of rain.' },

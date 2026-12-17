@@ -20,11 +20,12 @@ test('theme crossword data is valid and every theme has its CEFR levels', () => 
     assert.deepEqual(theme.levels.map((level) => level.cefr), expectedCefr);
     assert.deepEqual(theme.levels.map((level) => level.name), expectedNames);
 
-    for (const level of theme.levels) {
+    const expectedWordCounts = theme.singleBoard ? [23, 21] : theme.levels.map(() => 20);
+    for (const [index, level] of theme.levels.entries()) {
       assert.equal(
         level.words.length,
-        20,
-        `${theme.id} L${level.level} should have twenty words`
+        expectedWordCounts[index],
+        `${theme.id} L${level.level} has the wrong number of words`
       );
       const words = level.words.map((entry) => entry.word);
       assert.equal(new Set(words).size, words.length, `${theme.id} L${level.level} has duplicate words`);
