@@ -174,7 +174,7 @@
     return copy;
   }
 
-  function layoutArea(placed) {
+  function layoutStats(placed) {
     let minR = Infinity;
     let maxR = -Infinity;
     let minC = Infinity;
@@ -187,15 +187,26 @@
         if (pos.c > maxC) maxC = pos.c;
       });
     });
-    return (maxR - minR + 1) * (maxC - minC + 1);
+    const rows = maxR - minR + 1;
+    const cols = maxC - minC + 1;
+    const area = rows * cols;
+    const aspect = Math.max(rows, cols) / Math.max(1, Math.min(rows, cols));
+    return { rows: rows, cols: cols, area: area, aspect: aspect };
+  }
+
+  // Prefer complete, compact, near-square layouts. The aspect penalty keeps
+  // long-word puzzles from turning into thin strips.
+  function layoutScore(placed) {
+    const stats = layoutStats(placed);
+    return stats.area * (1 + (stats.aspect - 1) * 0.85);
   }
 
   function recordBest(budget, placed, cells) {
-    const area = layoutArea(placed);
+    const score = layoutScore(placed);
     if (!budget.best ||
         placed.length > budget.best.placed.length ||
-        (placed.length === budget.best.placed.length && area < budget.best.area)) {
-      budget.best = { placed: placed.slice(), cells: cells, area: area };
+        (placed.length === budget.best.placed.length && score < budget.best.score)) {
+      budget.best = { placed: placed.slice(), cells: cells, score: score };
     }
   }
 
@@ -355,17 +366,17 @@
     const stepsPerFirst = typeof opts.stepsPerFirst === 'number' ? opts.stepsPerFirst : 5000;
     const byLength = input.slice().sort(function (a, b) { return b.word.length - a.word.length; });
     let bestLayout = null;
-    let bestArea = Infinity;
+    let bestScore = Infinity;
     let bestCount = -1;
 
     byLength.forEach(function (first) {
       const layout = buildFromFirst(first, input, rng, stepsPerFirst);
       if (!layout || !layout.placed.length) return;
-      const area = layoutArea(layout.placed);
+      const score = layoutScore(layout.placed);
       if (layout.placed.length > bestCount ||
-          (layout.placed.length === bestCount && area < bestArea)) {
+          (layout.placed.length === bestCount && score < bestScore)) {
         bestLayout = layout;
-        bestArea = area;
+        bestScore = score;
         bestCount = layout.placed.length;
       }
     });

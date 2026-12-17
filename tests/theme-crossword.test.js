@@ -20,9 +20,10 @@ test('theme crossword data is valid and every theme has six CEFR levels', () => 
     );
 
     for (const level of theme.levels) {
-      assert.ok(
-        level.words.length >= 10 && level.words.length <= 20,
-        `${theme.id} L${level.level} should have 10-20 words`
+      assert.equal(
+        level.words.length,
+        20,
+        `${theme.id} L${level.level} should have twenty words`
       );
       const words = level.words.map((entry) => entry.word);
       assert.equal(new Set(words).size, words.length, `${theme.id} L${level.level} has duplicate words`);

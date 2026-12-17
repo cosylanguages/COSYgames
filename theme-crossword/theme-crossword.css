@@ -563,7 +563,7 @@ body.game-standalone.cosy-game-theme .game-header-info {
   padding: 4px;
   border-radius: 12px;
   background: var(--tc-line-strong);
-  width: min(100%, 560px);
+  width: min(100%, 640px);
   user-select: none;
 }
 
@@ -1079,7 +1079,8 @@ body.game-standalone.cosy-game-theme .tc-cell {
 
 body.game-standalone.cosy-game-theme .tc-cell.black {
   background: transparent;
-  border-color: transparent;
+  border-color: var(--tc-line);
+  opacity: 0.55;
 }
 
 body.game-standalone.cosy-game-theme .tc-active-clue {

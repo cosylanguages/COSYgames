@@ -179,7 +179,7 @@
           <div class="tc-hero-row">
             <div>
               <h2>Theme Crossword</h2>
-              <p>One crossword per vocabulary theme. Pick a theme, then work through its six levels from starter to proficiency. Each crossword has fifteen words. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
+              <p>One crossword per vocabulary theme. Pick a theme, then work through its six levels from starter to proficiency. Each crossword has twenty words. ${escapeHtml(LANG_LABEL)} vocabulary practice.</p>
             </div>
             <div class="tc-hero-actions">
               <button class="tc-btn tc-btn-ghost-light tc-btn-small" type="button" data-action="reset-progress">Reset progress</button>
@@ -287,10 +287,16 @@
       </button>`;
   }
 
+  function puzzleScore(puzzle) {
+    if (!puzzle || !puzzle.rows || !puzzle.cols) return Infinity;
+    const aspect = Math.max(puzzle.rows, puzzle.cols) / Math.min(puzzle.rows, puzzle.cols);
+    return puzzle.rows * puzzle.cols * (1 + (aspect - 1) * 0.85);
+  }
+
   function generatePuzzle(level) {
     if (!Engine) return null;
     let best = null;
-    let bestArea = Infinity;
+    let bestScore = Infinity;
     for (let attempt = 0; attempt < 6; attempt++) {
       const seed = (Date.now() + attempt * 7919) >>> 0;
       const puzzle = Engine.generate(level.words, {
@@ -298,13 +304,13 @@
         stepsPerFirst: 6000
       });
       if (!puzzle || puzzle.placedCount === 0) continue;
-      const area = puzzle.rows * puzzle.cols;
+      const score = puzzleScore(puzzle);
       const moreWords = !best || puzzle.placedCount > best.placedCount;
-      if (moreWords || (puzzle.placedCount === best.placedCount && area < bestArea)) {
+      if (moreWords || (puzzle.placedCount === best.placedCount && score < bestScore)) {
         best = puzzle;
-        bestArea = area;
+        bestScore = score;
       }
-      if (best.placedCount === level.words.length && bestArea <= level.words.length * 8) break;
+      if (best.placedCount === level.words.length && bestScore <= level.words.length * 14) break;
     }
     return best;
   }

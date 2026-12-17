@@ -31,7 +31,7 @@ See [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) for the isolation contract
 
 ## How it works
 
-Each theme owns six crosswords. A crossword is generated at play time from that level's fifteen-word list, so the same level can produce a fresh layout on replay while keeping the same vocabulary and clues. Words cross at shared letters, and every word is connected to the rest of the grid, so the whole puzzle forms one interconnected layout.
+Each theme owns six crosswords. A crossword is generated at play time from that level's twenty-word list, so the same level can produce a fresh layout on replay while keeping the same vocabulary and clues. Words cross at shared letters, and every word is connected to the rest of the grid, so the whole puzzle forms one interconnected layout. Layouts are scored for compactness and a near-square shape, and empty cells keep a faint grid line so the puzzle reads as one full crossword grid.
 
 - **Level 1 — Starter (A1):** short everyday words.
 - **Level 2 — Elementary (A2):** longer words and more specific clues.
