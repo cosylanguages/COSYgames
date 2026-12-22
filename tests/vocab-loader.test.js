@@ -421,6 +421,26 @@ test('ensureFull - d. needEmoji and forms filters drop non-qualifying entries', 
     assert.strictEqual(sandbox.window.vocabularyData.en[0].word, 'cat');
 });
 
+test('ensureFull - d2. entries that carry their form in pos only still pass the forms filter', async () => {
+    const indexMap = { 'id1': 'a1/f1.json' };
+    const rawFile = [
+        { id: '1', word: 'afraid', level: 'A1', pos: 'adjective', emoji: '😨' },
+        { id: '2', word: 'cat', level: 'A1', form: 'noun', pos: 'noun', emoji: '🐱' },
+        { id: '3', word: 'quickly', level: 'A1', pos: 'adverb', emoji: '💨' }
+    ];
+
+    const sandbox = createSandbox(async (url) => {
+        if (url.endsWith('index.json')) return { ok: true, json: async () => indexMap };
+        return { ok: true, json: async () => rawFile };
+    });
+
+    const res = await sandbox.window.COSYVocab.ensureFull('en', 'A1', { needEmoji: true, forms: ['noun', 'verb', 'adjective'], min: 1 });
+    assert.strictEqual(res.ok, true);
+    assert.deepStrictEqual(Array.from(sandbox.window.vocabularyData.en, (entry) => entry.word).sort(), ['afraid', 'cat']);
+    const afraid = sandbox.window.vocabularyData.en.find((entry) => entry.word === 'afraid');
+    assert.strictEqual(afraid.form, 'adjective');
+});
+
 test('ensureFull - e. index.json failure -> {ok:false, source:"unavailable"} without throwing and window.vocabularyData untouched; one failing theme file does not fail call', async () => {
     const sandboxFail = createSandbox(async () => ({ ok: false }));
     const resFail = await sandboxFail.window.COSYVocab.ensureFull('es', 'A1');
