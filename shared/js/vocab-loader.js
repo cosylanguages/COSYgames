@@ -93,12 +93,18 @@
         return false;
     }
 
+    // COSYdata keeps the grammatical form in `form` for nouns and verbs, but only in `pos` for
+    // adjectives, adverbs, pronouns and most function words. Read both so none are filtered out.
+    function formOf(item) {
+        return item.form || item.pos;
+    }
+
     function adaptEntry(entry) {
         var adapted = {
             id: entry.id,
             word: entry.word,
             level: entry.level,
-            form: entry.form,
+            form: formOf(entry),
             theme: entry.theme,
             definitions: []
         };
@@ -141,7 +147,7 @@
 
                     if (itemLvl === currentLvl) {
                         var passesEmoji = !needEmoji || (item.emoji && item.emoji !== '❓');
-                        var passesForm = !forms || (forms.indexOf(item.form) !== -1);
+                        var passesForm = !forms || (forms.indexOf(formOf(item)) !== -1);
 
                         if (passesEmoji && passesForm) {
                             qualifiedPool.push(adaptEntry(item));
@@ -307,7 +313,7 @@
             id: entry.id,
             word: entry.word,
             level: entry.level,
-            form: entry.form,
+            form: formOf(entry),
             theme: entry.theme,
             definitions: []
         };
@@ -481,7 +487,7 @@
                                     if (!item || !item.id || hasMarkupChars(item)) continue;
 
                                     var passesEmoji = !needEmoji || (item.emoji && item.emoji !== '❓');
-                                    var passesForm = !forms || (forms.indexOf(item.form) !== -1);
+                                    var passesForm = !forms || (forms.indexOf(formOf(item)) !== -1);
                                     var passesLevel = isLevelQualifying(item.level, reqLevel);
 
                                     if (passesEmoji && passesForm && passesLevel) {
@@ -683,7 +689,7 @@
                         }
                         if (!familyMap[fKey].seenWords[wLower]) {
                             familyMap[fKey].seenWords[wLower] = true;
-                            familyMap[fKey].words.push({ word: item.word, form: item.form, rawTheme: item.theme });
+                            familyMap[fKey].words.push({ word: item.word, form: formOf(item), rawTheme: item.theme });
                         }
                     }
 
