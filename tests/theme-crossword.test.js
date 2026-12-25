@@ -138,10 +138,10 @@ test('theme crossword offers English, French, Italian, Russian and Greek with th
   assert.deepEqual(languages.map((lang) => lang.code), ['en', 'fr', 'it', 'ru', 'el']);
 
   languages.filter((lang) => lang.code !== 'en').forEach((lang) => {
-    assert.equal(lang.source, 'cosydata', `${lang.code} should read from COSYdata`);
+    assert.equal(lang.source, 'cosydictionary', `${lang.code} should read from COSYdictionary`);
     themes.forEach((theme) => {
       assert.ok(Array.isArray(lang.themePaths[theme.id]) && lang.themePaths[theme.id].length,
-        `${lang.code}/${theme.id} needs at least one COSYdata theme path`);
+        `${lang.code}/${theme.id} needs at least one COSYdictionary theme path`);
       assert.equal(lang.themeI18n[theme.id].length, 2,
         `${lang.code}/${theme.id} needs a translated name and description`);
     });

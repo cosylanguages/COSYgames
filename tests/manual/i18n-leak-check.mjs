@@ -13,7 +13,7 @@ const ALLOW_LIST = [
     'COSYlanguages',
     'COSYtools',
     'COSYevents',
-    'COSYdata',
+    'COSYdictionary',
     'Last Letter',
     'Lucky Numbers',
     'Hot Seat',
@@ -71,7 +71,7 @@ function parseArgs() {
 }
 
 async function runFlowForGame(page, gameId, lang, baseUrl) {
-  const pageUrl = `${baseUrl}/${gameId}/index.html?cosydata_base=/COSYdata/vocabulary`;
+  const pageUrl = `${baseUrl}/${gameId}/index.html?cosydictionary_base=/COSYdictionary/vocabulary`;
 
   await page.addInitScript((uiLang) => {
     try {

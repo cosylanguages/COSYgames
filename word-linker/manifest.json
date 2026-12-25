@@ -38,7 +38,7 @@
     }
   ],
   "externalDependencies": [
-    "COSYdata / shared/js/vocab-loader.js",
+    "COSYdictionary / shared/js/vocab-loader.js",
     "i18n/games/word-linker.js"
   ],
   "discovery": {

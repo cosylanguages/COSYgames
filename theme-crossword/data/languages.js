@@ -2,7 +2,7 @@
   'use strict';
 
   // English uses the authored theme lists. The other languages read from the
-  // COSYdata vocabulary API at runtime and map each theme to its theme files.
+  // COSYdictionary vocabulary API at runtime and map each theme to its theme files.
   const LANGUAGES = [
   {
     "code": "en",
@@ -16,7 +16,7 @@
     "name": "French",
     "native": "Français",
     "flag": "🇫🇷",
-    "source": "cosydata",
+    "source": "cosydictionary",
     "themePaths": {
       "jobs": [
         "work"
@@ -202,7 +202,7 @@
     "name": "Italian",
     "native": "Italiano",
     "flag": "🇮🇹",
-    "source": "cosydata",
+    "source": "cosydictionary",
     "themePaths": {
       "jobs": [
         "work"
@@ -388,7 +388,7 @@
     "name": "Russian",
     "native": "Русский",
     "flag": "🇷🇺",
-    "source": "cosydata",
+    "source": "cosydictionary",
     "themePaths": {
       "jobs": [
         "work"
@@ -574,7 +574,7 @@
     "name": "Greek",
     "native": "Ελληνικά",
     "flag": "🇬🇷",
-    "source": "cosydata",
+    "source": "cosydictionary",
     "themePaths": {
       "jobs": [
         "work"

@@ -14,7 +14,7 @@ its siblings is the brand and the design language.
 COSYgames
 ├── shared/                  the shell: design tokens, brand, chrome, i18n, utilities
 ├── _engine/                 optional shared game primitives (sessions, scores, dials)
-├── data/                    shared learning data owned by COSYdata
+├── data/                    shared learning data owned by COSYdictionary
 ├── i18n/                    shared game-string tables
 ├── games/index.json         the game registry (ids, aliases, CEFR, skills, modes)
 ├── scene-match/             one self-contained game

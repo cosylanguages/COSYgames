@@ -60,7 +60,7 @@ Before submitting a Pull Request, please ensure the following:
 
 1. **Run Automated Tests**:
    - Run `node --test tests/*.js` and verify that all unit and drift tests pass.
-   - Run `node scripts/sync-from-cosydata.js --check` to verify local dataset alignment.
+   - Run `node scripts/sync-from-cosydictionary.js --check` to verify local dataset alignment.
 
 2. **Requirements when Adding a Game**:
    - Copy the HTML page structure from `templates/game-template.html`.

@@ -18,12 +18,12 @@ Decode phrases and idioms represented purely through emoji sequences.
 **Data and dependencies**
 
 - None listed in `GAMES_INVENTORY.json`.
-- **External dependencies:** `COSYdata / shared/js/vocab-loader.js`, `i18n/games/emoji-odyssey.js`
+- **External dependencies:** `COSYdictionary / shared/js/vocab-loader.js`, `i18n/games/emoji-odyssey.js`
 - **Discovery topics:** everyday-life, hobbies-entertainment, people-feelings, stories-mystery, society-culture, words-grammar
 
 **Contract**
 
-This game does not import code or assets from another game. It may use the shared shell, the COSY turquoise brand layer, and shared COSYdata loaders.
+This game does not import code or assets from another game. It may use the shared shell, the COSY turquoise brand layer, and shared COSYdictionary loaders.
 See [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) for the isolation contract and the design system.
 
 *Generated from `games/index.json`, `GAMES_INVENTORY.json`, and `data/game-taxonomy.json` by `node scripts/sync-game-manifests.js`.*

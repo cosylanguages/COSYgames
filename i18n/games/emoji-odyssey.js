@@ -29,13 +29,13 @@ window.COSYGameStrings['emoji-odyssey'] = {
           "el": "Ιστορία"
       },
       "err.no_data": {
-          "en": "Couldn't load vocabulary from COSYdata. Check your connection, or try Story mode.",
-          "fr": "Impossible de charger le vocabulaire depuis COSYdata. Vérifie ta connexion ou essaie le mode Histoire.",
-          "es": "No se pudo cargar el vocabulario de COSYdata. Comprueba tu conexión o prueba el modo Historia.",
-          "de": "Vokabeln konnten nicht von COSYdata geladen werden. Prüfe deine Verbindung oder versuche den Geschichtsmodus.",
-          "it": "Impossibile caricare il vocabolario da COSYdata. Controlla la connessione o prova la modalità Storia.",
-          "ru": "Не удалось загрузить словарь из COSYdata. Проверь подключение или попробуй режим Истории.",
-          "el": "Δεν ήταν δυνατή η φόρτωση λεξιλογίου από το COSYdata. Έλεγξε τη σύνδεσή σου ή δοκίμασε τη λειτουργία Ιστορίας."
+          "en": "Couldn't load vocabulary from COSYdictionary. Check your connection, or try Story mode.",
+          "fr": "Impossible de charger le vocabulaire depuis COSYdictionary. Vérifie ta connexion ou essaie le mode Histoire.",
+          "es": "No se pudo cargar el vocabulario de COSYdictionary. Comprueba tu conexión o prueba el modo Historia.",
+          "de": "Vokabeln konnten nicht von COSYdictionary geladen werden. Prüfe deine Verbindung oder versuche den Geschichtsmodus.",
+          "it": "Impossibile caricare il vocabolario da COSYdictionary. Controlla la connessione o prova la modalità Storia.",
+          "ru": "Не удалось загрузить словарь из COSYdictionary. Проверь подключение или попробуй режим Истории.",
+          "el": "Δεν ήταν δυνατή η φόρτωση λεξιλογίου από το COSYdictionary. Έλεγξε τη σύνδεσή σου ή δοκίμασε τη λειτουργία Ιστορίας."
       },
       "err.not_enough": {
           "en": "Not enough emoji vocabulary for this language yet.",

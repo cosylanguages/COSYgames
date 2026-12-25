@@ -72,7 +72,7 @@
                 const pool = shuffle(vocab.filter(v => v.emoji)).slice(0, 30);
                 if (pool.length < 4) {
                     const failMsg = vres.source === 'unavailable'
-                        ? T('err.no_data', null, "Couldn't load vocabulary from COSYdata. Check your connection, or try Story mode.")
+                        ? T('err.no_data', null, "Couldn't load vocabulary from COSYdictionary. Check your connection, or try Story mode.")
                         : T('err.not_enough', null, "Not enough emoji vocabulary for this language yet.");
                     body.innerHTML = `<div class="game-card">${failMsg} <button id="eo-back"><span data-gs="common.back">${T('common.back', null, 'Back')}</span></button></div>`;
                     document.getElementById('eo-back').onclick=()=>COSY_GAME.reset();
