@@ -31,7 +31,7 @@
     ],
     "dataFiles": [],
     "externalDeps": [
-      "COSYdata / shared/js/vocab-loader.js",
+      "COSYdictionary / shared/js/vocab-loader.js",
       "i18n/games/guess.js"
     ]
   },
@@ -66,7 +66,7 @@
     ],
     "dataFiles": [],
     "externalDeps": [
-      "COSYdata / shared/js/vocab-loader.js"
+      "COSYdictionary / shared/js/vocab-loader.js"
     ]
   },
   {
@@ -106,7 +106,7 @@
     ],
     "dataFiles": [],
     "externalDeps": [
-      "COSYdata / shared/js/vocab-loader.js",
+      "COSYdictionary / shared/js/vocab-loader.js",
       "i18n/games/emoji-odyssey.js"
     ]
   },
@@ -172,7 +172,7 @@
     ],
     "dataFiles": [],
     "externalDeps": [
-      "COSYdata / shared/js/vocab-loader.js",
+      "COSYdictionary / shared/js/vocab-loader.js",
       "i18n/games/hot-seat.js"
     ]
   },
@@ -189,7 +189,7 @@
     ],
     "dataFiles": [],
     "externalDeps": [
-      "COSYdata / shared/js/vocab-loader.js",
+      "COSYdictionary / shared/js/vocab-loader.js",
       "i18n/games/last-letter.js"
     ]
   },
@@ -206,7 +206,7 @@
     ],
     "dataFiles": [],
     "externalDeps": [
-      "COSYdata (a1/numbers.json)",
+      "COSYdictionary (a1/numbers.json)",
       "i18n/games/lucky-numbers.js"
     ]
   },
@@ -285,7 +285,7 @@
     ],
     "dataFiles": [],
     "externalDeps": [
-      "COSYdata / shared/js/vocab-loader.js"
+      "COSYdictionary / shared/js/vocab-loader.js"
     ]
   },
   {
@@ -343,7 +343,7 @@
       "data/*/wordlinker.js"
     ],
     "externalDeps": [
-      "COSYdata / shared/js/vocab-loader.js",
+      "COSYdictionary / shared/js/vocab-loader.js",
       "i18n/games/word-linker.js"
     ]
   },
@@ -390,7 +390,7 @@
       "theme-crossword/language-data.js"
     ],
     "externalDeps": [
-      "COSYdata vocabulary API"
+      "COSYdictionary vocabulary API"
     ]
   }
 ]

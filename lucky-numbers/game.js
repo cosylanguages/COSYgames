@@ -40,9 +40,9 @@
     async function fetchNumbersData(lang) {
         if (numberCache[lang]) return numberCache[lang];
 
-        const baseUrl = (typeof window !== 'undefined' && window.COSY_DATA_BASE)
-            ? window.COSY_DATA_BASE
-            : 'https://cosylanguages.github.io/COSYdata/vocabulary';
+        const baseUrl = (typeof window !== 'undefined' && window.COSY_DICTIONARY_BASE)
+            ? window.COSY_DICTIONARY_BASE
+            : 'https://cosylanguages.github.io/COSYdictionary/vocabulary';
 
         const url = `${baseUrl}/${lang}/a1/numbers.json`;
 
@@ -62,7 +62,7 @@
             numberCache[lang] = map;
             return map;
         } catch (err) {
-            console.warn('[Lucky Numbers] COSYdata numbers fetch failed, using fallbacks:', err);
+            console.warn('[Lucky Numbers] COSYdictionary numbers fetch failed, using fallbacks:', err);
             numberCache[lang] = null;
             return null;
         }

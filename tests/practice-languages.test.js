@@ -8,7 +8,7 @@ const vm = require('vm');
 const root = path.join(__dirname, '..');
 const games = JSON.parse(fs.readFileSync(path.join(root, 'games', 'index.json'), 'utf8'));
 // Games whose prompts come from data/<lang>/<key>.js. Story Chain and Word Linker are left out on purpose:
-// they fall back to COSYdata vocabulary when a language has no static items.
+// they fall back to COSYdictionary vocabulary when a language has no static items.
 const DATA_KEY = {
   'battle-of-wits': 'battle', 'critics-corner': 'critic', 'etymology-explorer': 'etymology',
   'fluency-flow': 'fluency', 'opinion-arena': 'opinions',

@@ -191,5 +191,5 @@ The tables below quantify all existing discussion prompts in `COSYgames` (`data/
 ## 5. Conclusion & Next Steps
 
 1. **Schema Alignment**: All open-ended discussion content in `debates.js`, `fluency.js`, `opinions.js`, and `speaking.js` maps cleanly onto existing `COSYgames` engines (`fluency-flow`, `opinion-arena`, `battle-of-wits`) with **zero schema changes**.
-2. **Dataset Synchronization**: Migration from `COSYlanguages` to `COSYgames` can be performed seamlessly by extending `scripts/sync-from-cosydata.js` or executing automated dataset sync commands.
+2. **Dataset Synchronization**: Migration from `COSYlanguages` to `COSYgames` can be performed seamlessly by extending `scripts/sync-from-cosydictionary.js` or executing automated dataset sync commands.
 3. **Future Expansions**: If quotes or structured multi-speaker debate tournaments are introduced in the future, standalone minigame templates (`quote-weaver` / `debate-arena`) can be implemented following the architectural guidelines in Section 3.

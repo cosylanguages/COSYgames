@@ -3,7 +3,7 @@ const assert = require('node:assert');
 const fs = require('node:fs');
 const path = require('node:path');
 
-test('lucky-numbers mode list and COSYdata integration tests', async (t) => {
+test('lucky-numbers mode list and COSYdictionary integration tests', async (t) => {
     const gameJsPath = path.join(__dirname, '..', 'lucky-numbers', 'game.js');
     const content = fs.readFileSync(gameJsPath, 'utf8');
 
@@ -13,7 +13,7 @@ test('lucky-numbers mode list and COSYdata integration tests', async (t) => {
         assert.deepStrictEqual(modes, expected, `Setup modes should be ${JSON.stringify(expected)}`);
     });
 
-    await t.test('b. COSYdata numbers endpoint path is correctly referenced', () => {
-        assert.ok(content.includes('a1/numbers.json'), 'lucky-numbers/game.js should fetch COSYdata a1/numbers.json');
+    await t.test('b. COSYdictionary numbers endpoint path is correctly referenced', () => {
+        assert.ok(content.includes('a1/numbers.json'), 'lucky-numbers/game.js should fetch COSYdictionary a1/numbers.json');
     });
 });

@@ -31,7 +31,7 @@ historical snapshot.
 
 ---
 
-This document presents a comprehensive read-only audit of the `COSYgames` repository within the COSY ecosystem (**COSYlanguages**, **COSYdata**, **COSYtools**, **COSYmanuals**, **COSYplatform**, **COSYevents**, **COSYgames**).
+This document presents a comprehensive read-only audit of the `COSYgames` repository within the COSY ecosystem (**COSYlanguages**, **COSYdictionary**, **COSYtools**, **COSYmanuals**, **COSYplatform**, **COSYevents**, **COSYgames**).
 
 ---
 
@@ -93,7 +93,7 @@ Below is the directory tree to depth 3 with direct file counts, total nested fil
 
 - `./`: (9 direct files, 370 total nested files) — COSYgames repository root containing home index, hub launcher, and config.
   - `.github/`: (0 direct files, 3 total nested files) — GitHub configuration and workflows directory.
-    - `workflows/`: (3 direct files, 3 total nested files) — Automated CI workflows for testing, etymology validation, and COSYdata alignment.
+    - `workflows/`: (3 direct files, 3 total nested files) — Automated CI workflows for testing, etymology validation, and COSYdictionary alignment.
   - `100-questions/`: (3 direct files, 11 total nested files) — Speaking/conversation prompt game ("100 Questions").
     - `decks/`: (8 direct files, 8 total nested files) — Localized decks and teacher question datasets for 100 Questions.
   - `_engine/`: (10 direct files, 10 total nested files) — Core game engine runtime scripts, score system, loader, and demo context.
@@ -148,7 +148,7 @@ Below is the directory tree to depth 3 with direct file counts, total nested fil
   - `opinion-arena/`: (3 direct files, 3 total nested files) — Structured debate and opinion sharing game ("Opinion Arena").
   - `scene-match/`: (4 direct files, 5 total nested files) — Visual vocabulary scene matching game ("Scene Match").
     - `tools/`: (1 direct file, 1 total nested file) — Visual hotspot editor utility for defining scene coordinate regions.
-  - `scripts/`: (6 direct files, 6 total nested files) — Repository maintenance, validation, and COSYdata sync scripts.
+  - `scripts/`: (6 direct files, 6 total nested files) — Repository maintenance, validation, and COSYdictionary sync scripts.
   - `shared/`: (1 direct file, 19 total nested files) — Shared ecosystem UI styles, scripts, images, and utilities.
     - `css/`: (7 direct files, 7 total nested files) — Ecosystem CSS stylesheets (nav, hub, tokens, games, motion).
     - `images/`: (1 direct file, 1 total nested file) — Shared branding image assets (`cosygames-logo.png`).
@@ -209,13 +209,13 @@ A complete audit of all files was conducted to detect any restricted course mate
 
 ## 5. Duplicate or Overlapping Content Across COSY Ecosystem
 
-The following datasets in `COSYgames` overlap with or mirror canonical content held in **COSYdata**, **COSYtools**, or **COSYlanguages**:
+The following datasets in `COSYgames` overlap with or mirror canonical content held in **COSYdictionary**, **COSYtools**, or **COSYlanguages**:
 
 ### Exact Overlaps and Fingerprints
 
 1. **Canonical A1 English Master Vocabulary List**
    - **Path in COSYgames:** `vocabulary/_canonical/en/A1_master.json`
-   - **Source Repo:** `COSYlanguages` / `COSYdata` (`COSYlanguages/vocabulary/_canonical/en/A1_master.json`)
+   - **Source Repo:** `COSYlanguages` / `COSYdictionary` (`COSYlanguages/vocabulary/_canonical/en/A1_master.json`)
    - **Fingerprint:**
      - File Count: 2 files (`A1_master.json`, `README.md`)
      - File Size: ~118 KB
@@ -224,7 +224,7 @@ The following datasets in `COSYgames` overlap with or mirror canonical content h
 
 2. **Grammatical Gender Vocabularies (A1–C2)**
    - **Path in COSYgames:** `data/gender/a1.js`, `a2.js`, `b1.js`, `b2.js`, `c1.js`, `c2.js`
-   - **Source Repo:** `COSYdata` (`data/gender/`)
+   - **Source Repo:** `COSYdictionary` (`data/gender/`)
    - **Fingerprint:**
      - File Count: 6 files
      - Newest Commit Date on Main: 2026-09-09
@@ -265,17 +265,17 @@ For full transparency, legacy references to `COSYworld` exist strictly on histor
 - **`shared/js/cms-editor.js`**: Lines 1–40
   - Connects to Supabase backend via `COSYAuth.getClient()` to allow founder/admin CMS overrides.
 
-#### 2. Runtime Vocabulary Loading from `COSYdata` (`COSYVocab`)
+#### 2. Runtime Vocabulary Loading from `COSYdictionary` (`COSYVocab`)
 - **`shared/js/vocab-loader.js`**: Lines 14–28
-  - Runtime fetcher that dynamically retrieves JSON vocabulary dictionaries from `COSYdata` via GitHub Pages URL (`https://cosylanguages.github.io/COSYdata/vocabulary/`) or local relative paths.
+  - Runtime fetcher that dynamically retrieves JSON vocabulary dictionaries from `COSYdictionary` via GitHub Pages URL (`https://cosylanguages.github.io/COSYdictionary/vocabulary/`) or local relative paths.
 - **`lucky-numbers/game.js`**: Lines 12–15
-  - Fetches ordinal & cardinal number sequences from `https://cosylanguages.github.io/COSYdata/vocabulary/a1/numbers.json`.
+  - Fetches ordinal & cardinal number sequences from `https://cosylanguages.github.io/COSYdictionary/vocabulary/a1/numbers.json`.
 - **`object-quest/game.js`**: Line 24
-  - Uses `window.COSYVocab.ensureFull(...)` to load concrete noun datasets from `COSYdata`.
+  - Uses `window.COSYVocab.ensureFull(...)` to load concrete noun datasets from `COSYdictionary`.
 - **`hot-seat/game.js`**: Line 18
-  - Uses `window.COSYVocab.ensure(...)` to load definition prompts from `COSYdata`.
+  - Uses `window.COSYVocab.ensure(...)` to load definition prompts from `COSYdictionary`.
 - **`word-linker/game.js`**: Line 32
-  - Uses `window.COSYVocab.buildLinkPuzzles(...)` to generate semantic puzzles from `COSYdata`.
+  - Uses `window.COSYVocab.buildLinkPuzzles(...)` to generate semantic puzzles from `COSYdictionary`.
 
 #### 3. Cross-Domain Ecosystem Navigation Header & Footer Links
 All game entrypoint HTML files (`100-questions/index.html`, `action-hero/index.html`, `battle-of-wits/index.html`, `cosy-crossword/index.html`, `critics-corner/index.html`, `emoji-odyssey/index.html`, `etymology-explorer/index.html`, `fluency-flow/index.html`, `hot-seat/index.html`, `identity-mystery/index.html`, `index.html`, `last-letter/index.html`, `lucky-numbers/index.html`, `object-quest/index.html`, `opinion-arena/index.html`, `scene-match/index.html`, `story-chain/index.html`, `story-weaver/index.html`, `this-or-that/index.html`, `word-linker/index.html`) contain standard ecosystem links:
@@ -286,15 +286,15 @@ All game entrypoint HTML files (`100-questions/index.html`, `action-hero/index.h
 - **Footer Section:**
   - `Grammar & verb reference`: `https://cosylanguages.github.io/COSYtools/`
   - `Quick practice drills`: `https://cosylanguages.github.io/COSYtools/practice/`
-  - `Vocabulary dictionary`: `https://cosylanguages.github.io/COSYdata/`
+  - `Vocabulary dictionary`: `https://cosylanguages.github.io/COSYdictionary/`
   - `COSYlanguages Home`: `https://cosylanguages.github.io/COSYlanguages/`
   - `COSYlanguages Logo Asset`: `https://cosylanguages.github.io/COSYlanguages/images/logos/cosylanguages.png`
 
 #### 4. Alignment Test & Sync Scripts
-- **`scripts/sync-from-cosydata.js`**: Line 12
-  - Reads/verifies alignment against `COSYdata` repository structure.
-- **`.github/workflows/validate-cosydata-sync.yml`**: Lines 22–23
-  - Executes `node scripts/sync-from-cosydata.js --check` on pull requests.
+- **`scripts/sync-from-cosydictionary.js`**: Line 12
+  - Reads/verifies alignment against `COSYdictionary` repository structure.
+- **`.github/workflows/validate-cosydictionary-sync.yml`**: Lines 22–23
+  - Executes `node scripts/sync-from-cosydictionary.js --check` on pull requests.
 
 ---
 

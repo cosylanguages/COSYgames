@@ -18,12 +18,12 @@ Connect related vocabulary words to build semantic chains.
 **Data and dependencies**
 
 - **Shared data:** `data/*/wordlinker.js`
-- **External dependencies:** `COSYdata / shared/js/vocab-loader.js`, `i18n/games/word-linker.js`
+- **External dependencies:** `COSYdictionary / shared/js/vocab-loader.js`, `i18n/games/word-linker.js`
 - **Discovery topics:** everyday-life, nature-world, places-travel, people-feelings, hobbies-entertainment, work-future, words-grammar
 
 **Contract**
 
-This game does not import code or assets from another game. It may use the shared shell, the COSY turquoise brand layer, and shared COSYdata loaders.
+This game does not import code or assets from another game. It may use the shared shell, the COSY turquoise brand layer, and shared COSYdictionary loaders.
 See [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md) for the isolation contract and the design system.
 
 *Generated from `games/index.json`, `GAMES_INVENTORY.json`, and `data/game-taxonomy.json` by `node scripts/sync-game-manifests.js`.*

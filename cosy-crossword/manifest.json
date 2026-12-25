@@ -26,7 +26,7 @@
   "duration": "varies-by-round-settings",
   "dataFiles": [],
   "externalDependencies": [
-    "COSYdata / shared/js/vocab-loader.js"
+    "COSYdictionary / shared/js/vocab-loader.js"
   ],
   "discovery": {
     "topics": [

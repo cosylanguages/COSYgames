@@ -14,7 +14,7 @@ COSYgames Crossword source audit: its setup exposes A1, A2, B1, B2, and C1, so t
 
 Theme Crossword source audit: its setup exposes twelve themes (Jobs, Furniture, Hobbies, Emotions, Food, Animals, Travel, Weather, Clothes, Body & Health, School & Education, Technology), each with six levels labelled Starter (A1), Elementary (A2), Intermediate (B1), Upper Intermediate (B2), Advanced (C1), and Proficiency (C2). The taxonomy therefore lists A1–C2 and records the twelve theme names as subcategories. It has no player-count selector, so solo is the direct configured mode; collaborative solving is a teacher facilitation choice. Word lists and clues are English only.
 
-Lucky Numbers source audit: the actual setup offers Numbers 0–9, Numbers 0–19, and Numbers 0–99 (not 0–100), plus Alphabet. The game supports a Player role for solo play or with a host and a Caller role for a group. Number words are fetched from COSYdata with numeric fallbacks, so an in-person setup is not necessarily offline-capable. Emoji Odyssey offers Guess and Story modes; Guess mode depends on emoji-tagged vocabulary being available for the chosen language and level.
+Lucky Numbers source audit: the actual setup offers Numbers 0–9, Numbers 0–19, and Numbers 0–99 (not 0–100), plus Alphabet. The game supports a Player role for solo play or with a host and a Caller role for a group. Number words are fetched from COSYdictionary with numeric fallbacks, so an in-person setup is not necessarily offline-capable. Emoji Odyssey offers Guess and Story modes; Guess mode depends on emoji-tagged vocabulary being available for the chosen language and level.
 
 ## Audience and group-size audit
 
@@ -48,7 +48,7 @@ The hub combines the existing player and game-family filters with **topic, subto
 
 ## Source-level mapping
 
-Some existing game datasets use labels such as `starter`, `elementary`, `intermediate`, `upper_intermediate`, `advanced`, and `proficiency` instead of CEFR codes. The taxonomy records explicit starter mappings for the audited English content in Fluency Flow, Opinion Arena, Identity Mystery, Word Linker, and Action Hero. These mappings are a practical alignment (for example, `intermediate` → B1 and `upper_intermediate` → B2), not a formal CEFR assessment. Other language datasets and external COSYdata decks may differ, so level availability remains a discovery aid until each source is audited.
+Some existing game datasets use labels such as `starter`, `elementary`, `intermediate`, `upper_intermediate`, `advanced`, and `proficiency` instead of CEFR codes. The taxonomy records explicit starter mappings for the audited English content in Fluency Flow, Opinion Arena, Identity Mystery, Word Linker, and Action Hero. These mappings are a practical alignment (for example, `intermediate` → B1 and `upper_intermediate` → B2), not a formal CEFR assessment. Other language datasets and external COSYdictionary decks may differ, so level availability remains a discovery aid until each source is audited.
 
 ## Quality note
 

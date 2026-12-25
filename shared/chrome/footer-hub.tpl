@@ -9,7 +9,7 @@
     </div>
     <div class="footer-links-col">
       <h5 data-i18n="footer_ecosystem">COSYlanguages ecosystem</h5>
-      <a href="{{site.data}}/" target="_blank" rel="noopener">COSYdata 📊</a>
+      <a href="{{site.data}}/" target="_blank" rel="noopener">COSYdictionary 📊</a>
       <a href="{{site.tools}}/" target="_blank" rel="noopener">COSYtools 🛠️</a>
       <a href="{{site.events}}/" target="_blank" rel="noopener">COSYevents 🎉</a>
     </div>

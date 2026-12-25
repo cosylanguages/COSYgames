@@ -1,21 +1,21 @@
 /**
  * shared/js/vocab-loader.js
- * Opt-in COSYdata runtime vocabulary loader.
+ * Opt-in COSYdictionary runtime vocabulary loader.
  */
 (function() {
     var rawCache = {}; // lang -> Promise<{ ok: boolean, data: Array }>
 
     function getBaseUrl() {
-        if (typeof window !== 'undefined' && window.COSY_DATA_BASE) {
-            return window.COSY_DATA_BASE;
+        if (typeof window !== 'undefined' && window.COSY_DICTIONARY_BASE) {
+            return window.COSY_DICTIONARY_BASE;
         }
         if (typeof window !== 'undefined' && window.location && window.location.search) {
-            var match = window.location.search.match(/[?&]cosydata_base=([^&]+)/);
+            var match = window.location.search.match(/[?&]cosydictionary_base=([^&]+)/);
             if (match) {
                 return decodeURIComponent(match[1]);
             }
         }
-        return 'https://cosylanguages.github.io/COSYdata/vocabulary';
+        return 'https://cosylanguages.github.io/COSYdictionary/vocabulary';
     }
 
     function levelCode(label) {
@@ -93,7 +93,7 @@
         return false;
     }
 
-    // COSYdata keeps the grammatical form in `form` for nouns and verbs, but only in `pos` for
+    // COSYdictionary keeps the grammatical form in `form` for nouns and verbs, but only in `pos` for
     // adjectives, adverbs, pronouns and most function words. Read both so none are filtered out.
     function formOf(item) {
         return item.form || item.pos;
@@ -174,7 +174,7 @@
                     count: qualifiedPool.length,
                     usedLevels: usedLevels,
                     widened: widened,
-                    source: 'cosydata'
+                    source: 'cosydictionary'
                 };
             }
 
@@ -185,7 +185,7 @@
 
             return {
                 ok: true,
-                source: 'cosydata',
+                source: 'cosydictionary',
                 count: qualifiedPool.length,
                 usedLevels: usedLevels,
                 widened: widened
@@ -540,7 +540,7 @@
 
                 return {
                     ok: true,
-                    source: 'cosydata',
+                    source: 'cosydictionary',
                     count: qualifyingEntries.length,
                     usedLevels: usedFolderCEFRs,
                     widened: widened,

@@ -1,6 +1,6 @@
 /**
  * theme-crossword/language-data.js
- * Optional COSYdata vocabulary loader for the non-English theme crosswords.
+ * Optional COSYdictionary vocabulary loader for the non-English theme crosswords.
  */
 (function (root) {
   'use strict';
@@ -16,7 +16,7 @@
   const themeCache = new Map();
 
   function apiBase() {
-    return root.COSY_DATA_BASE || 'https://cosylanguages.github.io/COSYdata/vocabulary';
+    return root.COSY_DICTIONARY_BASE || 'https://cosylanguages.github.io/COSYdictionary/vocabulary';
   }
 
   function getLanguage(code) {
@@ -128,7 +128,7 @@
       return a.distance - b.distance || a.rank - b.rank;
     });
     return candidates.slice(0, 20).map(function (item) {
-      return { word: item.word, clue: item.clue, level: item.level, source: 'cosydata' };
+      return { word: item.word, clue: item.clue, level: item.level, source: 'cosydictionary' };
     });
   }
 
@@ -153,7 +153,7 @@
 
   async function loadThemeWords(lang, requestedLevel, themeId) {
     const config = getLanguage(lang);
-    if (!config || config.source !== 'cosydata') return null;
+    if (!config || config.source !== 'cosydictionary') return null;
     const patterns = config.themePaths && config.themePaths[themeId];
     if (!patterns || !patterns.length) return null;
 
@@ -183,7 +183,7 @@
         files.forEach(function (file) { entries.push.apply(entries, file); });
         const selected = selectWords(entries, requestedLevel, lang);
         if (selected.length >= 20) {
-          const result = { words: selected, source: 'cosydata', widened: widened };
+          const result = { words: selected, source: 'cosydictionary', widened: widened };
           themeCache.set(cacheKey, result);
           return result;
         }
@@ -194,7 +194,7 @@
         widened = selected.some(function (item) {
           return (LEVEL_ORDER[item.level] || 0) > reqOrder;
         });
-        const result = { words: selected, source: 'cosydata', widened: widened };
+        const result = { words: selected, source: 'cosydictionary', widened: widened };
         themeCache.set(cacheKey, result);
         return result;
       }

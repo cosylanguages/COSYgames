@@ -33,7 +33,7 @@
   "duration": "varies-by-round-settings",
   "dataFiles": [],
   "externalDependencies": [
-    "COSYdata / shared/js/vocab-loader.js",
+    "COSYdictionary / shared/js/vocab-loader.js",
     "i18n/games/emoji-odyssey.js"
   ],
   "discovery": {

@@ -1,4 +1,4 @@
-name: Validate COSYdata Sync & Datasets
+name: Validate COSYdictionary Sync & Datasets
 
 on:
   push:
@@ -19,8 +19,8 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Run COSYdata Alignment Audit Check
-        run: node scripts/sync-from-cosydata.js --check
+      - name: Run COSYdictionary Alignment Audit Check
+        run: node scripts/sync-from-cosydictionary.js --check
 
       - name: Run Engine & Etymology Test Suite
         run: node --test tests/*.js

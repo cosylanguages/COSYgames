@@ -44,7 +44,7 @@
     }
   ],
   "externalDependencies": [
-    "COSYdata vocabulary API"
+    "COSYdictionary vocabulary API"
   ],
   "discovery": {
     "topics": [

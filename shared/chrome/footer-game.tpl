@@ -8,7 +8,7 @@
         <div class="cg-footer-links">
             <a href="{{site.languages}}/" target="_blank" rel="noopener" class="cg-footer-link">COSYlanguages</a>
             <a href="{{root}}index.html" class="cg-footer-link" data-i18n="footer_games_hub">Games Hub</a>
-            <a href="{{site.data}}/" target="_blank" rel="noopener" class="cg-footer-link">COSYdata</a>
+            <a href="{{site.data}}/" target="_blank" rel="noopener" class="cg-footer-link">COSYdictionary</a>
             <a href="{{site.tools}}/" target="_blank" rel="noopener" class="cg-footer-link">COSYtools</a>
             <a href="{{site.events}}/" target="_blank" rel="noopener" class="cg-footer-link">COSYevents</a>
             <a href="{{repository}}" target="_blank" rel="noopener" class="cg-footer-link" data-i18n="footer_github">GitHub Repository</a>
