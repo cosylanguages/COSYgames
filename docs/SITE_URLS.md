@@ -31,7 +31,7 @@ Rehearsed on a copy: moving COSYgames to another address rewrote 97 URLs in 27 f
 ## Shared header and footer
 
 The navigation bar and footer were copied by hand into every game page. They now live once in `shared/chrome/*.tpl`
-(`nav-game`, `footer-game`, `nav-hub`, `footer-hub`, `ecosystem-strip-hub`) and are written into each page between marker comments:
+(`nav-game`, `footer-game`, `nav-hub`, `footer-hub`) and are written into each page between marker comments:
 
 ```html
 <!-- cosy:chrome:nav-game -->
